@@ -1,0 +1,78 @@
+#+title: Agent Playbooks
+
+* Purpose
+
+Agent Playbooks is a personal Git repository for instructions and reusable skills shared across machines running Codex, Gemini CLI, and Claude Code.
+Keep personal defaults in =personal/AGENTS.md= and Agent Playbooks maintenance guidance in the root =AGENTS.md=.
+Use the topic guides under =personal/= to explain the rationale and examples behind the rules in =personal/AGENTS.md=.
+Keep other projects' conventions in their own instruction files.
+Write each documentation sentence on its own source line, regardless of length, and let Emacs wrap long lines visually.
+
+* Proposed repository layout
+
+#+begin_example
+agent-playbooks/
+├── AGENTS.md
+├── design.org
+├── install.sh
+├── personal/
+│   ├── AGENTS.md
+│   ├── doc/
+│   │   └── README.md
+│   └── git/
+│       └── README.md
+└── skills/
+    ├── campaign-brief/
+    │   └── SKILL.md
+    ├── sales-call-prep/
+    │   └── SKILL.md
+    └── partner-evaluation/
+        └── SKILL.md
+#+end_example
+
+* Local installation
+
+Clone the checkout once per machine and run =bash install.sh= to install the personal instructions for all three tools.
+Run =bash install.sh --dry-run= to preview the changes.
+To select tools, pass their names, for example =bash install.sh codex claude=.
+A single installation applies across repositories on that machine.
+
+- Codex links =~/.codex/AGENTS.md= to =personal/AGENTS.md= using the absolute checkout path.
+  Set =CODEX_HOME= to use a different configuration directory.
+- Gemini CLI keeps a marked copy of =personal/AGENTS.md= in =~/.gemini/GEMINI.md= so it can load the instructions when its import parser cannot use the checkout path.
+  Rerun =bash install.sh gemini= after pulling updates to the shared instructions.
+- Claude Code adds a marked import of =personal/AGENTS.md= to =~/.claude/CLAUDE.md= using the absolute checkout path.
+  Set =CLAUDE_CONFIG_DIR= to use a different configuration directory.
+
+Keep the topic guides in the checkout for readers to browse.
+
+* Installer behavior
+
+Resolve the checkout path from the installer location so it works from any working directory.
+Preserve existing Codex instruction files and report a conflict if the destination is already occupied.
+Preserve existing Gemini and Claude instructions outside the marked block and update that block on repeated runs.
+After installation, start a fresh session in each selected tool and verify that it sees the personal instructions.
+
+* Skill design
+
+Give each repeatable workflow a directory directly under =skills/=.
+The planned skill destinations are =~/.agents/skills/= for Codex and Gemini CLI and =~/.claude/skills/= for Claude Code.
+Use a =SKILL.md= with a =name= and a =description= that explains when to use the skill.
+Describe the required inputs, the workflow, the expected output, and what to do when information is missing.
+Store supporting templates, examples, and scripts next to the skill that uses them.
+Use relative paths for supporting files and document any tool-specific requirements in the skill.
+
+- Marketing's =campaign-brief= produces a brief covering audience, message, channels, and success metrics.
+- Sales's =sales-call-prep= produces a call plan with discovery questions and a proposed next step.
+- Business development's =partner-evaluation= assesses strategic fit, mutual value, and open questions.
+
+* Synchronization
+
+Keep the repository private and commit instructions, guides, skill definitions, and reusable templates.
+Keep credentials, customer records, and session logs outside the repository.
+
+* References
+
+- [[https://learn.chatgpt.com/docs/agent-configuration/agents-md][Codex instructions]] and [[https://learn.chatgpt.com/docs/build-skills][Codex skills]]
+- [[https://geminicli.com/docs/cli/gemini-md/][Gemini CLI instructions]] and [[https://geminicli.com/docs/cli/skills/][Gemini CLI skills]]
+- [[https://code.claude.com/docs/en/memory][Claude Code instructions]] and [[https://code.claude.com/docs/en/skills][Claude Code skills]]
