@@ -21,6 +21,19 @@ Keep each rule next to its rationale and examples so readers can understand the 
 Always use lists for structured information in documentation.
 Never use tables.
 
+## Project inputs and handoff
+
+- When I ask you to save or organize project inputs, use `inputs/index.org` as the entry point for personal thoughts and questions, customer issues, mentor feedback, and other sources.
+  Keep small collections in sections by source in `inputs/index.org`.
+  When a source warrants a separate file, move its entries into a file such as `myThoughts.org`, `customer-issues.org`, or `mentor-feedback.org`, and link to it from `inputs/index.org`.
+- Record the date, source, and enough context to understand each input.
+  If the original already lives elsewhere, write a short summary and link to it.
+  Keep customer records in their source system and include only shareable information in the repository.
+  When organizing inputs, preserve their meaning and open questions, and distinguish original feedback from later judgments.
+- Use `status.org` at the project root for handoff.
+  Record the current goal, progress, pending decisions, and actionable next steps.
+  When an input affects current work, state the decision or next action in `status.org` and link to the input.
+
 ## Git release refs
 
 Follow the repository's established convention when naming Git release refs.

@@ -34,3 +34,12 @@ Always use lists for structured information in documentation.
 Never use tables.
 
 Lists keep structured information readable on mobile screens, where wide table columns can require horizontal scrolling.
+
+## Project inputs and handoff
+
+Follow the project input and handoff rules in [the shared instructions](../AGENTS.md#project-inputs-and-handoff) when asked to save or organize project inputs.
+Grouping entries by source keeps their context easy to find, and splitting a growing section into a linked file keeps the index easy to scan.
+
+For example, summarize a reported export failure in `inputs/index.org` and link to the customer ticket in its source system.
+If customer issues later need their own file, move the entry to `inputs/customer-issues.org` and link to the file from the index.
+If the issue becomes active work, add “Confirm which export formats are affected” to `status.org` and link to the input entry so the next person or agent can pick up the work without duplicating the background.
