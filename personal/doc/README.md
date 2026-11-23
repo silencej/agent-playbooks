@@ -37,7 +37,7 @@ Lists keep structured information readable on mobile screens, where wide table c
 
 ## Project inputs and handoff
 
-Follow the project input and handoff rules in [the shared instructions](../AGENTS.md#project-inputs-and-handoff) when asked to save or organize project inputs.
+Follow the [shared instructions](../AGENTS.md#save-prompt-history) when asked to save or organize project inputs.
 Grouping entries by source keeps their context easy to find, and splitting a growing section into a linked file keeps the index easy to scan.
 
 For example, summarize a reported export failure in `inputs/index.org` and link to the customer ticket in its source system.
