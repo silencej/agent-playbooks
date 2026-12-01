@@ -21,6 +21,15 @@ Use the preferred stacks below as starting points and adjust them for repository
 - For Astro server rendering in mainland China, use Alibaba Cloud ECS when direct server control is wanted, or evaluate Alibaba Cloud SAE with a container image when managed application operations are preferred.
 - Treat ECS as infrastructure the team must configure and maintain; use Docker for packaging and Nginx as a reverse proxy only when that setup needs them.
 
+#### Further reading
+
+- [Host static websites](https://help.aliyun.com/zh/oss/user-guide/hosting-static-websites)
+- [Access OSS over HTTPS](https://help.aliyun.com/zh/oss/user-guide/access-oss-by-https-protocol)
+- [Accelerate content with CDN](https://help.aliyun.com/zh/oss/user-guide/cdn-acceleration)
+- [Configure CORS](https://help.aliyun.com/zh/oss/user-guide/configure-cross-origin-resource-sharing)
+- [Configure hotlink protection](https://help.aliyun.com/zh/oss/user-guide/hotlink-protection)
+- [Query logs in real time](https://help.aliyun.com/zh/oss/user-guide/real-time-log-query)
+
 ## React applications with server rendering
 
 - Preferred application stack: Next.js App Router with TypeScript for React applications that need server rendering, routing, or integrated server features.
@@ -63,7 +72,8 @@ Use the preferred stacks below as starting points and adjust them for repository
 - Use Docker when the selected host accepts or benefits from container images.
 - Use Ubuntu, Nginx, and systemd when operating a Linux server directly; managed platforms usually provide the corresponding runtime, routing, TLS, and process management.
 - Treat Google Cloud Storage and similar object storage as a place for files, media, and backups, not as a general application runtime.
-- Treat Make as an optional task interface for repeated commands; use existing package scripts or task runners when they suffice.
+- Always provide a `Makefile` for each web project as the top-level command interface, with relevant targets such as `dev`, `build`, `test`, and `deploy`.
+- Have Make targets call the project's package scripts, Rust commands, or provider CLI rather than duplicating their underlying workflows; include `deploy` when a deployment target is configured.
 - Check current official documentation for supported runtimes, framework adapters, connection limits, regions, pricing models, and deployment paths before implementing provider-specific setup.
 
 ## Testing practices
