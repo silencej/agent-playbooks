@@ -1,3 +1,4 @@
 interface:
   display_name: "Web Development"
-  short_description: "Help with Web Development tasks"
+  short_description: "Web design, development, accessibility, and browser testing"
+  default_prompt: "Use $web-development for this web project."
