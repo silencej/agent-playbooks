@@ -5,8 +5,11 @@ description: Build, change, and deploy modern websites and web applications usin
 
 # Web Development
 
-Identify the product type first, then choose its frontend, backend, commerce platform, and deployment target.
-Use the preferred stacks below as starting points and adjust them for repository conventions, user constraints, and current platform support.
+## Start a new project
+
+1. Ask the user to confirm the site or application type first, even if the brief suggests one.
+2. Once the user confirms the type, propose a tech stack and ask the user to confirm it, including the frontend, backend, data store, commerce platform, and deployment target where applicable.
+3. Wait for both confirmations before scaffolding the project, installing dependencies, or starting implementation.
 
 ## Content-heavy sites
 
@@ -91,7 +94,7 @@ Use the preferred stacks below as starting points and adjust them for repository
 ## Work through the request
 
 - Inspect the repository and follow its established framework, package manager, and deployment conventions unless the user asks for a migration.
-- If the use case or deployment target is unspecified, make the smallest reasonable assumption, state it, and avoid inventing production infrastructure.
+- For work on an existing project, state any necessary assumptions about an unspecified use case or deployment target and avoid inventing production infrastructure.
 - Keep secrets out of source control and use the host's supported secret configuration.
 - Implement the requested experience across the relevant frontend, server, data, and deployment layers.
 - Report the chosen application and deployment stacks, meaningful tradeoffs, files changed, and verification performed.
