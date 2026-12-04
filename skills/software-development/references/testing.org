@@ -1,8 +1,9 @@
-# Testing and verification guide
+#+title: Testing and Verification Guide
 
-Choose tests by risk, observable contracts and cost, not coverage percentages alone. Use existing tools unless there is a justified reason to change.
+Choose tests by risk, observable contracts and cost, not coverage percentages alone.
+Use existing tools unless there is a justified reason to change.
 
-## Test levels and techniques
+* Test levels and techniques
 
 - Unit: pure functions, domain rules, calculations, edge cases and invariants.
 - Integration: real or representative boundaries, databases, serialization, external service errors, retries, transactions and permissions.
@@ -15,10 +16,19 @@ Choose tests by risk, observable contracts and cost, not coverage percentages al
 - AI/ML: representative held-out data, deterministic checks where possible, task-specific metrics and thresholds, uncertainty and regression evaluations; avoid leakage.
 - Hardware/SDK: representative target environments, integration harnesses, compatibility and resource measurements where relevant.
 
-## ATDD and TDD
+* ATDD and TDD
 
-Define acceptance examples before implementation (Given/When/Then is optional). Map them to tests and tasks. In TDD establish Red with an observed expected failure, Green with a minimal correct implementation, then Refactor with behavior preserved. If test-first is impractical, explain the exception and select an appropriate alternative. Use deterministic fixtures, isolated tests, controlled randomness and bounded waits. Mock only when useful; verify important real boundaries. Never silently rewrite expected results or skip failed checks.
+Define acceptance examples before implementation (Given/When/Then is optional).
+Map them to tests and tasks.
+In TDD establish Red with an observed expected failure, Green with a minimal correct implementation, then Refactor with behavior preserved.
+If test-first is impractical, explain the exception and select an appropriate alternative.
+Use deterministic fixtures, isolated tests, controlled randomness and bounded waits.
+Mock only when useful; verify important real boundaries.
+Never silently rewrite expected results or skip failed checks.
 
-## Evidence
+* Evidence
 
-Record test command, status (pass/fail/not run), material output, and environment or limitations. Include static checks, builds and relevant manual verification. Distinguish tests authored from tests run, coverage from correctness, local verification from release readiness. For changed requirements, update the approved specification before changing test expectations.
+Record test command, status (pass/fail/not run), material output, and environment or limitations.
+Include static checks, builds and relevant manual verification.
+Distinguish tests authored from tests run, coverage from correctness, local verification from release readiness.
+For changed requirements, update the approved specification before changing test expectations.

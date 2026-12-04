@@ -1,0 +1,35 @@
+#+title: Documentation and Design Guide
+
+Use existing repository conventions.
+Prefer Emacs Org mode for project documentation when the project allows it.
+Scale detail to risk and complexity, and avoid creating documents for their own sake.
+
+* Small project or focused feature
+
+Use =SPEC.org= or =docs/specs/<feature>.org=, covering objective, scope, requirements, design, acceptance criteria, plan, verification and approval.
+Start with [[file:../assets/SPEC.org][the specification template]].
+Keep repository conventions in =AGENTS.md= or the project's equivalent.
+
+* Larger systems
+
+Split documentation as needed:
+
+- =docs/PRODUCT.org=: users, problem, business or operational value, success metrics, scope and non-goals.
+- =docs/REQUIREMENTS.org=: functional and non-functional requirements, constraints, business rules and acceptance criteria.
+- =docs/DESIGN.org=: workflows, behavior, algorithms, interfaces, state machines, failure paths and relevant UX.
+- =docs/ARCHITECTURE.org=: system context, components, deployable units, dependency direction, data and API contracts, trust boundaries, operations and observability.
+  Use lightweight C4 context/container diagrams or sequence diagrams when useful.
+- =docs/TESTING.org=: risk-based test strategy, test data, tools, environments, commands and CI gates.
+- =docs/ROADMAP.org=: ordered increments, dependencies, status and release criteria.
+- =docs/adr/NNN-title.org=: significant decisions, alternatives, rationale and consequences.
+  Start with [[file:../assets/ADR.org][the ADR template]].
+- =docs/specs/<feature>.org=: focused feature specifications.
+
+* Traceability and approval
+
+Use stable IDs when valuable: objective -> requirement -> acceptance criterion -> task -> verification evidence.
+Reference existing content rather than copy it.
+Summarize the proposed baseline, alternatives, risks, testable criteria and implementation plan for review.
+Mark approval pending until actually given; record the approved revision or commit when available.
+Preserve history of superseded decisions.
+Apply relevant regulatory and quality processes for high-risk software.

@@ -13,8 +13,10 @@ Write each documentation sentence on its own source line, regardless of length, 
 #+begin_example
 agent-playbooks/
 ├── AGENTS.md
+├── Makefile
 ├── design.org
 ├── install.sh
+├── install-skills.sh
 ├── personal/
 │   ├── AGENTS.md
 │   ├── doc/
@@ -32,9 +34,11 @@ agent-playbooks/
 
 * Local installation
 
-Clone the checkout once per machine and run =bash install.sh= to install the personal instructions for all three tools.
-Run =bash install.sh --dry-run= to preview the changes.
-To select tools, pass their names, for example =bash install.sh codex claude=.
+Clone the checkout once per machine and run =make install= to install the personal instructions and skills.
+Run =make update= to pull fast-forward updates from the current Git branch and rerun the installation.
+Run =make install-skills= to install or update only the skills.
+Use =bash install.sh --dry-run= to preview instruction changes.
+To select tools for instruction installation, pass their names directly to the installer, for example =bash install.sh codex claude=.
 A single installation applies across repositories on that machine.
 
 - Codex links =~/.codex/AGENTS.md= to =personal/AGENTS.md= using the absolute checkout path.
@@ -43,6 +47,11 @@ A single installation applies across repositories on that machine.
   Rerun =bash install.sh gemini= after pulling updates to the shared instructions.
 - Claude Code adds a marked import of =personal/AGENTS.md= to =~/.claude/CLAUDE.md= using the absolute checkout path.
   Set =CLAUDE_CONFIG_DIR= to use a different configuration directory.
+- Codex and Gemini CLI share skills linked from =skills/= into =~/.agents/skills/=.
+  Claude Code links the same skills into =~/.claude/skills/=.
+  Set =CLAUDE_CONFIG_DIR= to use a different Claude Code configuration directory.
+- Skill directories are symbolic links to the checkout, so pulling changes updates their contents immediately.
+  New skills are linked by =make install-skills= or =make install=.
 
 Keep the topic guides in the checkout for readers to browse.
 

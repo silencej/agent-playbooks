@@ -24,7 +24,11 @@ Classify the work:
 
 ## 2. Specify and design
 
-Read `references/documentation.md` and use `assets/SPEC.md` and `assets/ADR.md` as appropriate. Reuse existing project documents. Define functional and non-functional requirements, measurable acceptance criteria, design, interfaces, data models, error/failure behavior, dependencies, security, privacy, performance, observability, deployment and migration/rollback as applicable. Evaluate meaningful alternatives and record rationale and consequences. Mark unresolved decisions as proposed, not accepted. For regulated or high-risk software follow applicable quality processes in addition to this skill.
+Read `references/documentation.org` and use `assets/SPEC.org` and `assets/ADR.org` as appropriate. Prefer Emacs Org mode for software project documentation when the project allows it, and follow established repository conventions when they require another format. Reuse existing project documents. Define functional and non-functional requirements, measurable acceptance criteria, design, interfaces, data models, error/failure behavior, dependencies, security, privacy, performance, observability, deployment and migration/rollback as applicable. Evaluate meaningful alternatives and record rationale and consequences. Mark unresolved decisions as proposed, not accepted. For regulated or high-risk software follow applicable quality processes in addition to this skill.
+
+Review requirements and design for logical errors, contradictions, ambiguity, missing cases, infeasible constraints and untestable statements. Check that workflows, interfaces, data and state transitions fit together; cover normal, boundary, failure, recovery and migration paths as applicable. Trace requirements to observable acceptance criteria and identify assumptions and unresolved decisions. Use product design practices when people interact with the software: understand users and their goals, map important journeys, consider usability and accessibility, and account for feedback, empty, loading, error and success states. Reuse the product's design system and established interaction patterns where available.
+
+Involve relevant perspectives early enough to affect the design. Depending on scope and risk, seek review from product/domain stakeholders, test or QA, UI/UX and accessibility, IT/IS or operations, security, privacy, data, support, and other affected teams. Match roles to the decisions they can validate; do not require every role on small changes. If direct specialists are unavailable, identify the perspective as unreviewed, perform appropriate analysis, and surface decisions that need a stakeholder. Never claim a person or role reviewed or approved work unless they actually did.
 
 ## 3. Human approval gate
 
@@ -38,7 +42,7 @@ Split approved work into small, reviewable vertical slices or testable increment
 
 ## 5. Implement with ATDD and TDD
 
-Read `references/testing.md` for test design and verification. For each increment:
+Read `references/testing.org` for test design and verification. For each increment:
 1. Derive acceptance examples from the approved specification and select the right test level.
 2. Write a focused automated test for new behavior or a regression. Run it and confirm it fails for the expected reason, not due to an invalid setup.
 3. Implement the minimum correct change and run the focused test to establish Green.
