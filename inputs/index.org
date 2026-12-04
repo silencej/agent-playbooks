@@ -1,0 +1,19 @@
+#+title: Saved Inputs
+
+* Questions and answers
+
+** 2026-12-04: Using skills in Codex, Claude Code, and Gemini CLI
+
+*** Input
+
+How to use a skill in codex, claude, or agy?
+
+*** Reply
+
+Assuming “agy” means Gemini CLI: after running =make install= in the playbooks checkout, the skills are linked for Codex, Gemini CLI, and Claude Code.
+
+- Codex: Type =$= and select a skill, or name it in your prompt: =Use $software-development to plan this feature.= You can also check =/skills=. Codex may select a skill automatically when your task matches its description. [[https://developers.openai.com/codex/skills/][Codex skills guide]]
+- Claude Code: Start your prompt with the skill's slash command: =/software-development Plan this feature.= Claude can also load a skill automatically when it fits the task. [[https://code.claude.com/docs/en/skills][Claude Code skills guide]]
+- Gemini CLI: Ask directly: =Use the software-development skill to plan this feature.= To see available skills, run =/skills list=; if you just installed or updated them, run =/skills reload=. Gemini can activate a matching skill automatically and will ask before loading it. [[https://geminicli.com/docs/cli/skills/][Gemini CLI skills guide]]
+
+For the skills in this repository, the names include =software-development= and =web-development=.
