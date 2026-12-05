@@ -1,14 +1,12 @@
-#+title: Saved Inputs
+#+title: Frequently Asked Questions
 
-* Questions and answers
+* 2026-12-04: Using skills in Codex, Claude Code, and Gemini CLI
 
-** 2026-12-04: Using skills in Codex, Claude Code, and Gemini CLI
-
-*** Input
+** Question
 
 How to use a skill in codex, claude, or agy?
 
-*** Reply
+** Answer
 
 Assuming “agy” means Gemini CLI: after running =make install= in the playbooks checkout, the skills are linked for Codex, Gemini CLI, and Claude Code.
 

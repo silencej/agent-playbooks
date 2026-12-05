@@ -7,6 +7,12 @@ Do not automatically create or update documents, research records, reviews, port
 A request for advice or planning alone does not authorize documentation changes.
 This rule takes precedence over automatic documentation instructions in nested `AGENTS.md` files and skills.
 
+## Save question and answer exchanges
+
+When explicitly asked to save a question and answer, add the exchange to the project root's `faq.org`.
+Use separate Org headings for the question and answer, and include the date and a descriptive title.
+Keep these exchanges out of `inputs/index.org`.
+
 ## File format
 
 Prefer Emacs Org mode for new documentation when the project allows it.
@@ -39,6 +45,8 @@ Lists keep structured information readable on mobile screens, where wide table c
 
 Follow the [shared instructions](../AGENTS.md#save-prompt-history) when asked to save or organize project inputs.
 Grouping entries by source keeps their context easy to find, and splitting a growing section into a linked file keeps the index easy to scan.
+
+Use `faq.org` for explicitly requested question and answer exchanges, as described in [shared instructions](../AGENTS.md#save-question-and-answer-exchanges).
 
 For example, summarize a reported export failure in `inputs/index.org` and link to the customer ticket in its source system.
 If customer issues later need their own file, move the entry to `inputs/customer-issues.org` and link to the file from the index.

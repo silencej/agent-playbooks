@@ -31,9 +31,15 @@ Keep each rule next to its rationale and examples so readers can understand the 
 Always use lists for structured information in documentation.
 Never use tables.
 
+### Save question and answer exchanges
+
+When I explicitly ask you to save a question and answer, add the exchange to `faq.org` at the project root.
+Use separate Org headings for the question and answer, and include the date and a descriptive title.
+Do not save these exchanges in `inputs/index.org`.
+
 ### Save prompt history
 
-When I ask you to save or organize project inputs, use `inputs/index.org` as the entry point for personal thoughts and questions, customer issues, mentor feedback, and other sources.
+When I ask you to save or organize project inputs other than question and answer exchanges, use `inputs/index.org` as the entry point for personal thoughts, customer issues, mentor feedback, and other sources.
 Keep small collections in sections by source in `inputs/index.org`.
 When a source warrants a separate file, move its entries into a file such as `myThoughts.org`, `customer-issues.org`, or `mentor-feedback.org`, and link to it from `inputs/index.org`.
 
