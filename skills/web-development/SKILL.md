@@ -17,6 +17,7 @@ description: Specialize software development for websites, web applications, Saa
 
 Use `software-development` for scope, specifications, architecture decisions, design approval, implementation, and verification.
 If it is not already loaded, read it from the skill catalog or from `../software-development/SKILL.md` relative to this skill directory.
+When AI coding tools materially contribute to implementation, follow `../software-development/references/ai-assisted-development.org`.
 For existing projects, follow the established stack and tooling unless the user requests a change.
 
 If the core skill cannot be accessed, disclose this and use this fallback: inspect and scope; for substantial work prepare requirements, design, architecture, acceptance criteria and plan; stop for explicit approval before implementation; use test-first incremental development where practical; run and report relevant verification; keep documentation synchronized.

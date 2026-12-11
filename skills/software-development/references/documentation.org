@@ -4,26 +4,36 @@ Use existing repository conventions.
 Prefer Emacs Org mode for project documentation when the project allows it.
 Scale detail to risk and complexity, and avoid creating documents for their own sake.
 
-* Small project or focused feature
+* Organize by audience
 
-Use =SPEC.org= or =docs/specs/<feature>.org=, covering objective, scope, requirements, design, acceptance criteria, plan, verification and approval.
+For a new project, create one Org file for each audience that needs distinct guidance.
+Typical files include:
+
+- =docs/users.org=: product overview, getting started, task guides and FAQ.
+- =docs/api.org=: integration guidance, API behavior and links to machine-readable contracts.
+- =docs/dev.org=: development setup, contribution workflow and architecture guidance.
+- =docs/ops.org=: deployment, configuration, monitoring, recovery and operational procedures.
+- =docs/support.org=: troubleshooting, diagnostics and escalation guidance.
+- =docs/security.org=: security, privacy, threat and compliance guidance as relevant.
+- =docs/product.org=: product overview, requirements, success measures and roadmap.
+
+Organize each file into sections that help its audience complete relevant tasks.
+For example, put an FAQ in =docs/users.org= and troubleshooting in =docs/support.org=.
+Create only the audience files the project needs.
+
+When an audience file becomes too large to navigate or maintain, split it into a directory such as =docs/users/=.
+Use that directory's =README.org= as its landing page and link to separate pages for its topics.
+Keep each topic canonical in one place and link to it from other audience pages instead of copying it.
+
+* Specifications and decisions
+
+For a small project or focused feature, use =SPEC.org= or =docs/specs/<feature>.org= to record objectives, scope, requirements, design, acceptance criteria, plan, verification and approval.
 Start with [[file:../assets/SPEC.org][the specification template]].
 Keep repository conventions in =AGENTS.md= or the project's equivalent.
 
-* Larger systems
-
-Split documentation as needed:
-
-- =docs/PRODUCT.org=: users, problem, business or operational value, success metrics, scope and non-goals.
-- =docs/REQUIREMENTS.org=: functional and non-functional requirements, constraints, business rules and acceptance criteria.
-- =docs/DESIGN.org=: workflows, behavior, algorithms, interfaces, state machines, failure paths and relevant UX.
-- =docs/ARCHITECTURE.org=: system context, components, deployable units, dependency direction, data and API contracts, trust boundaries, operations and observability.
-  Use lightweight C4 context/container diagrams or sequence diagrams when useful.
-- =docs/TESTING.org=: risk-based test strategy, test data, tools, environments, commands and CI gates.
-- =docs/ROADMAP.org=: ordered increments, dependencies, status and release criteria.
-- =docs/adr/NNN-title.org=: significant decisions, alternatives, rationale and consequences.
-  Start with [[file:../assets/ADR.org][the ADR template]].
-- =docs/specs/<feature>.org=: focused feature specifications.
+Keep significant architecture decisions in =docs/adr/NNN-title.org=.
+Start with [[file:../assets/ADR.org][the ADR template]].
+Keep machine-readable API contracts, such as OpenAPI specifications, in their appropriate source format and link to them from =docs/api.org=.
 
 * Traceability and approval
 

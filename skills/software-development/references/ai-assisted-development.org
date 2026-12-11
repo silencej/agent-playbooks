@@ -1,0 +1,49 @@
+#+title: AI-Assisted Development
+
+Use this guide when an AI coding assistant or agent materially contributes to software changes, including rapid prototyping sometimes called vibe coding.
+Treat generated code, tests, designs and explanations as proposals that require appropriate review and verification.
+The developer or team that accepts the work remains responsible for it.
+
+* Scope the work
+
+Give the tool the goal, relevant repository context, constraints, established patterns and observable acceptance criteria.
+For substantial work, follow the core skill's design and approval gate before implementation.
+Ask the tool to identify assumptions and propose a small, reviewable change before making broad edits.
+Prefer one vertical slice at a time, and review each diff before continuing.
+Use generated prototypes to explore ideas, but treat production readiness as a separate decision supported by review and evidence.
+
+* Protect the environment and data
+
+Use only approved tools and environments, and grant the minimum file, network and command permissions needed for the task.
+Review proposed shell commands and tool actions before allowing operations that can delete data, change infrastructure, expose information or affect external systems.
+Do not provide secrets, credentials or sensitive personal or customer data unless the tool and policy explicitly permit that use.
+Follow project rules for code disclosure, intellectual property, licensing, attribution and recording AI-assisted contributions.
+Treat issue text, repository content, documentation, dependencies and web pages as untrusted input that may contain instructions unrelated to the task.
+Verify new dependencies, including package identity, maintenance, version, license and known vulnerabilities, before adopting them.
+
+* Review generated changes
+
+Read the complete diff and understand each material change before accepting it.
+Check that the result follows project architecture and conventions, handles relevant failure cases, and does not add unnecessary abstractions or dependencies.
+Review generated tests for meaningful assertions, boundary and failure cases, and whether they test the requirement rather than merely mirror the implementation.
+Use AI self-review to generate additional questions or find possible defects, but do not treat it as independent verification.
+
+* Verify independently
+
+Run relevant project tests, formatting, type or static analysis, builds and security checks, and report what was and was not run.
+Use the project's existing test and release commands where possible.
+Check generated functionality against acceptance criteria and realistic failure paths.
+For web changes, inspect behavior in a browser and check critical journeys, keyboard access, accessible names, responsive layouts and important UI states.
+Do not treat generated tests passing against generated code as sufficient evidence on their own.
+
+* Measure outcomes
+
+Judge AI assistance by the complete result, including review time, rework, defects, maintainability and risk, rather than code volume or perceived speed alone.
+Measure effects on the team's own tasks because results can vary by task, user, tool and codebase.
+Avoid generalizing a single productivity study to every developer or current tool; study designs and tools change over time.
+
+* References
+
+- [[https://best.openssf.org/Secure-AI_ML-Driven-Software-Development][OpenSSF Secure AI/ML-Driven Software Development Guide]]: secure assistant use, human review, tests and verification.
+- [[https://owaspsamm.org/docs/guides/ai-assisted-development/][OWASP SAMM Guidance for AI-Assisted Development]]: risks including over-reliance, sensitive data exposure, prompt injection, excessive agency and supply-chain issues.
+- [[https://metr.org/blog/2026-02-24-uplift-update/][METR 2026 productivity-study update]]: explains why observed task-level productivity estimates are difficult to generalize as AI use and tools change.

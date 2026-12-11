@@ -9,8 +9,9 @@ This rule takes precedence over automatic documentation instructions in nested `
 
 ## Save question and answer exchanges
 
-When explicitly asked to save a question and answer, add the exchange to the project root's `faq.org`.
-Use separate Org headings for the question and answer, and include the date and a descriptive title.
+When explicitly asked to save a question and answer, preserve it in Org mode with the date, a descriptive title, and separate headings for the question and answer.
+If a related user guide can be combined with the FAQ without making the project-root `README.org` too long, put both there.
+Otherwise, save the exchange in the project root's `faq.org`.
 Keep these exchanges out of `inputs/index.org`.
 
 ## File format
@@ -46,7 +47,7 @@ Lists keep structured information readable on mobile screens, where wide table c
 Follow the [shared instructions](../AGENTS.md#save-prompt-history) when asked to save or organize project inputs.
 Grouping entries by source keeps their context easy to find, and splitting a growing section into a linked file keeps the index easy to scan.
 
-Use `faq.org` for explicitly requested question and answer exchanges, as described in [shared instructions](../AGENTS.md#save-question-and-answer-exchanges).
+Follow the [shared instructions](../AGENTS.md#save-question-and-answer-exchanges) to choose between the project-root `README.org` and `faq.org` for explicitly requested question and answer exchanges.
 
 For example, summarize a reported export failure in `inputs/index.org` and link to the customer ticket in its source system.
 If customer issues later need their own file, move the entry to `inputs/customer-issues.org` and link to the file from the index.

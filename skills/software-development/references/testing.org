@@ -18,9 +18,14 @@ Use existing tools unless there is a justified reason to change.
 
 * ATDD and TDD
 
-Define acceptance examples before implementation (Given/When/Then is optional).
-Map them to tests and tasks.
-In TDD establish Red with an observed expected failure, Green with a minimal correct implementation, then Refactor with behavior preserved.
+Acceptance Test-Driven Development (ATDD) is a collaborative, test-first practice in which product or customer, development, and testing perspectives define concrete examples of acceptable feature behavior before implementation.
+These examples clarify requirements and become acceptance criteria or tests.
+Automate acceptance tests when useful; examples may also guide manual verification.
+ATDD focuses on what the feature must do from a stakeholder's perspective.
+
+Test-Driven Development (TDD) uses focused code-level tests to guide how behavior is implemented.
+Establish Red with an observed expected failure, Green with a minimal correct implementation, then Refactor with behavior preserved.
+ATDD and TDD operate at different levels and can complement each other.
 If test-first is impractical, explain the exception and select an appropriate alternative.
 Use deterministic fixtures, isolated tests, controlled randomness and bounded waits.
 Mock only when useful; verify important real boundaries.
