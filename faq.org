@@ -1,12 +1,6 @@
 #+title: Frequently Asked Questions
 
-* 2026-12-04: Using skills in Codex, Claude Code, and Gemini CLI
-
-** Question
-
-How to use a skill in codex, claude, or agy?
-
-** Answer
+* How to use a skill in Codex, Claude, or agy?
 
 Assuming “agy” means Gemini CLI: after running =make install= in the playbooks checkout, the skills are linked for Codex, Gemini CLI, and Claude Code.
 
@@ -16,24 +10,17 @@ Assuming “agy” means Gemini CLI: after running =make install= in the playboo
 
 For the skills in this repository, the names include =software-development= and =web-development=.
 
-* 2026-12-11: Using the updated software-development skill in Codex and Claude Code
-
-** Question
-
-How to make Codex and Claude use the updated software-development skill?
-Do I need to exit all the existing sessions and then resume?
-
-** Answer
+* How to make codex and claude to use the update software development skill? Do I need to exit all the exisint sessions and then resume?
 
 To use the updated skill, invoke it directly:
 
-Codex: type =$software-development= or select it with =/skills=.
+Codex: type $software-development or select it with /skills.
 Codex detects skill changes automatically; restart Codex if the updated skill doesn’t appear.
-[[https://developers.openai.com/codex/skills/][Codex skill docs]]
+Codex skill docs (https://developers.openai.com/codex/skills/)
 
-Claude Code: run =/software-development=.
-Claude Code can pick up edits to existing skill files during a session; if it doesn’t, run =/reload-skills= if available or start a fresh session.
-[[https://code.claude.com/docs/en/skills][Claude Code skill docs]]
+Claude Code: run /software-development.
+Claude Code can pick up edits to existing skill files during a session; if it doesn’t, run /reload-skills if available or start a fresh session.
+Claude Code skill docs (https://code.claude.com/docs/en/skills)
 
 You don’t need to exit all sessions.
 For the most reliable use, refresh or restart just the session where you want the updated instructions.

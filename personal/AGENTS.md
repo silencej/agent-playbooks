@@ -33,9 +33,11 @@ Never use tables.
 
 ### Save question and answer exchanges
 
-When I explicitly ask you to save a question and answer, preserve it in Org mode with the date, a descriptive title, and separate headings for the question and answer.
-If a related user guide can be combined with the FAQ without making the project-root `README.org` too long, put both there.
-Otherwise, save the exchange in `faq.org` at the project root.
+When I explicitly ask you to save a question and answer, add it to the project-root `README.org` when a related user guide can be combined with the FAQ without making the file too long; otherwise, use the project-root `faq.org`.
+In the FAQ, use the question as the Org heading and put the answer directly beneath it.
+Do not add a date or separate Question and Answer headings to FAQ entries.
+When the FAQ grows large enough that readers have trouble scanning it, group related questions under top-level topic headings and use each question as a nested heading.
+Keep groups broad and recognizable, and add a table of contents only if it helps navigation.
 Do not save these exchanges in `inputs/index.org`.
 
 ### Save prompt history
