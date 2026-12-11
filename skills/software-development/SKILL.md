@@ -42,6 +42,16 @@ If scope, public contracts, security boundaries or major architecture must chang
 ## 4. Plan implementation
 
 Split approved work into small, reviewable vertical slices or testable increments, each delivering observable value or a verifiable capability. Map requirements to acceptance criteria, tests and tasks; identify dependencies, migration/rollback, compatibility and release criteria. Reuse tooling; justify significant new dependencies.
+
+### Makefile
+
+Create a `Makefile` for each new project as the discoverable, documented command interface.
+For an existing project, follow its conventions and add or extend the `Makefile` when needed to expose common project tasks.
+Include only useful targets, such as `install`, `dev`, `test`, `lint`, `build` and `clean`.
+Have targets delegate to the project's established tools, document prerequisites, and keep the Makefile as the single top-level task interface.
+
+### Incremental delivery
+
 Integrate regularly, seek feedback at useful checkpoints, and use team retrospectives to improve the delivery process when the work spans an ongoing team effort.
 Do not impose a named Agile framework or ceremony unless the project uses it or the user requests it.
 

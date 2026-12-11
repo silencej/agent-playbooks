@@ -36,6 +36,7 @@ Separate paragraphs with one empty line.
 Follow the DRY principle by explaining each idea in one place and referring readers there when needed.
 Group related ideas together and order them so readers can follow the explanation or complete the task.
 Keep each rule next to its rationale and examples so readers can understand the idea in one place.
+Use headings to separate distinct topics or rules when that improves scanning; avoid adding headings to short, coherent sections without a navigation need.
 
 ## Lists for mobile reading
 
