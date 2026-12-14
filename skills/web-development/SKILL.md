@@ -29,6 +29,8 @@ Do not let missing skill files bypass approval or verification.
 Read `references/web-design.md`.
 Establish the site/application purpose, audiences, conversions or user outcomes, critical flows, page inventory and URL structure, content needs, localization, accessibility, device and browser support, and measurable quality targets.
 Reuse the existing design system; do not silently redesign unrelated UI.
+Design mobile-first: establish content priority, navigation and core interactions for the smallest supported viewport, then progressively enhance for larger screens.
+Choose breakpoints based on content and layout needs, and account for touch input, readable text and constrained network or device capabilities.
 Define loading, empty, error, success, permissions and offline states where relevant.
 For substantial UI changes, prepare wireframes or a layout specification before implementation and include them in the core approval package.
 Use `assets/WEB-DESIGN.md` as a supplement to the core SPEC, not a competing specification.
