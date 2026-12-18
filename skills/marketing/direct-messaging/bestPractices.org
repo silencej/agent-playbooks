@@ -1,0 +1,47 @@
+#+TITLE: Direct Messaging Best Practices
+
+* Choose the channel for the customer's need
+
+- Classify the communication's purpose, such as service information or promotion, before planning permissions and controls.
+- Do not label a promotional message as transactional to avoid marketing requirements.
+- Use email for material that benefits from explanation, links, references, or a considered response.
+- Use SMS for concise, timely messages that recipients reasonably expect and can act on quickly.
+- Consider the interruption cost, urgency, customer preference, accessibility, and ability to reply before choosing SMS.
+- Avoid sending the same message through both channels by default.
+
+* Govern audience permissions and preferences
+
+- Record the contact source, purpose, channel, permission or other applicable basis, relevant timestamp, and current preferences.
+- Keep email and SMS permissions and opt-out states separate unless the documented permission clearly and validly covers both channels.
+- Do not treat a service contact field as blanket consent to promotional messages.
+- Do not use purchased or scraped contact lists as a shortcut to audience development.
+- Maintain suppression lists and synchronize opt-outs across tools before sending.
+- Collect only contact data needed for the agreed communication and protect it from unrelated uses.
+
+* Make messages expected and useful
+
+- Set a clear reason to receive the messages and match each message to the recipient's relationship, stage, and stated preferences.
+- Identify the sender and explain the next action plainly.
+- Set a sensible frequency and review replies, unsubscribes, opt-outs, complaints, and fatigue signals.
+- Honor opt-outs promptly and do not route around them through a different sender, list, or channel.
+- Provide a reply path or support route appropriate to the message.
+
+* Measure business outcomes and channel health
+
+- Track delivered messages, engagement, replies, qualified inquiries, sales outcomes, opt-outs, complaints, bounces, and cost as distinct measures.
+- Compare channel outcomes with the intended audience and a baseline; do not equate opens, delivery receipts, or clicks with demand.
+- Attribute shared email/SMS journeys carefully and avoid counting the same customer action twice.
+- Review results by segment and message purpose before changing frequency or expanding the audience.
+
+* Check rules before sending
+
+- Identify the recipient jurisdictions, sender location, message purpose, platform, and carrier before assessing requirements.
+- Verify current official legal requirements and provider rules for permission, sender identification, unsubscribe or opt-out handling, timing, and record retention.
+- Treat U.S. requirements as U.S.-specific and do not assume they apply in other markets.
+- Obtain qualified legal review when the campaign's legal basis or obligations are unclear.
+
+* Related channel guidance
+
+- [[file:email/SKILL.md][Email marketing]] and [[file:email/bestPractices.org][email best practices]].
+- [[file:sms/SKILL.md][SMS marketing]] and [[file:sms/bestPractices.org][SMS best practices]].
+- The [[file:../../../../slazie/clients/slazie/marketing/docs/campaignSOP.org][Slazie Marketing campaign SOP]] owns operational approval, testing, and campaign release controls.

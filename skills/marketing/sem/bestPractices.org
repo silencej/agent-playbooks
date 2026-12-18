@@ -1,0 +1,58 @@
+#+TITLE: Search Engine Marketing Best Practices
+
+* Define the campaign's job
+
+- Specify the target buyer, offer, geographic market, buying intent, and business outcome before choosing keywords or campaign types.
+- Agree what counts as a conversion, such as a relevant inquiry that sales accepts, rather than optimizing only for clicks or form submissions.
+- Set a spend cap and a review period that fit the available evidence and the client's ability to follow up.
+- Confirm that the offer, service area, capacity, and landing page can support the demand the campaign seeks.
+
+* Match intent, ads, and landing pages
+
+- Group queries by the need and next action they express.
+- Match each ad's claims and call to action to the query and the destination page.
+- Use search-term reports and negative keywords to identify irrelevant demand and protect the budget.
+- Keep the landing page clear about who the offer serves, what is included, where it is available, and how to inquire.
+- Use accurate, approved claims and follow the advertising platform's current editorial and category policies.
+
+* Measure qualified outcomes
+
+- Configure conversion measurement before launch and confirm that it records the intended action correctly.
+- Where authorized and supported, feed sales acceptance or other downstream outcomes back into campaign measurement.
+- Track impressions, clicks, cost, inquiries, accepted inquiries, quotes, and sales as distinct stages with clear denominators.
+- Separate platform attribution from incremental impact; use a suitable comparison or experiment when the decision requires causal evidence.
+- Account for media spend, tools, campaign management, client follow-up, and the cost of serving resulting customers.
+
+* Operate with bounded learning
+
+- Begin with a focused campaign and a spend limit proportionate to the test.
+- Review actual queries and lead outcomes before expanding keywords, locations, campaign types, or automated bidding.
+- Change one or a small number of related variables at a time so results remain interpretable.
+- Pause or revise work when the campaign attracts irrelevant inquiries, the tracking is unreliable, the client cannot follow up, or the agreed cap is reached.
+- Do not promise rankings, lead volume, sales, or return on ad spend.
+
+* Use automation and AI carefully
+
+- Use automated bidding only with a clear conversion goal, reliable conversion data, and a budget the client has approved.
+- Review automatically generated text, images, search themes, and landing-page selections for accuracy, policy compliance, brand fit, and relevance.
+- Keep changes to live budgets, ads, or targeting subject to explicit authorization.
+
+* Google Ads in AI-powered Search
+
+Google's current guidance says eligible Search, Shopping, and Performance Max campaigns may serve in AI Overviews and AI Mode.
+Advertisers cannot separately target or opt out of those placements.
+Keep these placements within the relevant Google Ads campaign plan and review aggregate reporting, including search terms, clicks, conversions, and cost.
+Google says its AI-generated explainers are not advertiser-written or editable assets.
+Verify current availability by geography and language before making plans.
+[[https://support.google.com/google-ads/answer/18826097][Google Ads guidance on AI-powered Search experiences]] (reviewed 2026-12-11).
+
+* Geography and platform availability
+
+- Verify that the advertising platform supports the client's account, billing location, target market, language, and offer category.
+- For China or other markets where major search platforms differ, identify the actual platform customers use and consult its current official advertiser guidance.
+- Do not assume a technique, audience, or campaign type transfers across advertising platforms.
+
+* Related guidance
+
+- Cross-channel marketing principles: [[file:../bestPractices.org][Marketing best practices]].
+- Paid placements in AI assistant products: [[file:../ai-platform-ads/SKILL.md][AI-platform ads]].

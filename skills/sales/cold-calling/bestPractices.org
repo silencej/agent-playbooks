@@ -1,0 +1,41 @@
+* Cold calling best practices
+
+** Prospect selection
+
+- Define a focused customer segment, its fit criteria, observable buying signals, and disqualifying conditions before building a call list.
+- Contact a prospect only when there is a clear business reason, and record the source, freshness, and relevance of the contact information.
+- Validate a small sample of records before expanding the list or buying a larger data package.
+- Treat a public business listing, valid phone number, or sales-tool score as neither consent to marketing nor proof of purchase intent.
+- Record refusals, requests to stop, and complaints in a suppression list and honor them across relevant follow-up channels.
+
+** Call conversation
+
+- Briefly identify yourself and your business, explain why you are calling this company, and ask whether now is a convenient time.
+- Do not imply a referral, existing relationship, or prior permission that you do not have.
+- Ask one specific question about the prospect's current approach or challenge before deciding whether to explain the offer.
+- Keep the first conversation focused; avoid a long feature pitch before establishing relevance.
+- When there is a fit, suggest one clear, low-effort next step and get the prospect's agreement.
+- If the prospect declines, end politely without arguing or switching numbers or channels to keep pursuing them.
+- Send materials or continue through another channel only when the prospect agrees and the channel is appropriate.
+
+** Workflow and measurement
+
+- Interleave prospect research, calls, consent-based follow-up, CRM stage updates, and referral work instead of optimizing for call volume alone.
+- Track list screening, connection, qualified conversations, agreed next steps, meetings held, resulting opportunities, refusals, and complaints.
+- Track time and cost per qualified opportunity; connection rate or dial count alone does not show commercial effectiveness.
+- Review a sample of call outcomes and records regularly, then adjust the segment, message, or next step when a funnel stage underperforms.
+- Do not scale automated dialing, AI voice marketing, bulk SMS, or automated social-contact requests until the applicable rules and lawful basis are confirmed.
+
+** Mainland China compliance
+
+- The Consumer Rights Protection Law Implementation Regulations prohibit business operators from making commercial marketing calls to consumers without consent.
+- When consumers agree to receive commercial calls, provide a clear and convenient cancellation method and stop calling promptly when they cancel.
+- MIIT's call-center notice restricts call-center businesses from providing commercial marketing outbound calls; a vendor's calling feature does not by itself establish that a proposed use is permitted.
+- Before using personal information, commercial databases, or automated decision-making, confirm the data source, purpose, applicable basis, notice, refusal mechanism, and required records.
+- Requirements may depend on the contact, data source, service model, and channel; check current rules for the actual campaign before deployment.
+
+** References
+
+- [Consumer Rights Protection Law Implementation Regulations, Article 24](https://xzfg.moj.gov.cn/front/law/detail?LawID=1708).
+- [MIIT Notice on Strengthening Call Center Business Management](https://hubca.miit.gov.cn/zwgk/dxhhlwgl/art/2020/art_b18ae5ae8f7c4bbc8888265b6f7cd884.html).
+- [Personal Information Protection Law](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html).

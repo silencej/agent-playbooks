@@ -1,0 +1,52 @@
+#+TITLE: AI-Platform Advertising Best Practices
+
+* Define the channel clearly
+
+- Use this guide for paid placements sold within AI assistant products or AI-native conversational experiences.
+- Keep organic AI-search visibility under [[file:../seo-geo/bestPractices.org][SEO-GEO]].
+- Keep ordinary paid search campaigns and AI-assisted ad production under [[file:../sem/bestPractices.org][SEM]].
+- Use the platform's current product name rather than inventing labels such as “Gemini Ads” when the platform describes the inventory as Google Ads in AI Overviews or AI Mode.
+
+* Qualify the opportunity before buying
+
+- Identify the customer intent or decision context the platform can reach and whether it matches the client's offer.
+- Verify account, geography, language, advertiser-category, audience, format, and landing-page eligibility from current official sources.
+- Compare the platform's reach and buying model with existing channels and the client's ability to handle resulting inquiries.
+- Set a test budget, duration, primary conversion, and stopping condition before committing spend.
+
+* Protect trust and offer accuracy
+
+- Keep ad claims consistent with the approved offer and destination page.
+- Check current platform rules for sensitive categories, targeting, data use, ad labeling, and brand suitability.
+- Do not imply that a platform's model recommends or endorses the advertiser.
+- Do not assume advertisers can access private conversations or use them for targeting; follow the platform's stated data controls and terms.
+- Review AI-generated or platform-generated creative and explanations where review is available, and check that landing pages support every claim.
+
+* Measure outcomes rather than novelty
+
+- Record spend, impressions, clicks, inquiries, qualified inquiries, quotes, and sales separately.
+- Distinguish the platform's attributed results from new customers, incremental conversions, and collected revenue.
+- Use conversion APIs, pixels, CRM imports, or third-party measurement only when available, properly configured, and authorized.
+- Compare results with a baseline or a suitable alternative channel when deciding whether the platform merits further spend.
+- Treat early case studies and platform-reported averages as hypotheses for the client's own test, not forecasts.
+
+* ChatGPT Ads
+
+As of 2026-12-11, OpenAI describes ChatGPT Ads as a paid advertising platform, with ads kept separate from ChatGPT's answers and advertiser measurement tools that include the OpenAI Pixel and Conversions API.
+Market access, advertiser eligibility, campaign objectives, formats, and measurement options can change; verify them in current OpenAI materials before proposing or launching a campaign.
+[[https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/][OpenAI's ChatGPT Ads platform update]] (published 2026-08-31).
+[[https://openai.com/index/new-chatgpt-ads-format-and-measurement/][OpenAI's ad formats and measurement update]] (published 2026-10-05).
+[[https://openai.com/policies/ad-policies/][OpenAI advertising policies]].
+
+* Google Ads in AI Search
+
+Google Ads in AI Overviews and AI Mode are covered under [[file:../sem/bestPractices.org::*Google Ads in AI-powered Search][SEM's Google AI Search guidance]].
+Google says eligible existing Search, Shopping, and Performance Max campaigns may serve there and cannot be targeted or excluded separately.
+Do not treat this as a separate “Gemini Ads” buying platform unless Google introduces and documents a distinct product.
+[[https://support.google.com/google-ads/answer/18826097][Google Ads guidance on AI-powered Search experiences]] (reviewed 2026-12-11).
+
+* Related guidance
+
+- Marketing strategy and customer fit: [[file:../bestPractices.org][Marketing best practices]].
+- Organic search and generative answers: [[file:../seo-geo/bestPractices.org][SEO-GEO best practices]].
+- Paid search campaign operations: [[file:../sem/bestPractices.org][SEM best practices]].

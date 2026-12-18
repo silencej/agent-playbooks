@@ -1,0 +1,17 @@
+#+TITLE: Skills
+#+OPTIONS: toc:2
+
+* Skill guides
+
+- [[file:businessDevelopment/SKILL.md][Business development]] — a reusable skill for opportunity discovery, business models, and commercial decisions.
+- [[file:productManagement/SKILL.md][Product management]] — product strategy, prioritization, roadmaps, performance and lifecycle decisions.
+- [[file:marketing/SKILL.md][Marketing]] — routes strategy and channel work to its specialist skills.
+  - [[file:marketing/seo-geo/SKILL.md][SEO-GEO]] — organic visibility in search engines and AI-generated answers.
+  - [[file:marketing/sem/SKILL.md][SEM]] — paid search planning, campaigns, and measurement.
+  - [[file:marketing/ai-platform-ads/SKILL.md][AI-platform ads]] — advertising within AI assistants and conversational products.
+  - [[file:marketing/direct-messaging/SKILL.md][Direct messaging]] — email and SMS campaign strategy.
+    - [[file:marketing/direct-messaging/email/SKILL.md][Email marketing]].
+    - [[file:marketing/direct-messaging/sms/SKILL.md][SMS marketing]].
+- [[file:pitch/SKILL.md][Pitch design]] — prepare and review persuasive pitches for a defined audience and time limit.
+- [[file:sales/README.org][Sales]] — qualification, follow-up, proposals, and commercial progression.
+  - [[file:sales/cold-calling/SKILL.md][Cold calling]] — focused prospecting conversations and follow-up.

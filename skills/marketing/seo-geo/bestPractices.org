@@ -1,0 +1,110 @@
+#+TITLE: SEO-GEO Best Practices
+
+* Scope and shared foundations
+
+SEO focuses on organic discovery in conventional search engines.
+GEO is a practical, evolving label for discoverability in generative search and AI-generated answers; it does not identify one universal ranking system or optimization recipe.
+
+Many foundations overlap: pages must be accessible and indexable where required, content should be accurate and useful, and the business's expertise should be clear.
+Keep platform-specific requirements and results separate because one system's visibility does not establish visibility in another.
+
+- Measure conventional search impressions, clicks, queries, and qualified outcomes separately from AI citations, referrals, and assisted conversions.
+- Do not promise rankings, citations, or inclusion in generated answers.
+- Verify current guidance from each platform before making platform-specific recommendations.
+- Google states that its generative Search features use core Search ranking and quality systems and do not require special AI markup or =llms.txt=.
+  [[https://developers.google.com/search/docs/fundamentals/ai-optimization-guide][Google's generative AI Search guidance]] (reviewed 2026-12-11).
+
+Use this guide when publishing or revising service, location, or product pages.
+Start with the pages that lead to qualified inquiries, bookings, or sales.
+Make business visibility a recurring priority for 2027 by reviewing key pages, business profiles, and booking paths when services, hours, or availability change.
+
+* Plan and write the page
+
+- Identify the buyer question and the action the page should support.
+  Explain who the offer serves, what is included, where it is available, and how to proceed.
+- Give each priority page a descriptive title and main heading.
+  Answer related questions on the same page when they help the buyer make the same decision.
+  Use original examples, verified results, and current terms where available.
+- Link to the page from relevant navigation, service pages, or supporting articles.
+  Use link text that describes what readers will find.
+  [[https://developers.google.com/search/docs/fundamentals/seo-starter-guide][Google Search SEO starter guide]].
+- On 2026-11-12, Google introduced Gemini 4 Hydrogen and described it as its largest Search model upgrade to date.
+  Google says Search better handles multi-part questions, specific instructions, and imperfect wording, and can find supporting pages across related subtopics.
+  Address the constraints buyers actually combine, such as what you repair, where you travel, and how soon they can book.
+  [[https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/][Google's Gemini 4 Hydrogen announcement]].
+
+* Check search eligibility
+
+- Open the public URL and verify that it returns HTTP 200 and that the main content, links, and next step work on mobile.
+  Make important offer details available as readable text.
+- Use Search Console URL Inspection to check the live page and Google's indexed version.
+  Investigate crawl blocks, unintended =noindex= directives, or a different Google-selected canonical URL before requesting indexing.
+  Include preferred, indexable URLs in the XML sitemap.
+  [[https://support.google.com/webmasters/answer/9012289][Search Console URL Inspection]].
+- Add supported structured data where it describes visible page content.
+  Validate markup for eligible rich results with Google's Rich Results Test.
+  [[https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data][Google's structured data guide]].
+- For Google AI Overviews and AI Mode, check that the page is indexed and eligible to appear with a snippet.
+  Review the site's inclusion setting for generative AI features in Search Console.
+  Apply the same SEO fundamentals and skip AI-specific markup or files for Google Search.
+  [[https://developers.google.com/search/docs/fundamentals/ai-optimization-guide][Google's guide to generative AI in Search]].
+
+* Maintain business profiles and booking paths
+
+- Verify the Google Business Profile for each eligible business or location.
+  Keep categories, service details, regular and special hours, and contact information current.
+  [[https://support.google.com/business/answer/7091][Google's local ranking guidance]].
+- Test the preferred booking link from the profile.
+  Confirm that it opens the correct location or service, reflects current availability, and reaches a confirmation.
+  Keep staff who answer calls informed about services, prices, and openings.
+  [[https://support.google.com/business/answer/6218037][Business Profile booking links]].
+- On 2026-11-16, Google announced that Ask Maps can look for appointments online or call nearby businesses, initially in the U.S. for categories including beauty, pet care, auto repair, and home repair.
+  Check current market and category availability, and track calls and bookings alongside site visits.
+  [[https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/][Google's November 2026 Ask Maps announcement]].
+- On 2026-11-10, OpenAI introduced Businesses in ChatGPT in beta.
+  Eligible owners and authorized representatives can claim and verify a profile through Business Hub, manage business information, and review available engagement insights.
+  Maintain the Google Business Profile and keep shared facts, such as the business name, services, and website, consistent across the website and both profiles.
+  Treat ChatGPT profile engagement as a separate discovery measure from Google rankings.
+  [[https://openai.com/index/introducing-businesses-chatgpt/][OpenAI's launch announcement]] and [[https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt][OpenAI's setup guide]].
+
+** Example of sustained local visibility
+
+- A mobile glass repair business started with no local Google presence after its owner moved into the area.
+  In the example shared in November 2026, the business had reached 76 Google reviews and had a stronger Google presence, as reported.
+- Over that period, the owner added two service vans and brought his son into the business.
+  The example illustrates the value of maintaining visibility over time, while the contribution of search to the expansion is unknown.
+
+* Test customer actions through verified agents
+
+- Test the full public journey from the landing page through inquiry, booking, or checkout.
+  Use clear field and button labels, show availability and applicable terms or totals before submission, and confirm successful actions.
+- If verified agent traffic fails during the journey, use CDN and firewall logs to identify the blocked step.
+  Use the provider's documented verification method and scope any change to the routes needed for the customer action.
+  Retain authentication, rate limits, and fraud controls.
+  Review Googlebot indexing and Google-Agent customer visits as separate access decisions.
+  [[https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent][Google-Agent access guidance]] and [[https://developers.openai.com/commerce/agent-access][OpenAI cloud browser access guidance]].
+- For retail checkout, keep product feeds, prices, and inventory aligned with the website.
+  Check current integration eligibility before planning agent-assisted payments.
+  Work with payment and risk providers to investigate false declines.
+  OpenAI introduced ChatGPT Wallet on 2026-11-13, initially for eligible U.S. ChatGPT Pro subscribers, with user approval required for each purchase.
+  [[https://openai.com/index/introducing-chatgpt-wallet/][ChatGPT Wallet launch]] and [[https://developers.openai.com/commerce/guides/accept-payments][OpenAI merchant checkout guidance]].
+
+* Measure results and diagnose changes
+
+- Record which URLs changed, when they changed, and which customer outcomes the edits are intended to improve.
+  Compare Search Console impressions and clicks by page and query with qualified inquiries, bookings, or sales for the same period.
+  Use the Generative AI performance report where available to examine visibility in Google's AI features.
+  [[https://developers.google.com/search/docs/fundamentals/ai-optimization-guide][Google's AI search measurement guidance]].
+- When traffic drops, identify the affected pages and queries, check indexing and recent site changes, and compare the timing with Google's Search Status Dashboard.
+  For a suspected core-update impact, wait at least one full week after the rollout ends, then compare a full post-rollout week with a week before the rollout began.
+  [[https://status.search.google.com/][Google Search Status Dashboard]] and [[https://developers.google.com/search/docs/appearance/core-updates][Google's core-update guidance]].
+- Google's November 2026 core update began on 2026-11-10 and applies globally across languages.
+  As of 2026-11-19, the dashboard showed no completion notice, and Google estimated the rollout could take up to two weeks.
+  [[https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc][November 2026 rollout status]].
+
+* Review drafts with Gemini Skills
+
+- Use a shared skill for repeatable editorial checks against an approved style guide and verified offer facts.
+  Gemini Skills can be shared with others and can include references from Google Drive, Gemini notebooks, Google Photos, and uploaded files.
+  Review the skill and its references before sharing, limit access to the people who need it, and verify generated claims before publishing.
+  [[https://support.google.com/gemini/answer/17094296][Google's guide to creating and sharing Gemini Skills]].

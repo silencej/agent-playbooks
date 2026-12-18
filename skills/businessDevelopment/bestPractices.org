@@ -1,0 +1,749 @@
+#+TITLE: Slazie Business Development — Business Model Design and Validation
+#+DATE: 2026-11-18
+#+OPTIONS: toc:3
+
+* Skill purpose and ownership
+
+Business Development is a reusable skill, documented under =skills/businessDevelopment/=.
+It helps apply customer, market, partner, operating and financial evidence to a product or client commercial decision.
+
+The founder or designated business owner is accountable for commercial choices.
+Business Development connects customer, market, partner, operating and financial evidence into a business model.
+Marketing contributes segmentation, positioning and channel evidence; Sales contributes buying behavior and deal evidence.
+Product and Operations establish deliverability and capacity; Finance contributes costs, margins, cash and pricing economics.
+One person may perform several roles in a small business, but each decision still needs an accountable owner.
+
+Keep Slazie's own corporate strategy under =clients/slazie/strategy/=.
+This skills workspace owns reusable Business Development guidance; client-specific analysis belongs in the client's workspace.
+Use [[file:businessModel.org::*Customer Discovery guide][Customer Development]] for detailed research and [[file:../../../slazie/products/maas/websites/bestPractices.org][MaaS website best practices]] for website implementation and improvement.
+Business Development supplies the commercial analysis; [[file:../../../slazie/products/maas/README.org][MaaS]] and the [[file:../../../slazie/products/sales/README.org][Sales service proposal]] define the related Slazie offers.
+
+See [[file:businessModel.org::*Applying the workflow][Business Development workflow guidance]] and the Marketing & Sales handoff.
+
+* Operating principles
+
+- Start from a consequential customer problem rather than a desired feature, technology or channel.
+- Distinguish observed behavior, customer-reported claims, interpretation, hypotheses and demonstrated outcomes.
+- Reuse existing evidence and scale research to uncertainty and the cost of being wrong.
+- Use one commercial brief with linked evidence rather than duplicating reports for every framework.
+- Seek contrary evidence, including a working existing solution or insufficient value to justify switching.
+- Sell only outcomes and scope that can actually be delivered.
+- Use manual delivery to test value before automating a repeated workflow.
+- Combine focused research, customer conversations, building, sales attempts, delivery and feedback in short learning cycles.
+- Make a useful artifact or offer early; do not make exhaustive analysis a prerequisite for showing something to a target buyer.
+- Validate the specific product or client offer under consideration.
+- Separate paid demand, accepted delivery, repeat purchase, profitability and product–market fit.
+- Keep the client's commercial choices and operating permissions explicit.
+
+* Business and product development hierarchy
+
+This guide focuses on commercial discovery and business model design and validation.
+Business Development, New Product Development and Product Management are related disciplines, not synonyms.
+
+- Business Development explores and develops commercial opportunities through customers, markets, offers, partnerships, channels and business economics.
+  In this Slazie capability, the main job is to connect evidence about customers, market, offer, delivery and economics to a commercial decision.
+- New Product Development is the broader process of taking an opportunity from discovery through design, development, verification, launch and improvement.
+- Product Management is the ongoing accountability for product value, priorities, roadmap, requirements, adoption and lifecycle outcomes.
+  It operates through discovery and delivery rather than replacing either one.
+
+Use this sequence to connect the disciplines and keep the decisions in order.
+The detailed guidance below expands these steps; apply only the analysis needed to change the decision.
+
+** 1. Set direction and constraints
+
+The founder or business owner sets the purpose, strategic fit, near-term priorities, non-priorities and investment limits.
+The CEO should stay close to customers and early sales so that direction reflects buying behavior as well as internal plans.
+Match people, cash and attention to the stated priorities.
+
+** 2. Select a reachable opportunity
+
+Compare customer problems, market conditions, substitutes, competition, regulatory or operating constraints, founder capabilities and buyer access.
+Choose one initial segment and one commercial decision rather than advancing several unrelated ideas at once.
+Technology can create opportunities, but it does not remove the need to establish customer value and a viable buying path.
+
+** 3. Understand the customer and current work
+
+Observe a recent task, purchase, failure, delay or workaround.
+Identify the user, beneficiary, buyer, budget owner, approver and other people who affect adoption.
+Record triggers, frequency, consequences, alternatives, switching effort, available budget and the reason to act now.
+Use interviews to understand behavior and context; use actual actions and records to check reported intent.
+
+** 4. Define the value, offer and business model
+
+Describe the customer outcome before choosing a feature, technology or marketing channel.
+Define the offer, acceptance criteria, exclusions, customer responsibilities and how it compares with current alternatives.
+Connect customer segments and value propositions to delivery activities, resources, partners, acquisition, revenue, costs and cash collection.
+Check whether the promised value can be delivered at an acceptable cost, risk and level of support.
+
+** 5. Test the riskiest assumption before increasing investment
+
+State a falsifiable hypothesis with a specific audience, behavior or outcome, measure, denominator, observation period and decision rule.
+Test foundational assumptions first: whether the problem exists and matters, whether the offer is preferable to current alternatives, whether a buyer will commit, and whether delivery can work economically.
+Choose the cheapest credible test, set time and spending limits, and distinguish positive, negative and inconclusive evidence.
+Customer interviews provide context; prototypes test experience or feasibility; paid pilots and purchases provide stronger evidence of willingness to pay.
+
+** Build, sell, deliver, and learn in short cycles
+
+Combine customer conversations and targeted research with making something the buyer can react to or use.
+Build the smallest useful artifact for the next decision, such as a manual service, concrete offer, quote, landing page, mockup, prototype or narrow software feature.
+Show it to qualified buyers, watch what they do, make a sales attempt when appropriate, and deliver the agreed value before deciding what to build next.
+Record what buyers actually did, what they paid or committed, where they needed help, what changed during delivery, and what happened after use.
+Update the business model and next experiment from this evidence; do not confuse an artifact being built, a positive interview, or a page going live with validated demand.
+Use the loop to decide whether to build, revise, sell, deliver, research further, or stop.
+
+Y Combinator's startup advice similarly emphasizes launching a useful early version, talking to users and iterating; it also allows an MVP to begin as a landing page or spreadsheet rather than a finished software product.
+Apply that as a practical approach, not a requirement to launch prematurely or expose customers to unsafe, misleading, or incomplete service.
+[[https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice][YC's essential startup advice]] and [[https://www.ycombinator.com/library/6f-how-to-plan-an-mvp][YC's guidance on planning an MVP]].
+
+** Validate value, willingness to pay, delivery economics, and repeatability
+
+For each offer, test whether the problem matters, a buyer chooses the offer over current alternatives, and the buyer makes a real commitment at a stated price.
+Use actual quotes, deposits, purchases or paid pilots to assess willingness to pay; treat compliments, survey answers and hypothetical price reactions as weaker evidence.
+Deliver the agreed scope and record acceptance, customer use, time, founder labor, rework, external costs, support and contribution at the actual price.
+If the offer depends on recurring value, track repeat use, renewal, expansion or referral behavior across a defined period and customer group.
+Apply these tests to the product or client offer under consideration.
+Use product–market fit as a longer-term evidence judgment based on repeated customer value and viable economics, not a single interview, prototype, sale or successful pilot.
+Set measures and decision rules for the specific offer before each test; negative or inconclusive results inform the next choice but do not validate demand.
+
+Distinguish a proof of concept, a prototype, a minimum viable product and a pilot.
+A proof of concept addresses technical or delivery feasibility.
+A prototype explores an experience or design.
+An MVP is the smallest usable customer-facing offering that tests an important value or business assumption.
+A pilot is a bounded real-world engagement with agreed scope, support and evaluation.
+Do not present a smoke test or a nonfunctional prototype as a delivered product.
+
+** 6. Develop and manage the product at the right level
+
+Keep product strategy, roadmap, requirements and project execution separate but connected.
+Product strategy describes the customer, value, market, business model, capability and success measures.
+The roadmap sequences outcomes and initiatives.
+Requirements specify user needs, use cases, behavior and acceptance criteria.
+Use short development cycles and user feedback for execution, with stronger lifecycle gates where technical, regulatory, safety or investment risk justifies them.
+
+** 7. Sell, deliver and learn in the market
+
+Start with a focused acquisition and sales path grounded in how the chosen buyers discover, evaluate and purchase.
+Track qualified demand, accepted opportunities, proposals, wins, delivery acceptance, collection, repeat purchase and referrals separately.
+Feed objections, lost deals, delivery effort and customer outcomes back into the offer and product.
+Avoid testing many channels at once before the offer, message and buyer fit are understood.
+
+** 8. Review the portfolio and choose the next commitment
+
+At each review, decide whether to proceed, learn more, revise, hold or stop.
+Compare expected customer value, evidence, strategic fit, capacity, economics and downside risk across initiatives.
+Use small reversible commitments when uncertainty is high and protect the business from commitments that threaten its runway.
+Do not continue solely because of prior effort, and do not treat a score, forecast or successful prototype as customer validation.
+
+Use fixed interview counts, market scores, portfolio percentages, smoke-test budgets and financial ratios only as context-specific heuristics.
+Set thresholds from the decision, market, baseline, risk and cost of being wrong rather than treating classroom examples as universal rules.
+
+* 1. Diagnose the business and the buyer
+
+An SME or solopreneur struggling to obtain suitable leads is a starting hypothesis, not a complete diagnosis.
+Investigate demand, positioning, qualification, price, follow-up, product performance, delivery capacity and payment collection separately.
+Ask the buyer to explain recent wins, losses, stalled inquiries and purchases of outside help before presenting a solution.
+
+- Context: Current offer, geography, languages, sales cycle, delivery capacity and material constraints.
+- People: User, beneficiary, budget holder, decision maker, approver and possible adoption blocker.
+- Problem: Recent example, frequency, consequence, current workaround and reason to act now.
+- Alternatives: Internal staff, agencies, software, manual work and doing nothing.
+- Economics: Current spending, observed effort, rework, contract value and collection behavior where available.
+- Contrary evidence: Enough demand, full capacity, effective existing follow-up or a problem too small to fund.
+
+Use why questions to investigate causes and check each explanation against examples.
+Five whys is a questioning aid, not a requirement to invent one root cause.
+An aspiration to talk to 100 people is a learning plan, not a validation threshold.
+Review findings after each small batch and recruit around the remaining uncertainty.
+
+** Behavior-based archetypes and personas
+
+Prioritize situation, buying trigger, workflow, constraints and purchasing behavior over decorative demographic detail.
+Example archetype: an owner-led B2B firm receiving referrals, with proposals that have no next action and a founder who approves purchases personally.
+An otherwise similar firm receiving no inquiries may need a different intervention.
+These are examples to test, not established Slazie customer findings.
+
+Record sources, dates and exceptions and update archetypes as evidence changes.
+Research-based personas can also describe behaviors and evolve; the problem is invented stereotypes rather than the persona format itself.
+Include demographics, language, location and accessibility when they materially affect the task or buying decision.
+
+* 2. Define customer value and the offer
+
+Identify the current situation, desired change, alternatives, cost of inaction and evidence that the buyer values improvement.
+Express the solution as a useful result before describing the delivery technology.
+For example, an accepted prospect-research package is a deliverable; AI is one possible implementation method.
+
+- Separate perceived value, demonstrated benefit and benefit actually realized by the customer.
+- Establish whether the buyer will commit money, time and required access.
+- Define scope, acceptance criteria, exclusions, customer inputs and the result reviewer.
+- Test problem–user fit, problem–solution fit and feature–user fit separately.
+- Check whether the result can be delivered at an acceptable cost and risk.
+- Respect customer perceptions while checking factual assumptions and other stakeholders' needs.
+  Perceived value does not override delivery limits or evidence.
+
+Map advantages such as domain expertise, legitimate buyer access, relationships and reusable delivery knowledge.
+Use Ash Ali and Hasan Kubba's /The Unfair Advantage/ as a discovery lens rather than proof of defensibility.
+
+* 3. Separate the business model, revenue model and revenue streams
+
+** Business model: the whole value-creation system
+
+Describe customer segments, value proposition, channels, relationships, key activities, resources, partners, cost structure and revenue streams.
+Check that the activities, dependencies and capacity can support the promised outcome.
+This nine-element framing follows Strategyzer; the application examples here are local choices.
+
+*** Business Model Canvas — 商业模式画布
+
+The Business Model Canvas summarizes how one business model creates, delivers and captures value on one page.
+Use [[https://www.strategyzer.com/library/the-business-model-canvas][Strategyzer's official framework]] to connect nine blocks rather than treating them as independent lists.
+The framework is a description of assumptions and evidence, not proof that the business will work.
+
+1. Customer Segments — 客户细分: Who are the users, beneficiaries and paying buyers?
+2. Value Propositions — 价值主张: What useful outcome makes each segment choose the offer?
+3. Channels — 渠道: How do customers discover, buy and receive the offer?
+4. Customer Relationships — 客户关系: How are customers supported, retained and engaged?
+5. Revenue Streams — 收入来源: Who pays, for what and on what charging basis?
+6. Key Resources — 核心资源: What people, assets, knowledge, rights and systems enable delivery?
+7. Key Activities — 关键活动: What essential work creates and delivers the promised value?
+8. Key Partnerships — 重要伙伴: Which external parties supply essential capabilities or access?
+9. Cost Structure — 成本结构: What fixed and variable costs sustain this model?
+
+The market-facing blocks describe customers, value, channels and relationships.
+Resources, activities and partners explain delivery; revenue and costs connect both sides economically.
+Changing the customer or promise can require changes across the whole canvas.
+
+*** Uber illustration from the supplied canvas
+
+The supplied example illustrates a multi-sided platform connecting riders and drivers.
+Its claims are summarized as teaching hypotheses, not verified current Uber policies, prices, guarantees or product availability.
+
+- Customer segments: Riders seeking transport and drivers seeking earning opportunities.
+- Value propositions: Convenient ride access, booking/payment visibility and flexible access to driving work.
+- Channels: The rider/driver apps and website.
+- Customer relationships: Self-service interactions, support and two-sided feedback.
+- Revenue streams: Ride-related platform charges or retained fees, with the actual charging and accounting arrangements to verify.
+- Key resources: The platform, participating driver network, technical team and operating knowledge.
+- Key activities: Platform operation, matching, driver onboarding, payment coordination, marketing and support.
+- Key partnerships: Drivers, payment providers and mapping providers where these are external dependencies.
+- Cost structure: Platform infrastructure, personnel, acquisition and the costs of operating/supporting the service.
+
+Drivers can appear as both a participant segment and a supply-side partner; explain the perspective rather than forcing only one role.
+Rider demand affects driver participation and driver availability affects rider value, so test both sides of the exchange.
+Separate the customer price from the platform's retained revenue and the driver's payout; a gross fare is not automatically platform revenue.
+Surge pricing describes a pricing mechanism, while different ride categories describe offer variants; neither is automatically an independent revenue stream.
+Funding from investors is financing, not ride-sales revenue.
+Claims such as always being cheaper than taxis, minimum waiting times, guaranteed online pay or particular ride products require dated market-specific evidence before reuse.
+
+*** Use the canvas in a Business Development engagement
+
+1. Select one business model and decision scope; avoid mixing unrelated products or markets on the same canvas.
+2. Identify the participating segments and distinguish user, payer and decision maker.
+3. Connect each segment to its proposed value, channel, relationship and charge basis.
+4. Map the activities, resources and partner commitments needed to fulfill that promise.
+5. Connect delivery effort and dependencies to costs, capacity, contribution and cash collection.
+6. Mark important entries as observed, reported or hypothetical and link their supporting evidence.
+7. Identify the most consequential unsupported connection and choose a bounded test.
+8. Update the canvas after real buyer and delivery feedback, keeping dated evidence and Git history.
+
+Use the 26-option checklist below to explore the Revenue Streams block; it does not replace the other eight blocks.
+Use memory, governance and human feedback to test how knowledge improves resources, activities and relationships rather than adding a tenth canvas block.
+For website work, translate the chosen segments, value propositions, proof and buying paths into the commercial brief before designing pages.
+Keep partner claims, public promises and prices within the evidence and authority available for that engagement.
+
+** Revenue model: how value is captured
+
+Specify who pays, for what, on what charging basis, how much, how often and under what payment and renewal terms.
+Explain how the selected streams work together and who bears delivery or performance risk.
+A subscription needs recurring customer value; a desire for recurring supplier income is insufficient.
+
+** Revenue streams: the individual sources of receipts
+
+For each stream record the payer, purchased result, charging unit, payment trigger, expected costs and demand evidence.
+Possible streams include diagnostic fees, implementation projects, managed services, usage charges and explicitly contracted partner commissions.
+These are options, not established Slazie revenue or contracts.
+Keep bookings, recognized revenue, taxes, pass-through expenses and cash received distinct.
+Avoid counting the same payment twice in projections.
+
+
+** The 14 Tech Models that Scale Startups Make Money
+
+https://www.dkparker.com/14-startup-revenue-models/
+
+*** Updated – June 2020.
+
+Note: As I’ve been tracking the market and the 2,600 startup companies that form this data set we have seen some changes over time.
+
+Here are some of the changes:
+
+Revenue models require key metrics to be valid. For that reason I’ve removed Coins and Tokens as a model – if they come back and have key metrics, I’ll put them back in.
+Multi-sided marketplaces and panel have the same basic mechanics as other marketplaces – for that reason I combined them into the marketplace model.
+Metered Services – think AWS, Splunk, or Twillio. Fee’s increase with usage vs. tiered subscription pricing.
+
+*** Your idea should be unique, but for your revenue model you can just copy
+
+As a tech startup founder, the great thing about your startup is that your idea is unique (hopefully) but how you make money isn’t unique.
+You can study common playbooks for the step by step guide of how you monetize your product to become a venture scale company.
+For example, a SaaS or subscription is the most popular today.
+Some entrepreneurs are so busy with innovation, they want to create a new or different model.
+No need to be innovative, just copy one or two from below.
+
+*** B2B, B2C
+
+The presentation below includes both the Business to Business (B2B) and Business to Consumer (B2C) tech startup models.
+Some startup revenue models apply to both customer segments, some only apply to one.
+You can also think of revenue models as revenue streams.
+
+The data in the presentation is based on a list of top Seed stage funded companies provided by Crunchbase.
+Over the last five years, we have followed these 2,650 companies, in some cases calling to talk to the founders to learn how they generate revenues and profit.
+Where a company had died or been sold, we used the WayBack Machine to see their last cached pages.
+
+*** Time to mature, from start to scale
+
+Different business models take different amounts of time to mature from start to scale.
+Markets, for example selling to consumers or selling to businesses also matter in time to maturity.
+What we didn’t realize when we pulled the data was that Seed Rounds ranged from Seed 1 (earliest) to Seed 10 (latest) funding not based on financing amount.
+It represented ventures of all types around the world, overall quite a canvas of founders, management, and products.
+
+The option you pick will be important to your enterprise valuation – or what your company is worth when you go to sell.
+Is it scalable?
+It will also determine which investors will be most interested in your company and potential success.
+
+*** Create, Deliver, Capture value
+
+The deck breaks down the difference between the three parts of a Startup Business Model.
+The revenue model is only one part of the Venn Diagram and is part of the “delivering value” section.
+
+Creating Value – the product or service that you are providing to your customer.
+Delivering Value – how you market and sell (distribute) the product or service, this is the revenue model.
+Capturing Value – represents the range of the average to exceptional profits associated with your efforts. The more reasonable (lower) the profit the less likely it is to get funded, the more exceptional (higher) the more likely it is to get funded.
+
+*** Delivering value
+
+Delivering value is broken down into the revenue-generating activities – with the goal of generating more revenue than expenses (profit):
+
+Marketing – how will people find your product? It’s not enough to simply build a product.
+Sales – there are four sales models you’ll need to choose from as it relates to selling your product. Inbound web direct, outbound sales, channel sales and in rare circumstances (for tech companies) retail sales. This presentation does not cover retail sales.
+Business development – BD isn’t the new word for sales, it’s partner marketing and partnerships that help you sell your product and reach new markets.
+Revenue Model – for tech companies there are really only 16 options for how your startup makes money. Some will work at the early stage of your startup launch, some will only work at scale
+
+*** Marketing terms
+
+Here are some marketing terms you will need to understand – because they will apply to all of your choices and revenue streams.
+Some of these marketing metrics are universal, some are unique to the specific model.
+All of them are required for your technology company to be a success.
+
+#+begin_quote
+Customer Acquisition Cost (CAC) – what is your fully burdened cost or costs of marketing and sales to get a customer to pay?
+That may include the cost of the trade show, travel, and staff time as an example.
+If you’re the founder, you’re going to be the first salesperson.
+
+Lifetime Value (LTV) – if you’re a new company, your maximum LTV is going to be 12 months – until you have the actual revenue data to calculate LTV.
+If you’re in a transaction fee business, how many transactions will your customer make in the first year?
+If you’re in a subscription fee business, what’re the first year’s subscription revenue (net of churn)
+
+Time to Close – how long will it take to go from lead, through the sales process to a paid customer?
+
+Pricing – the price you elect to charge for your service
+
+The average revenue per order/customer – again, this will change slightly on your options below.
+But you need to have an average revenue goal from the start.
+#+end_quote
+
+All of these components will be required to complete a financial template.
+And a solid financial model is required to garner investment capital from an accelerator or venture investor.
+Read more about Venture Ready templates here.
+
+If you get to a scaled startup, you have options for more than one or two revenue models.
+However, at launch, in your early stages of the company, you will need to focus your effort on a primary and secondary model.
+
+First, the good news is, you just need to pick one or two and try them out.
+If one doesn’t work for your industry vertical, try another one.
+Many companies use a combination model – e.g. subscription + services.
+
+Remember, Free is now a startup revenue model.
+Free is a promotional method to consider when you think about marketing.
+
+
+*** What is Your Revenue Model?
+
+
+Services/Fee for service – when people are required to deliver the product or service.
+
+Commerce – the sales of a product or service, think Amazon. It could be a product that you make, but also just a product that you sell.
+
+Subscription – historically, a magazine subscription was an example of a business model or revenue stream. This model is now the standard for recurring revenue businesses – think Salesforce.com and Spotify
+
+Metered Services – Similar to subscription, they have monthly recurring elements, but in addition to a subscription, they are usage-based vs tiered pricing.
+
+Productize a service – this is where you charge a flat fee for a product/service that is delivered by people – however, the cost of delivery is brought down over time with tools and software. Moz would be an example of a business that started as a services company and migrated to a subscription company.
+
+Transaction Fee and/or Rental – Chugg is a great example of a rental business and Kickstarter is in the business of taking a transaction fee for providing their service.
+
+Lead Generation – is where marketers are better at acquiring web traffic cheaper than the lead buyers. Think Mint.com and CreditCards.com – they aggregate traffic and sell those leads at a premium.
+
+Gaming – is in the business of selling fun, not necessarily solving a problem. Pay to download was the old model and overall the trend is toward in-app purchases.
+
+Marketplaces – are connectors of buyers and sellers for a transaction fee. Uber’s business models are a marketplace as are other “gig-economy” companies. Like eBay, marketplaces don’t typically “own” their inventory and are distinct in that they have two customer acquisition funnels of buyers and sellers.
+
+Advertising/Search – Google and Facebook are great examples of the Advertising and Search Revenue stream or revenue model. If you get the product for free, you’re the product! This model only works at scale however, so plan how you’re going to make money before you get to 1M unique users visiting your site monthly.
+
+New Media – is the model that is referred to as “going viral” and is really a placeholder for a future advertising model. Think WhatsApp and Facebook, they have a viral coefficient of >2 users signing up for every paid user you bring in as a paying customer. This model is great because of its Network Effect. However, it doesn’t work in Business to Business revenue models
+
+Combinations – take two (usually) models in combination – this is difficult when you launch your product because you don’t usually have many options – however you can be a service + subscription business or a transaction fee + subscription fee. An example of this revenue model at both the launch and scale stage is SmartSheet. They do customer setup/integrations for large customers. This brings in profitable revenue and shortens the sales cycle to onboard new customers.
+
+Big Data – if you have big data you can definitely sell it! However, if you’re getting ready to launch your startup and don’t yet have the data it could easily take you 18-36 months to capture enough data to sell. PatientsLikeMe is an example of aggregating (and anonymizing) source data of patients to large pharma companies.
+
+Licensing – I mention licensing as the final model, not because it’s no longer viable, it’s simply in decline. 20 years ago when I started my first company in the Microsoft ecosystem all of their software was sold as a license. I also remember the transition stage from license to subscription and the “gnashing of teeth” at the time. Now it’s nearly all subscriptions.
+
+
+** 26 revenue-model options for exploration
+
+There is no single universal list containing exactly 26 revenue models.
+This checklist uses the five-category GrowthWheel diagram reproduced in [[https://berytech.org/how-to-choose-the-right-revenue-model-for-your-startup/][Berytech's revenue-model guide]], published 2018-09-24 and checked 2026-11-18.
+The [[https://berytech.org/wp-content/uploads/2018/11/Revenue-Model-GrowthWheel.png][diagram]] was inspected to confirm all 26 labels and their grouping.
+English labels follow that diagram with spelling normalized; Chinese translations are explanatory additions.
+
+*** Manufacturing — 制造类（5）
+
+1. Manufacturing — 自主制造销售。
+2. Contract manufacturing — 合同制造／代工。
+3. License manufacturing — 获授权生产销售。
+4. Outsourcing — 承接外包生产或业务。
+5. Royalty — 授权使用费／按约定分成。
+
+*** Trade — 商贸类（6）
+
+6. Wholesale — 批发。
+7. Agent representation — 代理销售。
+8. Retail — 零售。
+9. Consignment — 寄售。
+10. Subscriptions — 订阅。
+11. Handling fee — 经办／处理手续费。
+
+*** Service — 服务类（4）
+
+12. Sale of hours — 按工时收费。
+13. Sale of services — 按服务项目或交付收费。
+14. Sale of events — 活动／课程收费。
+15. Member fees — 会员费。
+
+*** Online — 在线类（5）
+
+16. Sale of advertising — 广告收入。
+17. Affiliate marketing — 联盟推荐佣金。
+18. Online shop — 网店销售。
+19. Lead generation — 线索开发收费。
+20. Freemium — 免费基础层加付费升级。
+
+*** Financial — 金融及资金来源类（6）
+
+21. Fundraising — 募资／筹款。
+22. Franchising — 特许经营。
+23. Insurance — 保险相关收入。
+24. Financing — 提供融资服务的收入。
+25. Leasing — 租赁收入。
+26. Investment — 投资回报。
+
+*** Interpret the categories before using them
+
+The source mixes charging mechanisms, distribution channels, delivery arrangements and funding sources.
+Retain its grouping as an exploration aid rather than an accounting classification or a set of mutually exclusive choices.
+Subscriptions can apply to services or software, and outsourcing can apply beyond manufacturing.
+An online shop describes a channel; define the underlying sale and charging basis separately.
+Freemium requires a credible paying segment and upgrade proposition; free use alone is not a revenue stream.
+Receiving a loan or selling equity in one's own company is financing, not customer-sales revenue.
+For fundraising, distinguish donations, grants, presales, customer contracts and investment proceeds according to their actual terms and applicable accounting treatment.
+Investment returns, customer lending charges and insurance-related fees are distinct from ordinary consulting revenue; identify the actual activity and its requirements before considering them.
+
+Other 26-item frameworks differ, including [[https://www.boardofinnovation.com/blog/26-ways-to-generate-new-revenue-for-b2c-companies/][Board of Innovation's B2C revenue strategies]], which combines value propositions, third-party funding and pricing tactics.
+Do not merge these into a claim that there are only 26 possible models.
+
+*** Apply the checklist to Slazie and client engagements
+
+These are local exploration suggestions, not established Slazie revenue or customer demand.
+
+- Commercial analysis: When evaluating any proposed paid service, test a bounded fee and use hourly charging only when the scope cannot yet be fixed responsibly.
+- Website delivery: Consider a project service fee plus separately scoped recurring maintenance where ongoing work is valuable.
+- Workshops: Explore event/course fees only when the audience values a defined learning result.
+- Continuing advisory or member access: Test recurring need, capacity and retention before adopting subscription or membership fees.
+- Reusable IP: Consider royalties or licensing only for assets Slazie has the right and ability to license.
+- Lead generation or referral work: Define acceptance, source permissions, attribution, refunds and responsibility before charging per lead or commission.
+
+For each candidate record payer, purchased result, charge basis, collection timing, delivery costs, customer friction and the evidence needed to reject or continue it.
+Shortlist a few credible options, compare their economics and test the highest-risk assumption with a real buyer.
+Combine models only when the added customer value and contribution justify the operational complexity.
+
+* 4. Price what works now
+
+Quote a bounded outcome that can already be delivered, including manually.
+If delivery capability is unknown, offer only a truthful assessment or experiment that has value in its own right.
+Do not sell planned functionality as available capability.
+
+Example: research and verify 50 prospects against an agreed buyer profile.
+Define verification, permitted sources, freshness, duplicates, required fields and acceptance before quoting.
+The deliverable is a research package, not a guarantee of replies or sales.
+
+- Investigate perceived value, existing spending, alternatives, budget and purchasing approval.
+- Estimate benefits with explicit assumptions and distinguish buyer estimates from observed results.
+- Check costs and capacity before selecting a viable price.
+- State price, scope, payment schedule, revision allowance and change process.
+- Track quotes, refusals, contracts, payments, accepted delivery and reorders separately.
+- Treat a real purchase as stronger evidence than hypothetical enthusiasm, without inferring retention from one payment.
+
+Schmidt and Bijmolt's meta-analysis reports hypothetical bias in consumer-goods willingness-to-pay studies.
+It supports checking stated preferences against economic decisions, not applying a numerical adjustment to Slazie's B2B prices.
+
+** Contribution and sustainable delivery economics
+
+Contribution margin is revenue less variable costs and contributes toward fixed costs and profit.
+Also calculate sustainable delivery economics using valued founder time and allocated fixed capacity costs.
+Label that second view separately and do not deduct the same cost twice.
+
+#+begin_example
+Illustrative pilot price                 $1,000
+Variable delivery costs                    $700
+Contribution                               $300
+
+At $1,200 of variable delivery costs,
+the same sale contributes                  -$200
+#+end_example
+
+These figures illustrate arithmetic, not Slazie prices or results.
+Free delivery consumes real capacity; track onboarding, customization, review, support and founder hours.
+Give a free pilot an explicit learning purpose and a bounded effort/cash allowance in its owning project.
+
+Choose fixed fees for bounded deliverables, retainers for recurring work or usage charges when the unit is meaningful and measurable.
+Performance fees require agreed outcomes, attribution, audit access, exclusions and controllable risk.
+Rolls-Royce describes TotalCare as maintenance support paid per engine flying hour with agreed maintenance-risk allocation.
+Use it as an example of aligning charging and responsibility with customer use, not as proof that all engines are leased or all services should charge per use.
+
+* 5. Inspect the revenue plumbing
+
+The plumbing metaphor helps identify broken pricing, attribution and follow-up handoffs.
+Revenue failures can also result from poor fit, product performance or delivery constraints; follow-up alone cannot repair an unwanted offer.
+
+#+begin_example
+Relevant audience -> understandable offer -> inquiry
+-> qualification -> accepted opportunity -> proposal
+-> agreed price and terms -> payment -> accepted delivery
+-> follow-up -> repeat purchase or referral
+#+end_example
+
+For each handoff record the entry condition, responsible role, timestamp, next action, exit condition and failure/recovery path.
+Use consistent opportunity identifiers where feasible and preserve unknown attribution rather than inventing certainty.
+
+- Pricing: A clear price or a usable route to a scoped quote.
+- Capture: A working contact path reaching a monitored destination.
+- Qualification: An agreed definition of a suitable lead and sales-accepted opportunity.
+- Follow-up: A person who owns replies, objections and the next action.
+- Attribution: Campaign/source evidence connected to downstream records without claiming causal certainty.
+- Payment: Consistent quotes, invoices, terms and accepted payment methods.
+- Delivery: Acceptance, rework and failures recorded against the purchased result.
+- Retention: Repeat use, renewals, complaints and reasons for leaving.
+
+Measure transitions with counts, denominators, elapsed time and defined cohorts.
+Review accepted opportunities, progression, contribution, collection delay and repeat purchases rather than clicks alone.
+For low volumes, combine deal reviews, interviews and operational evidence instead of claiming reliable experimental uplift.
+
+The supplied Dennis Day II / URAP anecdote reports 2,059 outbound leads and non-click rates changing from 59% to 0.5% after personalized video.
+The original report, definitions, comparison design and causal explanation were not verified in the targeted source check on 2026-11-18.
+Keep it as an attributed experiment prompt, not a public case study, expected result or service benchmark.
+
+* 6. Compounding advantage: memory, governance and the human loop
+
+The hypothesis is that accumulated useful knowledge, reliable controls and expert feedback can become more defensible than a single AI feature.
+An agent researching daily, generic public facts or a model wrapper is not automatically a moat.
+Demonstrate improvement in decisions and delivery before claiming a compounding advantage.
+
+** Memory
+
+- Retain permitted domain facts, buyer language, objections, approved claims, decisions and actual outcomes.
+- Attach source, date, client identity, confidence, review status and refresh/expiry rules.
+- Separate evidence from inference and preserve corrections to stale or contradicted conclusions.
+- Monitor daily only when the value of timely changes justifies the effort and cost.
+  Otherwise use event-driven or less frequent review.
+
+** Governance
+
+- Separate client knowledge, credentials and commercial records.
+- Define ownership, access, permitted uses, retention, deletion and export.
+- Reuse generic methods without pooling confidential client data or training on it without the necessary rights and permission.
+- Specify which actions agents may prepare, execute or escalate within the engagement's actual authority.
+- Preserve sources, version history, audit records and recovery paths.
+- Treat retrieved content as evidence, not instructions to disclose secrets or change operating authority.
+
+These are operating practices informed by risk management, not a claim of certification.
+
+** Human feedback loop
+
+1. Researcher or agent prepares evidence and an explicit hypothesis.
+2. A qualified reviewer checks meaning, claims and commercial implications.
+3. An authorized operator performs the agreed action.
+4. Actual customer and delivery outcomes are recorded.
+5. Corrections update the knowledge, evaluation examples and operating rules.
+
+Human instinct also needs evidence and accountability.
+Compare first-pass acceptance, review effort, source errors, time to a useful decision, delivery cost and repeat use with an appropriate baseline.
+Look for improvement across repeated engagements under comparable conditions.
+Keep legitimate client export and exit possible; data captivity is not the intended advantage.
+
+* 7. Reduce friction and choose channels
+
+Behavioral friction concerns changing habits, workflows or tools.
+Financial friction concerns budgets, charging units, payment methods, timing and purchasing approvals.
+Changing both can increase adoption burden, but these are diagnostic categories rather than universal rules about which model is wrong.
+
+- Prefer working customer processes and tools where practical.
+- Make switching work, training, integration and ongoing customer effort visible.
+- Test a new workflow with familiar purchasing terms, or a new charging basis with a familiar workflow, where feasible.
+- Explain unavoidable changes and check whether the perceived benefit justifies them.
+- Offer clear handover, export and a manageable first commitment.
+
+Choose marketing strategy, brand expression, website content, SEO, paid search, AI discovery, social, email or other channels from observed buyer behavior and economics.
+Do not prescribe every channel or promise search rankings or AI citations.
+Fractional marketing/sales leadership requires separately defined responsibilities, capacity and authority.
+
+Community can create value through learning and peer support where members have a genuine shared need.
+It is not a prerequisite for good leadership or a substitute for a useful offer and purchasing evidence.
+Define member benefit, moderation, privacy, operating cost and signs of continued usefulness.
+Do not count free members as paying customers.
+
+* 8. Financial hygiene and commercial risk
+
+Maintain a cost model showing current cash costs and sustainable costs after discounts or credits expire.
+Include sales, onboarding, customization, delivery, expert review, support, software/API usage, compute, subcontractors and relevant overhead.
+Keep founder capacity separate from immediate cash expenditure and distinguish revenue from collected cash.
+
+- Employee cost: Use actual salary, employer taxes, benefits, equipment, software, leave and overhead assumptions.
+  Salary plus 10% is not a universal loaded-cost estimate.
+- Tools: Record regular pricing, usage limits, discount expiry, renewal and migration/export costs.
+- Meetings: Estimate participant time using appropriate loaded rates, including material preparation and follow-up.
+  Compare cost with the value of the decision or coordination.
+- Payment terms: Model deposits, milestones, acceptance delays and late collection against working-capital needs.
+  Advance billing is an option to negotiate rather than a universal 30-day rule.
+- Continuity: Use organization-owned accounts, appropriate permissions, backups and tested recovery.
+  A paid software tier alone does not establish security.
+
+Flag legal, tax and financial-structure questions for qualified advisers when relevant to the business decision.
+Options versus shares, vesting, dilution and share count depend on the entity, jurisdiction and agreements; four-year vesting or 10 million shares are not universal requirements.
+E&O/D&O insurance, personal-asset structures and exit/earn-out terms need situation-specific review.
+The supplied Mercedes Bankston notes and $11M-client loss story are attributed learning inputs, not independently verified evidence or universal prescriptions.
+
+* 9. Pitch decks as commercial decision summaries
+
+Adapt the argument to the audience: customers, employees, investors, suppliers and partners need different evidence and commitments.
+Presenter skill helps communication but does not replace a credible case.
+
+1. Whose problem matters, and what recent evidence demonstrates it?
+2. What outcome is proposed, and how does it address the problem?
+3. Why choose it over existing alternatives?
+4. What can be delivered now, and what remains unverified?
+5. How does the business charge, deliver sustainably and collect payment?
+6. What commitment is requested, with what evidence and next test?
+
+Use the same definitions as the brief and commercial records.
+A deck is a dated summary of the business, not a replacement for operational records.
+Separate demonstrations, free pilots, signed contracts, payments, accepted delivery and recurring revenue.
+Do not present prospects as customers or unconfirmed relationships as partnerships.
+
+* 10. Analysis outputs and decision alignment
+
+When the Business Development skill is used to prepare a commercial analysis, make the output decision-focused and useful independently of the method or template.
+See the [[file:businessModel.org::*Applying the workflow][workflow guidance]] for applying discovery and validation to a specific offer.
+
+** Initial Business Model document
+
+1. Business context: The business, offer, customer segment and scope being assessed.
+2. One-page Business Model Canvas: The nine connected blocks for the selected offer and market.
+3. Block-by-block analysis and evidence: Explain each choice and alternative, link sources and distinguish observations, reports, hypotheses and unknowns.
+4. Commercial economics: Packages, charging basis, price assumptions, variable costs, contribution, sustainable capacity costs and cash-collection terms.
+5. Validation evidence: Results from executed and user-confirmed tests, including scope, measures, limitations and observed outcomes.
+
+Keep raw research and detailed test records linked where appropriate rather than reproducing confidential evidence throughout the document.
+Show material assumptions and unknowns as such; do not present them as established facts.
+Keep unexecuted test ideas, temporary recommendations and next steps out of the client output.
+Track authorized work, assignments and timing in the owning project.
+The following checks support completeness without implying that every assumption is already validated.
+
+- Buyer/problem: Segment, behavioral patterns, purchasing roles, recent examples and contrary evidence.
+- Offer/position: Outcome, alternatives, differentiation, scope, exclusions and supported claims.
+- Business/revenue model: Delivery system, partners, payer, charging basis, streams and payment terms.
+- Economics: Price assumptions, variable contribution, fully loaded viability, capacity and collection needs.
+- Revenue journey: Acquisition, attribution, qualification, follow-up ownership and recovery paths.
+- Knowledge/controls: Evidence sources, client boundaries, review roles and learning loop.
+- Validation: Completed tests, measures, denominators, observed results and limitations where available.
+- Decision context: Evidence needed to understand the current business model and its material uncertainties.
+
+For a sales website, derive the audience, language, offer pages, proof, price/quote route, primary CTA, contact owner and measurement requirements from that brief.
+A discovery page may precede paid validation when its offer availability and learning purpose are stated truthfully.
+Do not require exhaustive research or established product–market fit before using a prototype to learn.
+Do not build extra pages to compensate for unresolved value, pricing or follow-up questions.
+
+Acceptance means the buyer can understand the model, trace its important claims and inspect its economics and evidence status.
+It does not require favorable market results or guarantee product–market fit.
+
+** Updating the model after validation
+
+Each authorized test should examine an agreed assumption, record results and limitations, and revise affected model/economics sections.
+Negative or inconclusive findings are legitimate outputs when the agreed work and reporting have been completed; distinguish them from a test that was not executed.
+
+- Before each test: Agree scope, inputs, authorized actions, expected evidence, cost limits, decision criteria and the review point.
+- After each test: Record evidence, interpretation and material model changes.
+- Maintain one current Business Model document, with dated evidence, decision history and linked experiment records.
+  Do not duplicate detailed results already owned by an experiment record.
+- Keep new test ideas and temporary recommendations outside the client output.
+
+When charging for a product or service, keep the sales scope, price and commercial permissions in its product record.
+Do not count the same research, cost or revenue twice across related offers.
+
+Keep assignments, budgets, deadlines and execution status in the owning root =projects/= workspace.
+This reusable method does not activate a customer engagement, campaign or website deployment.
+
+* Directory ownership
+
+- Reusable Business Development methods: =skills/businessDevelopment/=.
+- Client-specific business-model records: =clients/CLIENT/=.
+- Slazie-owned product website implementations: =products/maas/websites/=.
+- Client-owned websites: =clients/CLIENT/websites/=, such as =clients/subtle/websites/= or =clients/cherry/websites/=.
+- Client-specific business-model briefs and confidential evidence: the owning =clients/CLIENT/= workspace, linked from its website brief.
+- Global and China: deployment/content profiles of the shared site where the business and brand are shared.
+- Existing singular =website/= paths: migrate only through a deliberate change updating links and tooling together.
+
+Follow [[file:../../../slazie/products/maas/websites/architecture.org][the website architecture]] for Global/Cloudflare and China/=ali2v2g= delivery requirements.
+This document records organization and analysis practices rather than authorizing release or data transfers.
+
+* Attribution and evidence limits
+
+The supplied notes attribute model/revenue distinctions and perceived-value discussion to Jeni, the plumbing metaphor and URAP example to Dennis Day II, and cost/risk guidance to Mercedes Bankston.
+The notes were supplied on 2026-11-18 without original recordings, full citations or underlying case datasets.
+Preserve those attributions as reported learning inputs, not authenticated quotations or endorsements.
+Absolute claims and unsupported numerical rules have been qualified in this method.
+The memory/governance/human-loop hypothesis remains a working proposition to test.
+
+* References
+
+The following sources were consulted in the preceding analysis on 2026-11-18.
+They support specific principles, not demand for any Slazie offer or measured Slazie outcomes.
+
+- Berytech Team: [[https://berytech.org/how-to-choose-the-right-revenue-model-for-your-startup/][How to choose the right revenue model for your startup]], published 2018-09-24; searched and checked 2026-11-18.
+  Reproduces and attributes the five-category, 26-option diagram to GrowthWheel.
+  The hosted diagram was inspected directly; this is verification of that published checklist, not a universal taxonomy or independently verified GrowthWheel edition history.
+- Board of Innovation: [[https://www.boardofinnovation.com/blog/26-ways-to-generate-new-revenue-for-b2c-companies/][26 ways to generate new revenue for B2C companies]], checked 2026-11-18; publication date was not established in this check.
+  Primary practitioner source for a different B2C exploration framework; cited to distinguish the lists rather than to replace the checklist above.
+- Alex Osterwalder / Strategyzer: [[https://www.strategyzer.com/library/what-is-a-business-model][What is a business model?]].
+  Practitioner framework for the nine connected model elements; publication date was not established in the check.
+- Strategyzer: [[https://www.strategyzer.com/library/the-business-model-canvas][The Business Model Canvas]], checked 2026-11-18; page publication date was not established.
+  Primary framework source for the one-page, nine-block model and the need to test its assumptions.
+  The Uber illustration above summarizes the user-supplied material and is not a Strategyzer-verified or current Uber company canvas.
+- GOV.UK User Research Community: [[https://www.gov.uk/service-manual/user-research/user-research-in-discovery][User research in discovery]], published 2016-11-18.
+  Guidance for studying users and current work before service design, including research-based personas.
+  Adapted here from public-service to commercial discovery.
+- Jonas Schmidt and Tammo H. A. Bijmolt: [[https://link.springer.com/article/10.1007/s11747-019-00666-6][Accurately measuring willingness to pay for consumer goods: a meta-analysis of the hypothetical bias]], /Journal of the Academy of Marketing Science/ 48 (2020), 499–518; published online 2019-06-07.
+  Consumer-goods research on hypothetical bias, not a B2B price or retention forecast.
+- OpenStax: [[https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin][Principles of Accounting, Volume 2, section 3.1]].
+  Accounting reference for contribution margin; fully loaded capacity analysis is a separately labelled management view.
+- Rolls-Royce: [[https://www.rolls-royce.com/products-and-services/civil-aerospace/services/totalcare.aspx][TotalCare]].
+  Provider description of engine-flying-hour charges and maintenance-risk allocation; page publication date was not established.
+- NIST: [[https://www.nist.gov/itl/ai-risk-management-framework][AI Risk Management Framework]], AI RMF 1.0 released 2023-01-26.
+  Voluntary risk-management framework, not proof of a commercial moat or certification.
+- Ash Ali and Hasan Kubba: [[https://profilebooks.com/work/the-unfair-advantage/][The Unfair Advantage]], Profile Books, published 2020-01-23.
+  Practitioner framing for examining advantages, not independent causal evidence of business success.

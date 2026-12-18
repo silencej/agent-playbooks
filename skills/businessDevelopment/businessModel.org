@@ -1,0 +1,516 @@
+#+TITLE: Business Development — Commercial Analysis and Validation Guide
+#+DATE: 2026-11-18
+#+OPTIONS: toc:3
+
+* Purpose and applicability
+
+Business Development is a skill, not a Slazie product or service.
+Use this guide to analyze a specific product or client offer when a consequential commercial decision requires customer discovery, business-model analysis or validation.
+Product briefs and product-specific decisions belong under =products/=.
+This guide's engagement examples are working methods and do not define a Slazie offer.
+The Slazie-specific service model, prices, and validation plan below are retained as historical proposal material only; they are not a current product, service, commitment, or evidence of demand.
+
+* Applying the workflow
+
+Follow the [[file:SKILL.md][Business Development skill]] to frame the decision, review evidence, run appropriately scoped discovery and update the model after validation.
+
+For a bounded analysis, focus on one segment, one offer and one commercial decision or test.
+Set scope, evidence criteria and effort limits before work begins, then confirm the test after discovery.
+If discovery shows a weak problem or insufficient buyer access, record the evidence and test status in internal working notes.
+Do not add an unvalidated recommendation or next-step list to the client output.
+Apply only the parts needed for the decision; discovery and validation are methods, not standalone Slazie product definitions.
+
+** Client inputs
+
+- Required to scope: One decision, its deadline and consequences, the owner who can act on it, and a description of the current business or proposed offer.
+  Agree the budget and time limits, available access, and what the client can authorize for discovery and testing.
+- Strategic context: Mission, vision, goals and constraints where they affect the decision.
+  For example, an intention to expand overseas or avoid custom delivery changes which segment and offer details need analysis.
+  Use the client’s existing statements or ask for a short explanation when strategy matters.
+- Current resources: Team skills and capacity, cash budget, products, intellectual property, tools, sales channels, partnerships and delivery constraints.
+  Distinguish available resources from resources still to secure.
+- Current opportunities: Existing clients, leads, referrals, partner introductions and possible contracts.
+  Record the source, relationship and supporting evidence, keeping prospect interest separate from confirmed orders and revenue.
+- Evidence to request where available: Recent wins and losses, quotes, order and revenue history, pricing and costs, and examples of how comparable decisions were made.
+  Missing leads or records become explicit discovery gaps.
+  Scope access or recruitment before committing to a live test.
+
+** Slazie research inputs
+
+- Gather and cross-check online industry data, competitor offers, substitutes and public examples of comparable workflows before sharing the initial canvas.
+- Use authorized interviews and workflow observation to check the client’s records and online findings.
+  Record source dates, limitations and unresolved assumptions in the model.
+
+** Customer Discovery
+
+- Buyer: Founders considering a new product, segment or market.
+- Problem: They do not know whose problem is important enough to solve.
+- Deliverables: Interviews, current-workflow analysis, customer segmentation, alternatives and evidence about reported or observed customer problems.
+- Success: Better-supported decisions about whom to serve and what to test.
+- Boundary: Research reduces uncertainty but cannot guarantee product-market fit.
+- Reusable method: [[*Customer Discovery guide][Customer development before the MVP]].
+
+** Commercial Validation
+
+- Buyer: Teams testing a proposed solution or an early product.
+- Problem: Interest has not translated into demonstrated use or payment.
+- Deliverables: Executed prototype or pilot observations, pricing-test results and customer feedback, with sources and limitations.
+- Success: Evidence of task completion, meaningful use, purchasing commitments and feasible delivery economics.
+- Timing: Validate before building an MVP with a quote, manual pilot, or paid service, and continue testing after launch.
+
+Discovery and validation use progressively stronger evidence, moving beyond interviews toward observed behavior and purchasing decisions.
+
+** Business Model Design
+
+- Analyze the client's current offer, pricing approach, delivery model and economics using supplied evidence.
+- Select the assumption most likely to change the decision and define how to test it within the agreed scope.
+
+* Historical proposal example: Business Model Canvas
+
+The following canvas and related commercial assumptions document a former service proposal.
+Use the general methods as examples only, and do not treat its buyer, pricing, forecast, or test plan as current Slazie product information.
+
+- Input Analysis: The owner brings one commercial decision, existing offer and sales records, and access to relevant people.
+  Slazie adds market evidence and discovery, with missing inputs recorded as questions.
+  See [[*Client inputs][client inputs]] and [[*Slazie research inputs][Slazie research inputs]].
+- Output Analysis: The owner receives a client-ready business model with sourced or attributed facts, supporting analysis and validated results when available.
+  Acceptance depends on traceable claims, inspectable economics and clearly stated evidence limits.
+  See [[*Value, deliverables and acceptance][value, deliverables and acceptance]].
+- Customer Segments and ICP: Founder-led B2B implementation firms or specialist service providers with existing paying clients and an upcoming investment decision.
+  See [[*Customer and buying decision][ICP and qualification criteria]].
+- Pain Points:
+  These are buyer hypotheses to verify against recent decisions, their consequences and what the buyer already pays for.
+  - Unclear customer and problem: The owner has several possible segments or offers and little evidence about which problem is urgent enough to pay to solve.
+  - Interest without buying evidence: Prospects express interest, but the owner lacks quotes, paid pilots or observed purchasing behavior to justify further investment.
+  - Uncertain economics: The owner has difficulty estimating a viable price, the cost of fulfilling the offer, available capacity and when cash will be collected.
+  - Costly decision under uncertainty: The owner is considering a website, campaign or product build and needs a smaller test before committing the budget.
+- Current Workflow: Owners may review recent deals, ask advisers or use internal notes and templates before deciding whether to invest.
+  Confirm the actual steps and effort in [[*Current workflow and alternatives][Current workflow and alternatives]].
+- Value Propositions: A clearer commercial decision supported by buyer evidence, connected delivery economics and a practical way to test remaining assumptions.
+  Use existing records and review routines, and consolidate findings into one model to reduce repeated research and handoffs.
+- Channels: Founder-led conversations, referrals, professional networks and relevant analysis samples.
+  Qualified conversation and purchasing performance remain untested.
+- Customer Relationships: Collaborative research and review, followed by optional bounded validation cycles.
+  Completed deliverables remain useful independently of renewal.
+- Revenue Streams: Initial fixed-scope engagement fee, separately priced validation cycles and conditional recurring advisory fees.
+- Key Resources: Research and commercial judgment, domain expertise, economic modelling, permissioned evidence and legitimate access to buyers.
+- Key Activities: Diagnose recent problems, evaluate alternatives, design the model, estimate economics, run agreed tests and interpret decisions.
+- Key Partnerships: Client decision makers, domain reviewers and specialist advisers when the scope requires them.
+  These are roles to establish, not claims of existing partnerships.
+- Cost Structure: Acquisition, interviews, research, analysis, specialist input, preparation, review and validation execution.
+  Founder delivery capacity and revision effort are material uncertainties.
+- Industry and Competition: The initial context is owner-led B2B service firms considering a commercial change.
+  See [[*Industry and competition outlook][Industry and competition outlook]] for the market boundary and alternatives to verify.
+- Market Size and Financial Outlook: TAM and SAM remain unestimated.
+  The illustrative 90-day scenario yields two engagements and US$5,000 of booked revenue, with a US$1,000 modeled cash shortfall.
+  See [[*Market size and financial outlook][Market size and financial outlook]] for assumptions and break-even sensitivity.
+
+* Details, evidence and alternatives
+
+** Customer and buying decision
+
+- Initial ICP hypothesis: A founder-led implementation firm or specialist B2B service provider, roughly 5–19 employees, with existing paying clients and an offer or market decision due in the next 30–90 days.
+  Smaller teams qualify if they have the same decision, budget and buyer access.
+- Buyer and user: The managing owner or practice lead approves the engagement and uses its evidence and economics to inform an investment decision.
+  Sales or delivery staff may provide records and help test the offer.
+** Current workflow and alternatives
+
+Interview about the most recent comparable decision, what evidence was missing, how it was made and what help was purchased.
+Include people who decline and people whose existing approach works.
+Alternatives to investigate include the founder's own analysis, templates, generic AI drafting, an accountant, an industry adviser and postponing the decision.
+Their actual effectiveness and comparable transaction prices have not been established.
+Map the steps from the decision trigger through evidence gathering, review and commitment.
+Compare founder time and repeated work against using one shared model with the client’s existing records and review process.
+The working hypothesis is that an owner reviews recent deals, consults a colleague or adviser, checks alternatives and estimates costs before committing.
+Public planning and discovery guides describe available methods.
+They do not establish the sequence, tools or duration for Slazie’s prospects.
+[[https://www.sba.gov/counseling/plan-your-business/][SBA planning guidance]] and [[https://www.nsf.gov/funding/initiatives/i-corps/national-teams-applicants][NSF I-Corps discovery guidance]].
+
+** Industry and competition outlook
+
+- Industry boundary: Narrow management consulting focused on offer design, commercial research and demand validation.
+  The 2023 U.S. Census counted 104,494 employer establishments in administrative and general management consulting and 58,113 in computer systems design services.
+  The former is a provider-category benchmark and the latter a potential buyer population to refine.
+  Establishments can include multiple locations of the same firm.
+  [[https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics~541611&g=010XX00US][Census management consulting data]] and [[https://data.census.gov/profile/541512_-_Computer_systems_design_services?g=010XX00US&n=541512][Census systems design data]].
+- Five Forces hypothesis: Rivalry and entry pressure are likely high given existing specialists and widely available planning methods.
+  Substitutes and buyer bargaining power are likely strong because buyers can use internal tools, mentoring or defer.
+  Supplier leverage depends on access to specialized expertise, buyer recruitment and permissioned records.
+  Implementation partners and agencies can refer buyers with a decision to make before commissioning execution.
+  Disclose potential downstream engagements when giving a recommendation.
+- Relevant external factors: Buyer investment budgets, ability to share commercial records, and the availability of low-cost planning tools.
+  Verify their practical effects with the target segment.
+- Value chain: Receive existing client materials, research and model the decision, review one living document, support one bounded test and interpret the result.
+  Track recruitment, review and rework because these can change the delivery cost.
+- Direct alternatives: Test Before You Build advertises a €2,900 plus VAT package with 20 interviews and a decision recommendation.
+  EDISONDA advertises a scoped discovery sprint with concept and specification work.
+  Advertised scope and prices establish alternatives, while buyer purchasing and outcomes remain unverified.
+  [[https://testbeforeyoubuild.com/market-validation-services-pricing/][Test Before You Build]] and [[https://edisonda.com/services/defining/discovery-sprint/][EDISONDA]].
+- Substitutes: LivePlan offers a guided canvas, planning and forecasting.
+  SBA resource partners offer free or low-cost counseling in the U.S.
+  Founders can also use spreadsheets, templates or general AI tools.
+  Test whether connecting evidence, economics and a commercial test in one engagement justifies the fee for the specific decision.
+  [[https://www.liveplan.com/idea][LivePlan]] and [[https://www.sba.gov/counseling/local-assistance/resource-partners/][SBA resource partners]].
+
+** Value, deliverables and acceptance
+
+The buyer purchases research, judgment and a decision they can act on.
+A filled-in canvas alone is insufficient evidence of value.
+The client-ready deliverable follows [[file:bestPractices.org::*Initial Business Model document][the service method]]:
+
+- Initial delivery: One client-ready =businessModel.org= with a concise Business Model Canvas and supporting evidence.
+  Cover the target customer, problem, offer, current workflow, industry and timing, competition including LLM substitution risk, market, business model, current acquisition evidence, team capability and financials.
+  Link summaries to the analysis and sources.
+- Updates: Add sourced facts, client-confirmed information and observed results.
+  Mark unavailable information as unknown and distinguish client-reported claims from independently verified evidence.
+- Final delivery: Include observed results and limitations from any Business Development test that was actually executed.
+  Do not create a traction section for Pitch & Persuasion; the user may supply validated pitch results there directly.
+  Leave out recommendations, next steps, proposed tests and other unvalidated ideas from the client output.
+
+Acceptance means the buyer can trace important claims and understand the economics and evidence limits.
+Agree the research depth, inputs, review rounds, exclusions and completion point before selling.
+Do not make acceptance dependent on a favorable market result or guarantee product–market fit.
+
+** Delivery, relationships and continuing value
+
+Use a client working session and existing evidence before commissioning new research.
+Use human review for interpretation, claims, economic assumptions and evidence attribution.
+Keep one current Business Model document with linked raw evidence and dated decisions.
+Each paid validation cycle supplies an internal test record and any validated results approved for the client output.
+Keep temporary recommendations and next steps outside the client output document.
+Negative and inconclusive findings can be valuable outputs when the agreed test was executed and reported competently.
+An unexecuted test is not equivalent to a negative result.
+
+Clients can stop, defer implementation or use another provider under the agreed terms.
+Renewal must be justified by another useful decision, rather than access restrictions or compulsory document upgrades.
+
+** Differentiation and compounding knowledge
+
+Test whether domain understanding, traceable evidence and economics connected to implementation produce a more useful decision than the client's existing approach.
+The [[file:bestPractices.org::*6. Compounding advantage: memory, governance and the human loop][memory, governance and human-loop method]] describes a proposed operating advantage, not an established moat.
+Store source dates, corrections, customer language, decisions and outcomes with client-specific access boundaries.
+Measure review effort, first-pass acceptance, time to a useful decision, delivery cost and voluntary reuse.
+Do not reuse confidential client evidence across businesses without the required rights and permission.
+
+** Evidence register
+
+- Established method: [[file:bestPractices.org][Business Development best practices]] describes commercial analysis frameworks, pricing questions, evidence standards and validation methods.
+  These methods do not define a Slazie offer or establish customer demand.
+- Existing research procedure: [[*Customer Discovery guide][Customer Development guidance]] supports interviews and observation.
+  It does not establish that this service has been purchased.
+- Primary framework: [[https://www.strategyzer.com/library/the-business-model-canvas][Strategyzer's Business Model Canvas]], consulted 2026-11-18, describes a connected nine-block model to challenge and revise.
+  Framework availability is not proof of Slazie differentiation.
+- Primary testing reference: [[https://www.strategyzer.com/library/experiment-library][Strategyzer's Experiment Library]], consulted 2026-11-18, supports selecting tests by risk, cost, time and evidence strength.
+  The segment and commercial test proposed below are Slazie-specific hypotheses.
+- Unknown: Reachable buyers, accepted price, acquisition effort, delivery hours, decision usefulness and repeat purchasing.
+
+* Revenue, pricing and sustainable economics
+
+** Market size and financial outlook
+
+- TAM and SAM: Deduplicate the buyer population to firms, estimate eligible purchasing decisions per year and apply a tested price.
+  Filter for serviceable geography, languages and delivery scope for SAM.
+  Buyer count, eligible decision frequency and price remain unverified.
+- Illustrative 90-day SOM: 40 reachable prospects × 25% qualification × 20% paid conversion yields two engagements, or US$5,000 booked at US$2,500 each, subject to capacity.
+  All inputs are assumptions.
+- Illustrative unit economics: US$2,500 less 18 hours at US$75 and US$150 in other variable costs yields US$1,000 contribution per engagement.
+  With US$600 in monthly fixed costs, operating break-even requires one engagement per month.
+- Illustrative cumulative cash: Two engagements yield US$2,000 contribution against US$1,800 fixed costs and US$1,200 startup outlays over 90 days.
+  This leaves a US$1,000 shortfall if fees are collected and modeled labor is paid within the period.
+  Cash break-even depends on collections and future sales.
+- Downside sensitivity: At 30 hours per engagement with other assumptions held constant, contribution falls to US$100 and operating break-even requires six engagements per month.
+  Check acquisition, delivery and review hours before treating that capacity as feasible.
+Use the [[file:SKILL.md][market sizing method]] and [[file:SKILL.md][financial projection method]].
+
+** Pricing and cost inputs
+
+The initial fixed fee covers discovery, model design, one bounded commercial test and the final document and review.
+An additional cycle fee covers one defined validation question and its execution/reporting allowance.
+Advertising, participant incentives, specialist work, travel and implementation are excluded or explicitly priced as applicable.
+There is no market-tested price, standard duration or margin forecast yet.
+
+For each engagement estimate and later record:
+
+- Quoted fee, contracted amount, invoice and collected cash separately.
+- Variable external delivery, tool and specialist costs.
+- Founder/staff acquisition, preparation, interview, analysis, review and support hours.
+- Variable contribution: revenue less variable costs under an explicit cost classification.
+- Sustainable delivery economics: also value founder capacity and relevant fixed-cost allocations without double-counting them.
+- Cash exposure: deposits, work before collection, acceptance delays and late payment.
+- Included review rounds, scope-change trigger and practical concurrent engagement capacity.
+
+Check a cost-based feasibility floor against the buyer's value and alternatives; neither alone establishes an acceptable price.
+Keep the same cost classification across comparisons.
+Positive contribution is necessary for a viable delivery hypothesis but does not establish overall profitability.
+Do not finance indefinite bespoke research through a low-priced document fee.
+
+* Historical proposal example: Commercial Validation Plan
+
+This section records the former proposal's unexecuted validation plan.
+It does not authorize outreach or define a current Slazie offer.
+For any actual product or client offer, define its own validation question and acceptance criteria.
+
+** Dominant uncertainty and proposed test
+
+Question: Will an accessible budget holder pay for and use this diagnosis before committing to implementation?
+Proposed learning batch: up to five owner or budget-holder conversations in one selected B2B service segment over two weeks, including refusals.
+Select around a real upcoming decision and access to enough evidence to conduct the work.
+Five conversations are a learning bound, not a market-validation threshold.
+
+1. Observe how a recent decision was made and record current alternatives, effort and purchased help.
+2. Explain the proposed service and check whether the buyer understands its scope before further explanation.
+3. Quote a bounded engagement where the problem, authority, inputs and delivery feasibility are sufficient.
+4. Deliver and review the document against agreed criteria if an engagement is purchased.
+5. Record whether the buyer uses it for a real decision and whether another paid test is independently warranted.
+
+** Measures and decision rules
+
+- Track qualified conversations, quotes, refusals and reasons using explicit denominators.
+- Track actual payment, accepted outputs and evidence of use in a commercial decision.
+- Record all acquisition/delivery/review hours, expenses, revisions and scope exceptions.
+- Record interest in further work separately from a paid next-cycle commitment.
+- Proposed continuation signal: at least one independent buyer pays, accepts a useful deliverable and supports a credible sustainable delivery model.
+  This justifies another bounded test, not scaling or product–market-fit claims.
+- Change/stop: no valued decision, no viable purchasing path, insufficient permissioned evidence or delivery effort incompatible with a viable price.
+- Inconclusive: no comparable decision or adequate access, changing scope, or outcomes not yet observable.
+
+** Limits and actual status
+
+The proposed first paid scope covers one decision, one segment, one offer, one review round and one bounded test.
+Check an illustrative 18-hour effort cap against the actual scope before quoting.
+Owner, capacity, fee, cash cap and customer-specific acceptance thresholds are TBD before execution.
+No outreach, customer test, engagement or results are established by this document.
+Assignments, budgets, dates and operational status belong in the [[file:../../../slazie/projects/01-first-bucket-of-gold/tasks.org][commercial project task list]].
+Detailed test records should be linked when created rather than duplicated here.
+
+* Relationship to Marketing & Sales and document ownership
+
+[[file:../../../slazie/products/maas/businessModel.org][Marketing]] and the [[file:../../../slazie/products/sales/businessModel.org][Sales service proposal]] can each act on the resulting commercial brief within a separately agreed scope.
+Clients with a sufficiently clear offer can use the relevant Slazie product or service directly.
+Distinguish fees and responsibilities for model analysis, validation interpretation and execution and reuse research without charging twice for the same work.
+
+This document provides reusable Business Development guidance.
+Product-specific models belong under the relevant =products/= family.
+Client-specific models and evidence belong under the relevant =clients/CLIENT/= workspace.
+Reusable practices remain in [[file:bestPractices.org][bestPractices.org]].
+Slazie-owned website implementations remain under =products/maas/websites/= and client implementations under =clients/CLIENT/websites/=.
+
+* Customer Discovery guide
+
+** Purpose
+
+Establish who has an important problem, how they handle it today, and what would make them pay for a better outcome before building an MVP.
+The first MVP can be a manually delivered service rather than software.
+Discovery investigates the problem, existing workflows and alternatives before committing to a solution.
+
+** 1. Select a segment and competing problem hypotheses
+- Owner-led Odoo implementation firms are an initial segment hypothesis because Slazie has relevant domain familiarity.
+- Acquisition hypothesis: Not enough suitable prospects discover the firm.
+- Positioning hypothesis: Prospects struggle to understand why they should choose it.
+- Conversion hypothesis: Existing inquiries stall during qualification, discovery or follow-up.
+- Investigate these separately rather than assuming follow-up is the problem because it is convenient to automate.
+
+** 2. Identify assumptions and contrary evidence
+- The problem occurs repeatedly and has meaningful consequences.
+- Current solutions are inadequate.
+- A reachable person owns the budget and has a reason to act.
+- Slazie can deliver an improvement profitably.
+- Look for contrary evidence, including sufficient referral demand, full delivery capacity, low-value contracts or an existing CRM process that works well.
+
+** 3. Recruit for learning
+- Treat prospect lists as recruitment starting points, not evidence of demand.
+- Interview owners or business-development decision makers and observe the people performing the work.
+- Include companies with successful processes and companies that decline the offer.
+- Keep materially different segments separate.
+- Review findings after every few conversations and adjust recruitment.
+- An initial 8–12 qualified interviews is a practical learning target, not a validation threshold.
+- Continue where important uncertainty remains.
+
+** 4. Interview about recent behavior
+Use a roughly 30-minute conversation to understand actual experience before presenting Slazie.
+
+1. Where did your last three paying customers come from?
+2. Walk me through your most recent inquiry, from first contact to the outcome.
+3. Where did the process become difficult, if anywhere?
+4. Tell me about the last time that difficulty had a consequence.
+5. How often has that happened recently?
+6. What have you already tried, and what did you spend?
+7. Who decides whether to purchase outside support, and how did the last purchase happen?
+
+- Ask for examples before offering answer choices.
+- Avoid leading questions about whether AI would help or whether a hypothetical revenue increase would justify payment.
+- Separate discovery from pitching so the proposed solution does not shape the initial answers.
+
+** 5. Observe work and examine evidence
+With permission, review anonymized examples of the actual workflow.
+
+- Recent won, lost and stalled opportunities.
+- Inquiry sources and qualification decisions.
+- Messages, proposals and CRM next actions.
+- Time spent preparing or following up.
+- Existing advertising, service and software spending, recorded separately.
+
+Distinguish evidence types explicitly.
+
+- Observed: A reviewed opportunity had no recorded next action.
+- Reported: The owner says this happens regularly.
+- Inferred: Missing next actions might contribute to stalled opportunities.
+
+** 6. Test a purchasing decision
+Once a repeated problem emerges, offer a narrowly scoped paid pilot.
+If follow-up is the demonstrated bottleneck, a possible offer is four weeks of help qualifying an agreed set of incoming inquiries, preparing reviewed responses and maintaining next actions in the existing CRM.
+This is an example experiment, not an established commercial package.
+
+Specify the following before the test.
+
+- Deliverables and exclusions.
+- Customer inputs and responsibilities.
+- Price and payment terms.
+- Baseline and outcome measures.
+- Delivery and review effort.
+- End date and continuation decision.
+
+A paid commitment is stronger evidence than enthusiasm.
+It does not by itself establish retention, profitability or product-market fit.
+
+** 7. Measure the demonstrated problem
+- Acquisition: Suitable inquiries generated and cost per qualified opportunity.
+- Positioning: Buyer comprehension and progression to an appropriate next step.
+- Follow-up: Handling time, response quality, next-action completion and progression.
+- Business economics: Delivery hours, tool costs, review effort and contribution after valuing founder time.
+- Revenue may take longer to observe.
+- Do not attribute sales increases to Slazie without considering other explanations.
+
+** 8. Decide whether to build, revise or stop
+Before building software, look for the following evidence.
+
+- Several independent buyers describing the same consequential problem.
+- Concrete examples supporting their accounts.
+- A clear budget holder and purchasing trigger.
+- Actual willingness to fund a bounded test.
+- A sufficiently similar workflow across customers.
+- Plausible delivery economics.
+
+Set decision criteria before the test.
+Unrelated customer requests may indicate that the segment or offer remains too broad.
+Deliver manually where practical before automating a repeated, useful workflow.
+Customer development continues during and after the MVP.
+
+** Use of AI and outreach tools
+- Use AI to prepare research, summarize permissioned notes and challenge interpretations.
+- Keep real customer behavior as the evidence rather than simulated customer opinions.
+- Use founder-led discovery to learn the buyer's language before scaling automated outreach.
+- Do not promise revenue gains or time savings that have not been established.
+
+** Related records
+- [[*Applying the workflow][Applying the Business Development workflow]].
+- [[*Customer Discovery survey][Customer discovery survey]].
+- [[file:../../../slazie/products/_management/lifecycleSOP.org][Shared product development SOP]].
+- [[file:../../../slazie/projects/01-first-bucket-of-gold/tasks.org][Commercial execution tasks]] owns actionable assignments, status and deadlines.
+
+** Sources
+- [[https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works][GOV.UK: How the discovery phase works]].
+  Consulted 2026-11-13 for understanding problems and alternatives before committing to a service.
+- [[https://www.gov.uk/service-manual/user-research/user-research-in-discovery][GOV.UK: User research in discovery]].
+  Consulted 2026-11-13 for investigating users, context and existing work through research.
+- These are public-service discovery practices adapted to commercial offer research.
+  The segment, interview target and pilot example are local recommendations rather than validated customer findings or universal thresholds.
+
+* Customer Discovery survey
+
+** Purpose and sampling
+- Identify recurring customer problems, current workarounds, purchasing authority and evidence of willingness to pay.
+- Begin with 6–10 interviews, then use a short survey with 30–50 qualified respondents in one defined segment.
+- These are proposed learning samples, not statistically representative market estimates.
+- Start with owners and marketing or sales leaders at small technical B2B companies.
+- Record the segment and purchasing role so users and budget owners can be analysed separately.
+- Target a completion time of 5–7 minutes and check it during initial use.
+
+** Respondent introduction
+We are researching how small B2B businesses attract customers and manage sales.
+We want to understand your current process and recent experience.
+Please avoid sharing confidential customer information.
+Problems you do not experience and approaches that already work well are equally useful to understand.
+
+** Questions
+1. What does your company sell, where does it operate, and approximately how many employees does it have?
+2. What is your role in purchasing marketing and sales services or tools?
+   - Final decision maker.
+   - Joint decision maker.
+   - Recommender or evaluator.
+   - User without purchasing responsibility.
+   - No involvement.
+3. Which two activities, if any, are most difficult today?
+   - Understanding customers and their needs.
+   - Positioning and explaining the offer.
+   - Generating inquiries.
+   - Converting website visits into inquiries.
+   - Qualifying leads.
+   - Following up with prospects.
+   - Preparing proposals and closing sales.
+   - Retaining or expanding customers.
+   - Other: please describe.
+   - None.
+4. For the most difficult activity, describe the most recent occasion when something went wrong or took too much effort.
+5. How many times did this problem occur in the last 30 days?
+   - Zero.
+   - Once.
+   - Two or three times.
+   - Four to nine times.
+   - Ten or more times.
+   - Unknown.
+6. What happened as a result of the most recent incident?
+   - Describe staff time, delays, rework, missed opportunities or other consequences.
+   - Estimates are optional; indicate when the impact was not measured.
+7. How do you handle this activity today, and what works well or remains difficult?
+   - Founder, internal staff, freelancer, agency, software, a combination, or no current approach.
+8. What did you actually spend on this activity during the past three months?
+   - State the currency and separate external services, software and advertising expenditure.
+   - Record staff time separately from cash expenditure.
+   - A range, unknown or prefer not to answer is acceptable.
+9. What improvements have you already tried, and why did you continue or stop each one?
+10. What makes this a priority now, if anything?
+    - An approved initiative, launch or expansion, performance goal, customer loss, another trigger, or no current priority.
+
+** Concept shown after problem questions
+The following is a proposed service concept for research.
+A four-week service would improve inquiry qualification and follow-up using your existing tools.
+Deliverables would include an agreed workflow, follow-up materials, operating support and a results review.
+AI could assist where useful, with human review of customer-facing work.
+
+11. Compared with your current approach, would this be better, similar, worse or unclear, and why?
+    - What would it replace, and what would make adoption difficult?
+12. What would you need to know or see before deciding whether to purchase?
+    - Examples include evidence, deliverables, integration requirements, price, internal approval and references.
+
+** Optional follow-up
+- Ask separately whether the respondent wants a follow-up conversation and which contact method they prefer.
+- Contact details are voluntary and do not imply consent to marketing messages.
+- Do not describe responses as anonymous if they remain linked to contact details.
+
+** Interview and price validation guidance
+- Ask about recent events before describing a solution or mentioning AI.
+- Follow up on concrete examples, existing records and unsuccessful attempts without suggesting the desired answer.
+- After discovery, test a bounded pilot with explicit scope and price.
+- Record whether the buyer proceeds, negotiates, declines or delays, and the stated reason.
+- Hypothetical willingness to pay is weaker evidence than an actual purchasing commitment.
+
+** Interpretation
+- Look for recurring pain, consequential impact, existing expenditure, inadequate workarounds, purchasing authority and concrete commitments.
+- Record evidence that the problem is rare, already solved or not worth paying to address.
+- Enthusiasm about AI or a high concept rating alone does not validate demand.
+- Report counts and denominators by segment and role, including sampling limitations.
+- No completed interviews, survey responses or customer outcomes are established by this questionnaire.
+
+** Related product
+- [[*Applying the workflow][Applying the Business Development workflow]].
+
+* Decision history and evidence updates
+
+2026-11-18: Initial model recorded from the then-proposed service definition and repository evidence.
+Paid demand, pricing, delivery economics and recurring need were unvalidated.
+This proposal is retained as historical material, not an active Slazie offer.
+Future entries should link actual product or client evidence and state which assumptions or decisions changed.
+
+2026-11-20: The former proposal packaged discovery, model design and one bounded commercial test as a default engagement.
+Standalone discovery, standalone validation and additional cycles were proposed at that time; these are not current service definitions.

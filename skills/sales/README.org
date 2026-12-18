@@ -1,0 +1,16 @@
+#+TITLE: Sales Skill
+
+* Scope
+
+Use Sales methods to qualify inquiries, prepare reviewed follow-up, develop proposals and assign commercial next actions.
+Sales is a reusable skill; Slazie's current offer definitions belong under [[file:../../../slazie/products/README.org][products]].
+
+- [[file:../../../slazie/products/sales/README.org][Slazie Sales follow-up service proposal]].
+- Use the owning business’s lead and partner opportunity register.
+- [[file:cold-calling/SKILL.md][Cold calling skill]] and [[file:cold-calling/bestPractices.org][cold calling best practices]].
+- [[file:../marketing/SKILL.md][Marketing skill]] for acquisition and inquiry capture.
+
+* Working boundary
+
+Keep customer contact, data access, sending, record changes and commercial commitments within the authority agreed for the specific engagement.
+Use the relevant product brief for Slazie's offer scope and validation status.

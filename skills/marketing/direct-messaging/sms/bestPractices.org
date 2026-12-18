@@ -1,0 +1,54 @@
+#+TITLE: SMS Marketing Best Practices
+
+* Use SMS selectively
+
+- Reserve SMS for messages where brevity and timely delivery materially help the recipient.
+- Confirm the recipient expects marketing texts and that the documented permission is appropriate for the sender, program, and purpose.
+- Do not infer SMS permission from a phone number collected for a purchase, inquiry, or service update.
+- Avoid using SMS for long explanations, repeated reminders, or information better handled through email or a customer account.
+
+* Make each text clear and identifiable
+
+- Identify the business or program early in the message.
+- State one relevant benefit or update and one clear next action.
+- Keep messages concise and avoid unexplained abbreviations, misleading urgency, or hidden conditions.
+- Make links trustworthy, secure, and consistent with the stated purpose.
+- Avoid putting sensitive personal or account information in a message or link preview.
+
+* Respect timing and frequency
+
+- Send at a time appropriate to the recipient's local time and the message purpose.
+- Tell recipients what kinds of messages to expect and set a reasonable frequency.
+- Coordinate campaigns across teams and tools to avoid duplicate or excessive texts.
+- Monitor replies and support requests so recipients are not left without a meaningful response path.
+
+* Operate opt-outs reliably
+
+- Provide and test a clear opt-out method supported by the provider and destination market.
+- Process opt-out requests promptly, update shared suppression records, and prevent later campaigns from re-adding the recipient inadvertently.
+- Keep any opt-out confirmation limited to acknowledging the request and follow applicable rules and provider requirements.
+- Do not send a marketing message to test whether an opt-out was intentional.
+
+* Measure recipient and business outcomes
+
+- Track accepted/delivered messages, clicks, replies, qualified inquiries, sales outcomes, opt-outs, complaints, and cost separately.
+- Use replies and downstream customer outcomes to assess message value, not delivery receipts alone.
+- Compare frequency and content by a defined audience and observation period before scaling.
+- Stop or revise a campaign when recipients show fatigue, suppression handling fails, or the agreed cap is reached.
+
+* Verify local rules and carrier requirements
+
+- Confirm recipient country, number type, sender identity, marketing purpose, provider, and platform before assessing requirements.
+- Distinguish promotional texts from operational or service messages under the applicable rules; do not relabel marketing content to bypass requirements.
+- Check the current law and provider/carrier rules for permission, registration, quiet hours, message content, and revocation handling.
+- FCC rules and U.S. provider controls are specific to the United States and do not establish requirements for other countries.
+- The FCC's 2024 order discusses revocation of consent for covered calls and texts; consult current official rules and qualified counsel for a specific campaign.
+  [[https://docs.fcc.gov/public/attachments/FCC-24-24A1.pdf][FCC 24-24 order]] (reviewed 2026-12-11).
+- For U.S. Twilio campaigns, check current consent and opt-out implementation guidance in addition to applicable law.
+  [[https://www.twilio.com/docs/messaging/features/consent-api][Twilio Consent Management API]] and [[https://www.twilio.com/docs/messaging/compliance/a2p-10dlc/quickstart][A2P 10DLC quickstart]] (reviewed 2026-12-11).
+
+* Related guidance
+
+- Shared permission, preference, and cadence practices: [[file:../bestPractices.org][Direct Messaging]].
+- Longer campaign content and email deliverability: [[file:../email/bestPractices.org][Email marketing]].
+- Operational campaign approvals: [[file:../../../../../slazie/clients/slazie/marketing/docs/campaignSOP.org][Slazie Marketing campaign SOP]].

@@ -1,0 +1,96 @@
+#+title: Marketing Best Practices
+
+* Purpose
+
+Marketing identifies, creates, communicates, and delivers value to customers.
+It connects customer needs with an offer the business can deliver sustainably.
+Marketing includes research, product and service decisions, positioning, pricing, distribution, communication, sales enablement, and customer experience.
+Advertising and promotion are parts of marketing, not substitutes for it.
+
+* Customer and market understanding
+
+** Start with customer outcomes
+
+- Understand the outcome customers seek, the problem they are trying to solve, and the alternatives they use today.
+- Study the customer's buying context and decision process, not only stated preferences.
+- Research can reduce uncertainty and improve decisions, but it cannot replace judgment or guarantee success.
+- Review customer satisfaction and delivery quality because fulfilled expectations support retention and referrals.
+
+** Select a focused target segment
+
+- Group potential customers by meaningful differences in needs, behavior, buying context, or job to be done.
+- A useful segment has sufficiently similar needs and responds to a relevant offer or message.
+- Select segments by considering purchase likelihood, ability and willingness to pay, cost to serve, market potential, competitors, and the business's ability to serve them.
+- Start with a reachable segment where demand is visible, then deepen understanding before expanding.
+- In business markets, identify users, buyers, decision makers, influencers, and potential blockers.
+
+* Offer and positioning
+
+** Define a specific value proposition
+
+- State who the offer serves, what need it addresses, what benefit it provides, and what alternatives customers have.
+- Explain why the offer is a credible choice compared with those alternatives.
+- Translate features into benefits that matter to the chosen segment.
+- Support important claims with evidence customers can assess, such as relevant results, experience, or a clear delivery process.
+- Use clear, relevant language and avoid broad claims that do not explain why a customer should choose the offer.
+
+** Align the full marketing offer
+
+- Coordinate the product or service, customer support, brand, distribution, price, incentives, and communications.
+- Make the price consistent with the value delivered and the position the business wants customers to perceive.
+- Define the service experience and follow-up as part of the offer, especially when customers need help evaluating or adopting it.
+- Do not use discounts to compensate for an unclear offer, weak delivery, or poor customer experience.
+- Use planning frameworks such as the 4Ps or 7Ts as diagnostic aids, not as universal recipes.
+
+* Brand and customer experience
+
+- Make the brand promise consistent across marketing, sales conversations, delivery, and customer support.
+- Give customers a clear reason to remember and distinguish the offer.
+- Treat every customer interaction as part of the brand experience, including response time, reliability, quality, and problem resolution.
+- Build reputation through consistent delivery and customer references over time.
+- Use testimonials, case studies, partner names, and guarantees only when they are accurate and authorized.
+
+* Website and landing page
+
+- Focus each landing page on a defined audience, a clear benefit, and a primary call to action.
+- Make the offer understandable quickly, then explain benefits, process, and proof that help reduce buyer uncertainty.
+- Keep the page focused, readable on mobile, fast, and consistent with the brand.
+- Tie features to customer benefits and remove content that does not help the visitor decide or act.
+
+* Channels and demand generation
+
+- Choose channels based on where target customers seek information, compare options, and ask for recommendations.
+- Match channels to the buying context, available resources, and expected time to learn or generate demand.
+- Start with a small number of channels and assess whether they produce qualified inquiries and sales progress.
+- Distinguish durable demand-building activities from short-term incentives and paid promotion.
+- Do not assume that a popular channel is appropriate for every audience or offer.
+
+* Measurement and continuous improvement
+
+- Work backward from business outcomes to qualified inquiries, sales opportunities, and the activities that can create them.
+- Track qualified customer actions and sales progress alongside diagnostic measures such as page conversion or channel response.
+- Treat visits, impressions, followers, and downloads as attention measures, not proof of demand by themselves.
+- Record customer questions, lead fit, follow-up outcomes, and reasons opportunities progress or stop.
+- Use those observations to improve the offer, positioning, page, qualification, and channel choices.
+- Keep tests bounded enough to connect a change with its result.
+- Separate observed results from assumptions, and test behavioral or psychological ideas with the target audience before relying on them.
+
+* Operating principle
+
+Choose a target customer, make a specific promise, deliver it well, measure qualified demand and sales outcomes, and improve based on customer behavior.
+
+* Channel guides
+
+- Organic discovery: [[file:seo-geo/SKILL.md][SEO-GEO]].
+- Paid search: [[file:sem/SKILL.md][SEM]].
+- Paid advertising inside AI assistants: [[file:ai-platform-ads/SKILL.md][AI-platform ads]].
+- Email and SMS: [[file:direct-messaging/SKILL.md][Direct messaging]].
+
+* Related notes
+
+- Customer value, research, market selection, segmentation, positioning, and brand: [[file:../../../slazie/1business/20marketing/scientificMarketing.org][Scientific Marketing notes]].
+- Segmentation, targeting, positioning, and value propositions: [[file:../../../slazie/1business/12guide/12marketing/11stpv.org][STPV notes]].
+- Marketing mix: [[file:../../../slazie/1business/20marketing/guide/7t4p.org][7Ts and 4Ps notes]].
+- Lead stages, demand generation, and marketing measurement: [[file:../../../slazie/1business/20marketing/guide/marketingSalesService.org][Marketing, Sales, and Service notes]].
+- Landing page structure and conversion elements: [[file:../../../slazie/1business/20marketing/2webDesign/landingPage.org][Landing page notes]].
+- Website design and user experience: [[file:../../../slazie/1business/20marketing/2webDesign/website.org][Website notes]].

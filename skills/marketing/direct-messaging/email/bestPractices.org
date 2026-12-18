@@ -1,0 +1,47 @@
+#+TITLE: Email Marketing Best Practices
+
+* Build and maintain an appropriate audience
+
+- Identify the message purpose and recipient relationship before choosing a list or sequence.
+- Keep the source, permission or other applicable basis, timestamp, and communication preferences associated with each audience record.
+- Use opt-in and suppression processes appropriate to each target market; do not buy or scrape lists for convenience.
+- Remove invalid addresses and honor unsubscribes and other contact preferences across connected systems.
+
+* Write for relevance and clarity
+
+- Use an accurate sender name, subject, and preview text that help recipients recognize the message and decide whether to open it.
+- Put the principal customer benefit and intended action near the start.
+- Segment by meaningful customer need or relationship rather than adding superficial personalization.
+- Use a clear, accessible layout that works on mobile and does not depend on images to convey essential information.
+- Include working links, a clear destination, and a reply or support path suited to the message.
+
+* Protect deliverability
+
+- Authenticate sending domains and align configuration with the sending provider's current requirements.
+- Google recommends SPF, DKIM, and DMARC practices and requires easy unsubscribe handling for covered bulk marketing senders.
+  Check current thresholds and technical requirements before changing a sending system.
+  [[https://support.google.com/mail/answer/81126?hl=en-en][Gmail email sender guidelines]] and [[https://support.google.com/mail/answer/14229414?hl=en][sender guidelines FAQ]] (reviewed 2026-12-11).
+- Monitor bounces, spam complaints, provider postmaster signals, and sudden changes in delivery.
+- Pause list expansion or investigate when provider signals, complaints, or delivery failures worsen.
+
+* Measure more than opens
+
+- Track delivery, bounces, clicks, replies, unsubscribes, complaints, qualified inquiries, and commercial outcomes separately.
+- Use opens as a limited diagnostic because privacy features and mail clients can affect the measure.
+- Attribute outcomes to the message and audience without double-counting other campaign touches.
+- Test one meaningful change at a time when the audience size supports a useful comparison.
+
+* Legal and platform requirements
+
+- Determine recipient and sender jurisdictions and message purpose before assessing legal obligations.
+- Distinguish promotional email from service or transactional email using the applicable rules; do not rely on the message's label alone.
+- Verify applicable official rules for sender identification, opt-out mechanisms, timing, and processing before sending.
+- The FTC's CAN-SPAM guide describes U.S. requirements for commercial email; do not treat it as a global rulebook.
+  [[https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business][FTC CAN-SPAM Act compliance guide]] (reviewed 2026-12-11).
+- Obtain qualified legal review where classification or obligations are unclear.
+
+* Related guidance
+
+- Shared permission, preference, and cadence practices: [[file:../bestPractices.org][Direct Messaging]].
+- Short, time-sensitive mobile messages: [[file:../sms/bestPractices.org][SMS marketing]].
+- Operational campaign approvals: [[file:../../../../../slazie/clients/slazie/marketing/docs/campaignSOP.org][Slazie Marketing campaign SOP]].
