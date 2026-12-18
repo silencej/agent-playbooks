@@ -27,7 +27,7 @@ Classify the work:
 
 ## 2. Specify and design
 
-Read `references/documentation.org` and use `assets/SPEC.org` and `assets/ADR.org` as appropriate. Prefer Emacs Org mode for software project documentation when the project allows it, and follow established repository conventions when they require another format. Reuse existing project documents. Define functional and non-functional requirements, measurable acceptance criteria, design, interfaces, data models, error/failure behavior, dependencies, security, privacy, performance, observability, deployment and migration/rollback as applicable. Evaluate meaningful alternatives and record rationale and consequences. Mark unresolved decisions as proposed, not accepted. For regulated or high-risk software follow applicable quality processes in addition to this skill.
+Read `references/documentation.org` and use `assets/SPEC.org` as appropriate. Use `assets/ADR.org` only when the user explicitly asks to create an ADR. Prefer Emacs Org mode for software project documentation when the project allows it, and follow established repository conventions when they require another format. Reuse existing project documents. Define functional and non-functional requirements, measurable acceptance criteria, design, interfaces, data models, error/failure behavior, dependencies, security, privacy, performance, observability, deployment and migration/rollback as applicable. Evaluate meaningful alternatives and record the comparison, rationale and tradeoffs in the relevant architecture documentation. Mark unresolved decisions as proposed, not accepted. For regulated or high-risk software follow applicable quality processes in addition to this skill.
 
 Review requirements and design for logical errors, contradictions, ambiguity, missing cases, infeasible constraints and untestable statements. Check that workflows, interfaces, data and state transitions fit together; cover normal, boundary, failure, recovery and migration paths as applicable. Trace requirements to observable acceptance criteria and identify assumptions and unresolved decisions. Use product design practices when people interact with the software: understand users and their goals, map important journeys, consider usability and accessibility, and account for feedback, empty, loading, error and success states. Reuse the product's design system and established interaction patterns where available.
 
@@ -86,6 +86,11 @@ For a new project, start with one Org file per relevant audience, such as `docs/
 Organize each file into task-focused sections, such as an FAQ in `docs/users.org` or troubleshooting in `docs/support.org`.
 When an audience file becomes too large to navigate or maintain, split it into a directory such as `docs/users/` with `README.org` as its landing page and separate linked pages for its topics.
 Keep specifications, architecture decisions, API schemas, and other canonical artifacts in their established locations, and link to them rather than duplicating their content.
+Keep the current system architecture and technology comparisons in `docs/architecture.org`; when that grows too large, split it into `docs/architecture/README.org` and focused pages such as `docs/architecture/backend.org`.
+Record the needs and constraints, options considered, selected option, rationale and tradeoffs in the relevant architecture section.
+Create an ADR only when the user explicitly asks for one, which signals an intentional request to record a major team decision.
+Record only the decision and team agreement actually provided; do not invent approval or consensus, and mark unresolved details as proposed.
+Link an explicitly requested ADR from the relevant architecture page and avoid duplicating the full comparison.
 Read `references/documentation.org` for audience examples and documentation organization.
 
 Common audiences include:

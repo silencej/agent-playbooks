@@ -25,14 +25,29 @@ When an audience file becomes too large to navigate or maintain, split it into a
 Use that directory's =README.org= as its landing page and link to separate pages for its topics.
 Keep each topic canonical in one place and link to it from other audience pages instead of copying it.
 
-* Specifications and decisions
+* Specifications
 
 For a small project or focused feature, use =SPEC.org= or =docs/specs/<feature>.org= to record objectives, scope, requirements, design, acceptance criteria, plan, verification and approval.
 Start with [[file:../assets/SPEC.org][the specification template]].
 Keep repository conventions in =AGENTS.md= or the project's equivalent.
 
-Keep significant architecture decisions in =docs/adr/NNN-title.org=.
-Start with [[file:../assets/ADR.org][the ADR template]].
+* Architecture and trade-offs
+
+Maintain the current system architecture in =docs/architecture.org=.
+Organize it into sections such as system overview, components, data flows, deployment, and technology choices as useful.
+Compare technology options in the relevant architecture section, such as a =Backend= section.
+For each comparison, record the needs and constraints, options considered, selected option, rationale, and trade-offs.
+When the architecture document becomes too large to navigate or maintain, split it into =docs/architecture/README.org= and focused pages such as =docs/architecture/backend.org=.
+Keep the architecture documentation as the source for the current design and its technology comparisons.
+
+Create an ADR only when the user explicitly asks for one.
+Treat an explicit ADR request as an intentional request to record a major team decision, and record only decisions and team agreement that were actually provided.
+Do not imply approval or consensus that has not been given; mark unresolved details as proposed.
+Link requested ADRs from the relevant architecture page, and avoid duplicating the full technology comparison.
+Start with [[file:../assets/ADR.org][the ADR template]] when an ADR is requested.
+
+* API contracts
+
 Keep machine-readable API contracts, such as OpenAPI specifications, in their appropriate source format and link to them from =docs/api.org=.
 
 * Traceability and approval
