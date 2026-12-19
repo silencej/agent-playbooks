@@ -36,7 +36,18 @@ Keep repository conventions in =AGENTS.md= or the project's equivalent.
 Maintain the current system architecture in =docs/architecture.org=.
 Organize it into sections such as system overview, components, data flows, deployment, and technology choices as useful.
 Compare technology options in the relevant architecture section, such as a =Backend= section.
-For each comparison, record the needs and constraints, options considered, selected option, rationale, and trade-offs.
+For each significant technology choice, use this order:
+
+1. Summarize the task, needs, constraints, and quality requirements.
+2. Compare credible technology stacks or frameworks that fit the task.
+3. State the selected option and why it best fits.
+4. Describe the future evolution plan, including business growth needs and any vendor-neutrality goals.
+
+Compare options against consistent criteria relevant to the task, such as delivery fit, team familiarity, security, reliability, performance, operating effort, lifecycle cost, ecosystem maturity, integration, portability, and migration cost.
+Explain material trade-offs, risks, assumptions, and evidence.
+Distinguish verified facts from estimates, and use a small proof of concept or benchmark when uncertainty could change the choice.
+Make future plans conditional on plausible business or technical needs, and state review triggers that would justify revisiting the choice instead of designing for hypothetical scale.
+For vendor neutrality, identify vendor-specific dependencies, the cost of avoiding them, and a practical migration path where portability matters.
 When the architecture document becomes too large to navigate or maintain, split it into =docs/architecture/README.org= and focused pages such as =docs/architecture/backend.org=.
 Keep the architecture documentation as the source for the current design and its technology comparisons.
 

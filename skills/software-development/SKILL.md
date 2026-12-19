@@ -87,7 +87,11 @@ Organize each file into task-focused sections, such as an FAQ in `docs/users.org
 When an audience file becomes too large to navigate or maintain, split it into a directory such as `docs/users/` with `README.org` as its landing page and separate linked pages for its topics.
 Keep specifications, architecture decisions, API schemas, and other canonical artifacts in their established locations, and link to them rather than duplicating their content.
 Keep the current system architecture and technology comparisons in `docs/architecture.org`; when that grows too large, split it into `docs/architecture/README.org` and focused pages such as `docs/architecture/backend.org`.
-Record the needs and constraints, options considered, selected option, rationale and tradeoffs in the relevant architecture section.
+For each significant technology choice, organize the comparison in this order: (1) summarize the task, needs, constraints and quality requirements; (2) compare credible technology stacks or frameworks that fit the task; (3) state the selected option and why it best fits; and (4) describe the future evolution plan, including growth needs and any vendor-neutrality goals.
+Compare options against consistent criteria relevant to the task, such as delivery fit, team familiarity, security, reliability, performance, operating effort, lifecycle cost, ecosystem maturity, integration, portability and migration cost.
+Explain material trade-offs, risks, assumptions and evidence; distinguish verified facts from estimates, and use a small proof of concept or benchmark when uncertainty could change the choice.
+Make future plans conditional on plausible business or technical needs, and state review triggers that would justify revisiting the choice instead of designing for hypothetical scale.
+For vendor neutrality, identify vendor-specific dependencies, the cost of avoiding them, and a practical migration path where portability matters.
 Create an ADR only when the user explicitly asks for one, which signals an intentional request to record a major team decision.
 Record only the decision and team agreement actually provided; do not invent approval or consensus, and mark unresolved details as proposed.
 Link an explicitly requested ADR from the relevant architecture page and avoid duplicating the full comparison.
