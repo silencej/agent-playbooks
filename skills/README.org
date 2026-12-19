@@ -1,17 +1,74 @@
-#+TITLE: Skills
+#+TITLE: Skills user guide
 #+OPTIONS: toc:2
 
-* Skill guides
+* What skills are
 
-- [[file:businessDevelopment/SKILL.md][Business development]] — a reusable skill for opportunity discovery, business models, and commercial decisions.
-- [[file:productManagement/SKILL.md][Product management]] — product strategy, prioritization, roadmaps, performance and lifecycle decisions.
-- [[file:marketing/SKILL.md][Marketing]] — routes strategy and channel work to its specialist skills.
-  - [[file:marketing/seo-geo/SKILL.md][SEO-GEO]] — organic visibility in search engines and AI-generated answers.
-  - [[file:marketing/sem/SKILL.md][SEM]] — paid search planning, campaigns, and measurement.
-  - [[file:marketing/ai-platform-ads/SKILL.md][AI-platform ads]] — advertising within AI assistants and conversational products.
-  - [[file:marketing/direct-messaging/SKILL.md][Direct messaging]] — email and SMS campaign strategy.
-    - [[file:marketing/direct-messaging/email/SKILL.md][Email marketing]].
-    - [[file:marketing/direct-messaging/sms/SKILL.md][SMS marketing]].
-- [[file:pitch/SKILL.md][Pitch design]] — prepare and review persuasive pitches for a defined audience and time limit.
-- [[file:sales/SKILL.md][Sales]] — qualification, follow-up, proposals, and commercial progression.
-  - [[file:sales/cold-calling/SKILL.md][Cold calling]] — focused prospecting conversations and follow-up.
+Skills are reusable workflow instructions that help Codex, Gemini CLI, and Claude Code handle a particular kind of task consistently.
+Each skill lives in its own directory under =skills/= and has a =SKILL.md= entry point.
+Use this guide to find a skill, install it, and ask an agent to apply it.
+
+* Install and update skills
+
+From the repository checkout, run these Make targets:
+
+- =make install= installs or updates the shared personal instructions and all skills.
+- =make install-skills= installs or updates only the skills.
+- =make update= pulls fast-forward changes from the current Git branch, then installs instructions and skills.
+
+The installer links skill directories into the shared agent skill directory for Codex and Gemini CLI and into the Claude Code skill directory.
+The links point back to this checkout, so edits to an already installed skill are available at the linked path immediately.
+Run =make install-skills= after adding a skill so the tools discover its new link.
+After installing or changing a skill, start a fresh agent session if the current session does not recognize it.
+See [[file:../design.org::*Local installation][Local installation]] for installer details and configuration paths.
+
+* Use a skill
+
+Install the skills first, then ask for the skill by name when starting a relevant task.
+You can also describe the task without naming a skill and let the agent choose a matching workflow.
+Naming the skill is the clearest way to request a particular workflow.
+
+- In Codex, use =$skill-name= or open =/skills= to browse available skills.
+- In Claude Code, invoke a skill with =/skill-name= or describe the task so Claude can select a relevant skill.
+- In Gemini CLI, describe the task and ask it to use the relevant skill; use =/skills list= to inspect discovered skills and =/skills reload= to refresh discovery.
+
+For example, ask Codex to =$seo-geo review this article for search visibility=, or ask Claude Code to =/cold-calling prepare an opening and discovery questions for this prospect=.
+Use a broad skill when the task spans its area, and a specialist skill when you already know the specific workflow you need.
+
+* Choosing a skill
+
+The skill description explains when the workflow applies.
+The agent can read the skill's complete instructions and any referenced supporting files when it selects that skill.
+For work that crosses skill areas, name the relevant skills or ask the agent to coordinate them.
+
+- Use [[file:businessDevelopment/SKILL.md][Business development]] for opportunity discovery, business models, and commercial decisions.
+- Use [[file:productManagement/SKILL.md][Product management]] for product strategy, prioritization, roadmaps, performance, and lifecycle decisions.
+- Use [[file:marketing/SKILL.md][Marketing]] for cross-channel strategy and coordinating channel work.
+  - Use [[file:marketing/seo-geo/SKILL.md][SEO-GEO]] for organic visibility in search engines and AI-generated answers.
+  - Use [[file:marketing/sem/SKILL.md][SEM]] for paid search planning, campaigns, and measurement.
+  - Use [[file:marketing/ai-platform-ads/SKILL.md][AI-platform ads]] for advertising within AI assistants and conversational products.
+  - Use [[file:marketing/direct-messaging/SKILL.md][Direct messaging]] for coordinated email and SMS campaigns.
+    - Use [[file:marketing/direct-messaging/email/SKILL.md][Email marketing]] for email campaigns and newsletters.
+    - Use [[file:marketing/direct-messaging/sms/SKILL.md][SMS marketing]] for promotional text campaigns.
+- Use [[file:pitch/SKILL.md][Pitch design]] to prepare and review a pitch for a defined audience and decision.
+- Use [[file:sales/SKILL.md][Sales]] for qualification, proposals, follow-up, and commercial progression.
+  - Use [[file:sales/cold-calling/SKILL.md][Cold calling]] for prospecting conversations and follow-up.
+- Use [[file:software-development/SKILL.md][Software development]] to plan, build, test, review, and maintain software.
+- Use [[file:web-development/SKILL.md][Web development]] for websites, web applications, and web architecture.
+
+* Add or maintain a skill
+
+Keep each reusable workflow in its own directory under =skills/= with a =SKILL.md= file.
+Give the skill a clear name and a description that tells agents when to use it.
+Explain the required inputs, workflow, expected output, and what to do when information is missing.
+Keep the main instructions focused, and place reusable templates, examples, scripts, or deeper references beside the skill that uses them.
+Use relative links for supporting files so the skill remains portable.
+Do not store credentials, customer records, or session logs in skills.
+
+After creating or renaming a skill, run =make install-skills= and check that the target agent can discover it.
+For repository layout and skill conventions, see [[file:../design.org::*Skill design][Skill design]].
+
+* Official tool references
+
+- [[https://learn.chatgpt.com/docs/build-skills][Codex skills]]
+- [[https://geminicli.com/docs/cli/skills/][Gemini CLI skills]]
+- [[https://code.claude.com/docs/en/skills][Claude Code skills]]
