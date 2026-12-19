@@ -1,0 +1,66 @@
+#+title: Business Development Engagement Playbook
+
+Read only the sections that help answer the current commercial decision.
+Use the [[file:../businessModel.org][business model guide]] as an evidence summary and link it to detailed sources when a saved deliverable is authorized.
+Use the [[file:../bestPractices.org][best practices guide]] for broader operating principles when relevant.
+
+* Frame the decision
+
+Record the decision to make, why it matters now, who can act on it, and the constraints on time, budget, access, and authority.
+Define the target customer, buyer, offer, geography, and decision horizon only as far as they affect the choice.
+List the evidence already available and the important gaps that could change the recommendation.
+
+* Select an opportunity
+
+Generate candidate opportunities within the user's goals, capabilities, resources, and constraints.
+Compare them using criteria appropriate to the decision, such as customer need, strength of evidence, reachability, delivery capability, economics, strategic fit, and risk.
+Define criteria before scoring, allow midpoint or unknown assessments, and explain the evidence and uncertainty behind judgments.
+Use scores to structure discussion rather than to imply objective precision.
+Estimate financial scenarios against the user's stated objective; when no target is given, assess viability without imposing a revenue target.
+
+* Research the market and alternatives
+
+Set the offer, target buyer, geography, language, time period, and decision question before researching.
+Prefer current primary sources for market facts, regulations, company claims, product capabilities, and pricing.
+Cross-check material secondary claims and compare definitions, dates, samples, units, and coverage before using statistics.
+Map direct competitors, substitutes, internal workarounds, and tools buyers use today.
+For each material finding, record the source, publication date, scope, limitations, and implication for the decision.
+Show market-size and financial calculations with inputs, units, assumptions, and uncertainty.
+Mark missing, conflicting, inaccessible, or stale evidence instead of filling gaps with invented estimates.
+
+* Learn from customers
+
+Recruit participants who match the target role and buying context through relevant communities, professional networks, events, referrals, public business sources, partner ecosystems, existing or former customers, or opt-in research panels.
+Check that each source and outreach method is current, appropriate, and permitted in the target jurisdiction.
+Use the smallest sample that can answer the immediate learning question; qualitative interviews do not establish market-wide rates.
+Ask about recent behavior, actual workflows, tools, handoffs, costs, workarounds, decision roles, and consequences.
+Observe real work or review artifacts when access is appropriate and authorized.
+Separate observed behavior, attributed claims, interpretations, assumptions, and unknowns.
+Do not treat praise, hypothetical intent, or interest in a prototype as proof of willingness to pay.
+Protect personal and customer data, record only what is needed, and follow the approved retention and access rules.
+
+* Test an offer
+
+State the riskiest assumption, the proposed test, the audience, the measure, the decision rule, and the allowed scope before running an experiment.
+Choose a test that is small enough to limit cost and risk while producing evidence about a real buyer action.
+Possible tests include a buyer interview, a quote, a landing page, a service delivered manually, a prototype, or a bounded pilot.
+Ask buyers to react to concrete offer terms and prices when appropriate, and distinguish stated preferences from commitments or purchases.
+Do not contact prospects, publish, collect personal data, run a live test, or spend money without authorization.
+Report actual results, limitations, and deviations; never present a proposed test as validated evidence.
+
+* Assess the business model
+
+Describe how the offer creates value, reaches customers, is delivered, and earns revenue.
+Assess willingness to pay, acquisition effort, delivery time, support, tools, revisions, external costs, and capacity.
+Estimate contribution and repeatability using explicit inputs; include founder or team time where it materially affects viability.
+Distinguish operating break-even from cumulative cash break-even when both affect the decision.
+Treat product–market fit as a cumulative judgment from repeated customer value and viable economics, not as a result of one interview, prototype, sale, or pilot.
+
+* Record and hand off
+
+When the user authorizes a saved analysis, prepare or update the owning product or client record and link supporting evidence.
+Use a concise business model canvas as a summary, with detailed evidence in linked sections or source records.
+Include the customer and problem, current workflow, offer, alternatives, market and timing, revenue model, delivery model, acquisition evidence, team capability, and financial assumptions as relevant.
+Mark facts by source and date, distinguish observations from claims and assumptions, and leave unavailable information as unknown.
+Keep recommendations, next steps, and unvalidated ideas distinct from validated results.
+Do not share a deliverable externally or update customer systems unless separately authorized.

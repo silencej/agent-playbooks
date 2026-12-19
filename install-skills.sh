@@ -14,9 +14,15 @@ for destination in "${destinations[@]}"; do
     status=1
     continue
   fi
-  for skill in "$skills_source"/*; do
-    [[ -d $skill ]] || continue
-    target="$destination/${skill##*/}"
+  while IFS= read -r -d '' skill_file; do
+    skill="${skill_file%/SKILL.md}"
+    skill_name=$(sed -n 's/^name:[[:space:]]*//p' "$skill_file" | head -n 1)
+    if [[ ! $skill_name =~ ^[a-z0-9][a-z0-9-]*$ ]]; then
+      printf 'Missing or invalid skill name in %s\n' "$skill_file" >&2
+      status=1
+      continue
+    fi
+    target="$destination/$skill_name"
     if [[ -L $target && $(readlink "$target") == "$skill" ]]; then
       printf 'Already linked: %s\n' "$target"
     elif [[ -e $target || -L $target ]]; then
@@ -26,7 +32,7 @@ for destination in "${destinations[@]}"; do
       ln -s "$skill" "$target" || { status=1; continue; }
       printf 'Linked: %s\n' "$target"
     fi
-  done
+  done < <(find "$skills_source" -mindepth 2 -type f -name SKILL.md -print0)
 done
 
 exit "$status"

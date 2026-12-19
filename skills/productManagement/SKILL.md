@@ -31,7 +31,7 @@ Reuse existing evidence, hypotheses and experiment records across disciplines.
   Bring the resulting evidence and limitations back to the same product record.
 - Define the desired behavior, scope, non-goals, acceptance criteria and outcome measure for the smallest worthwhile improvement.
   Use [Software Development](../software-development/SKILL.md) for technical feasibility, specification and implementation where applicable.
-- Coordinate audience and channel evidence with [Marketing](../marketing/SKILL.md) and buyer objections, commitments and follow-up with [Sales](../sales/README.org).
+- Coordinate audience and channel evidence with [Marketing](../marketing/SKILL.md) and buyer objections, commitments and follow-up with [Sales](../sales/SKILL.md).
   Do not initiate customer contact or external experiments without authorization.
 
 ## Prioritize the roadmap and portfolio

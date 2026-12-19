@@ -1,15 +1,7 @@
 ---
 name: pitch-deck-design
-description: Create or improve evidence-led pitch decks for Slazie Pitch. Use when drafting, reviewing, or restructuring a startup, executive, or other decision-focused pitch.
+description: Create or improve evidence-led pitches for a defined audience and decision. Use when drafting, reviewing, or restructuring a startup, executive, customer, partnership, or internal pitch.
 ---
-
-# Pitch as a CEO
-
-A CEO must own revenue and customer learning, especially early on.
-That doesn’t mean every conversation should be a sales pitch, or that sales outranks delivery, product quality, finance, and hiring in every situation.
-
-The CEO owns the path to revenue.
-Stay close to customers, ask for commitment, and learn from every conversation.
 
 # Pitch deck design and review
 
@@ -32,7 +24,8 @@ Use the requested audience and pitch purpose to tune emphasis and language while
 
 The only required pitch intake fields are:
 
-- Pitch time limit: always ask the user to choose 7 minutes, 3 minutes or a 1-minute elevator pitch.
+- Pitch time limit: use the time limit the user provides; ask only when it is missing.
+  Examples include 7-minute, 3-minute, and 1-minute pitches, but accept other limits.
 - Audience: identify who will hear the pitch and, when relevant, who can make the decision.
 - Call-to-action type: identify the action sought from this audience.
 
@@ -75,13 +68,13 @@ Use this sequence as a coverage guide.
 Select, combine or omit topics according to the pitch purpose and time limit, while preserving the core reasoning.
 
 1. **Cover:** Name the offer or organization and the outcome relevant to this audience.
-2. **Customer and problem:** Define one customer segment and one costly marketing failure.
+2. **Audience and problem:** Define the relevant customer or stakeholder, their need, and the decision or problem at hand.
 3. **Current alternatives:** Show what customers do now and why it falls short.
-4. **Solution and first offer:** Describe the pitch or service being proposed and how it helps the target customer.
+4. **Solution and initial offer:** Describe the product, service, proposal, or decision and how it addresses the need.
 5. **Evidence:** Present only validated results supplied by the user or supported by approved materials; omit traction claims when none are available.
 6. **Market:** Size the reachable starting segment and show the evidence and assumptions behind the estimate.
-7. **Business model:** Explain setup revenue, ongoing service revenue, and any performance component, including how performance is defined when relevant.
-8. **Go-to-market:** Show evidenced acquisition channels and results when available; omit unvalidated customer-acquisition plans.
+7. **Business model or operating model:** Explain how value is delivered and sustained, including revenue when relevant.
+8. **Go-to-market or implementation:** Show evidenced acquisition channels or explain how the proposed decision will be put into practice, as relevant.
 9. **Competition:** Compare relevant alternatives and assess LLM automation or substitution risk when it affects the offer.
 10. **Why now:** Connect a specific, evidenced change to the customer need and timing.
 11. **Team:** Show relevant delivery capability and identify material gaps honestly, when relevant to the decision.

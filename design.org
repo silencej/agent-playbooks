@@ -49,6 +49,7 @@ A single installation applies across repositories on that machine.
   Set =CLAUDE_CONFIG_DIR= to use a different configuration directory.
 - Codex and Gemini CLI share skills linked from =skills/= into =~/.agents/skills/=.
   Claude Code links the same skills into =~/.claude/skills/=.
+  The installer discovers each =SKILL.md= recursively and names its destination link from the skill's frontmatter =name=.
   Set =CLAUDE_CONFIG_DIR= to use a different Claude Code configuration directory.
 - Skill directories are symbolic links to the checkout, so pulling changes updates their contents immediately.
   New skills are linked by =make install-skills= or =make install=.

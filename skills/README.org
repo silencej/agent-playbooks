@@ -13,5 +13,5 @@
     - [[file:marketing/direct-messaging/email/SKILL.md][Email marketing]].
     - [[file:marketing/direct-messaging/sms/SKILL.md][SMS marketing]].
 - [[file:pitch/SKILL.md][Pitch design]] — prepare and review persuasive pitches for a defined audience and time limit.
-- [[file:sales/README.org][Sales]] — qualification, follow-up, proposals, and commercial progression.
+- [[file:sales/SKILL.md][Sales]] — qualification, follow-up, proposals, and commercial progression.
   - [[file:sales/cold-calling/SKILL.md][Cold calling]] — focused prospecting conversations and follow-up.
