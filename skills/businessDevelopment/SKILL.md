@@ -9,6 +9,15 @@ Use this skill for a commercial decision about a product, service, or client off
 Coordinate roadmap prioritization with [Product Management](../productManagement/SKILL.md).
 Read the relevant approved product or client records before drawing conclusions.
 
+## Required information check
+
+At the start of every task, identify the information required for the specific decision or deliverable and check it against the user's request and relevant approved records.
+For a client engagement, confirm the decision and its deadline and consequences, the person who can act on it, the current business or proposed offer, and the agreed limits on budget, time, access, and authorization for discovery or testing.
+Do not assume or silently fill in a required input.
+If required information is missing, ambiguous, or conflicting, pause and ask targeted questions, then wait for the user's answer or confirmation before continuing the analysis, research, recommendation, or experiment design.
+Do not treat an assumption or an unverified claim in source material as confirmed input.
+Do not block on optional details that are not needed for the requested task; identify those as unknowns where relevant.
+
 ## Workflow
 
 1. Frame the decision, target segment, offer, decision owner, constraints, and evidence needed.

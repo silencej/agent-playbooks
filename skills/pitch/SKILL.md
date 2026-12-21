@@ -13,7 +13,8 @@ Use the requested audience and pitch purpose to tune emphasis and language while
 - Start from one target customer, one painful problem, one initial offer, and one measurable customer outcome.
 - Distinguish observed evidence from hypotheses, plans, and unknowns.
 - Never invent customer interviews, traction, market size, revenue, conversion results, partnerships, team credentials, or customer commitments.
-- In working drafts, flag unsupported claims for the user to resolve; do not present gaps as facts or fill them with proposed tests.
+- Treat the deck and spoken pitch as external-facing deliverables by default: do not include warnings, TODOs, placeholders, editorial comments, or lists of missing information.
+- Resolve material factual gaps with the user before finalizing; if a claim cannot be supported, omit or narrow it and build the strongest persuasive case the available evidence supports.
 - Keep the initial offer narrower than the long-term product vision.
   Treat future capabilities and expansion as hypotheses unless delivery or demand is evidenced.
 - Explain the business model as how value is delivered and revenue is earned; distinguish it from individual prices and fees.
@@ -22,12 +23,16 @@ Use the requested audience and pitch purpose to tune emphasis and language while
 
 ## Intake and sequence
 
-The only required pitch intake fields are:
+Before developing the argument or drafting pitch content, confirm that these required intake fields are complete from explicit user-provided information or approved source materials:
 
 - Pitch time limit: use the time limit the user provides; ask only when it is missing.
   Examples include 7-minute, 3-minute, and 1-minute pitches, but accept other limits.
 - Audience: identify who will hear the pitch and, when relevant, who can make the decision.
 - Call-to-action type: identify the action sought from this audience.
+
+If any required field is missing, vague, or conflicting, pause and ask the user to clarify or confirm it before proceeding.
+Do not infer or silently choose a time limit, audience, decision-maker, or call to action, and do not continue drafting while awaiting confirmation.
+Information already stated explicitly by the user or established in approved source materials counts as provided; do not ask the user to repeat it.
 
 Common call-to-action types include:
 
@@ -43,9 +48,9 @@ Use traction or validation results only when the user supplies them or approved 
 Do not fill missing traction with proposed tests, future milestones or recommendations.
 The user does not need to re-enter information already available in these sources.
 
-Check that the available source material supports the pitch's necessary claims and requested action.
-Ask only targeted follow-up questions for material gaps that cannot be resolved from available sources.
-Mark unresolved claims as unknown or omit them from the pitch; never invent evidence or imply that missing sections are user intake requirements.
+Check that available source material supports each claim needed for the pitch and requested action.
+Ask targeted follow-up questions for material gaps that cannot be resolved from available sources, and wait for the answers before finalizing the pitch.
+If a nonessential claim remains unsupported, omit it rather than calling attention to the gap in the deliverable.
 
 First organize the source material into a persuasive argument for the audience's decision.
 Then translate that argument into slides and a spoken pitch.
@@ -84,12 +89,13 @@ Select, combine or omit topics according to the pitch purpose and time limit, wh
 
 For each slide, write a claim-led headline and only the evidence or explanation needed to support it.
 Prefer concrete buyer situations, amounts, time periods, denominators, and sources where available.
-Flag unsupported or ambiguous claims inline for the founder to resolve.
+Keep the deck free of inline warnings, TODOs, placeholders, and comments to the founder.
+Before finalizing, resolve material unsupported or ambiguous claims with the user; otherwise omit or narrow them without weakening the persuasive flow.
 
 Check that the slides tell one connected story:
 customer pain motivates the first offer, the evidence supports the opportunity, the business model fits delivery, and the go-to-market plan can reach the target customer.
 Keep market expansion and future capabilities separate from the initial reachable market and current offer.
 
-When reviewing a draft, return prioritized revisions and explain which claims need evidence.
+When reviewing a draft, return prioritized, actionable revisions outside the deck and identify evidence gaps there without adding warnings or TODOs to the audience-facing slides.
 When creating a draft, provide slide copy and optional speaker notes in the requested format.
 Do not save pitch content to project documentation unless the user asks for that artifact.
