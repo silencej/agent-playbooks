@@ -53,6 +53,7 @@ For work that crosses skill areas, name the relevant skills or ask the agent to 
 - Use [[file:sales/SKILL.md][Sales]] for qualification, proposals, follow-up, and commercial progression.
   - Use [[file:sales/cold-calling/SKILL.md][Cold calling]] for prospecting conversations and follow-up.
 - Use [[file:software-development/SKILL.md][Software development]] to plan, build, test, review, and maintain software.
+- Use [[file:odoo/SKILL.md][Odoo]] to configure and integrate Odoo's external API, including Odoo 19 JSON-2.
 - Use [[file:web-development/SKILL.md][Web development]] for websites, web applications, and web architecture.
 
 * Add or maintain a skill

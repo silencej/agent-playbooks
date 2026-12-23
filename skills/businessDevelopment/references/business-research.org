@@ -1,0 +1,68 @@
+#+title: Business Research
+
+* Choose the research question
+Start with the uncertainty that matters to the decision.
+If the founder is unsure who the customer is, begin with concrete situations they have seen.
+If the question concerns a known market or alternative, go directly to external research.
+
+* Founder discovery
+** Facilitate a free account
+Invite the founder to describe a recent customer situation in their own words.
+Use occasional prompts to surface decisions, abandoned ideas, uncertainties and recurring feedback.
+For example, ask what surprised them the last time someone tried the product.
+Allow repetition and changes of direction.
+An existing pitch can prompt recollection, but its slide order need not structure discovery.
+
+** Organize without interpreting
+Break the account into related statements and group them under descriptive headings drawn from the material.
+Possible starting points include people, problems, approaches, features and unresolved observations.
+Keep examples, reasoning, speaker attribution and source locations wherever available.
+Cross-reference overlapping ideas, merge only exact repetitions and keep unmatched material visible.
+
+For an organization-only request, return the grouped material and stop.
+Leave causes, connections, priorities and contradictions for interpretation.
+Do not turn the transcript into a pitch.
+
+** Let the founder reconstruct the business
+In facilitated discovery, give the founder the first opportunity to interpret the organized material.
+Ask which observations belong together, what is unexpectedly absent and where similar wording hides different situations.
+Invite the founder to regroup ideas across the original headings and explain why each group matters to the customer and the business.
+Treat these groups as provisional.
+
+When asked for critical analysis, offer competing explanations separately from the source account.
+For example, setup abandonment could reflect missing technical help or uncertainty about the payoff.
+Ask what happened immediately before abandonment and whether customers who received help went on to use the product.
+These observations could distinguish the explanations.
+
+* Test alignment with the Continuity Grid
+Use a separate list for each candidate relationship.
+Keep gaps visible and allow a feature to serve several distinct situations.
+
+- User and situation — Who is trying to accomplish what, and when?
+- Problem — What obstacle did they encounter and what consequence followed?
+- Solution — How would the proposed approach remove that obstacle?
+- Feature — Which specific capability delivers that change?
+- Outcome — What observable improvement would the user experience?
+- Evidence — Which links have support, which are disputed and which remain assumptions?
+
+Work backward from the feature to the person and circumstance it serves.
+Check whether the person wants to solve the problem this way.
+For commercial decisions, also identify the buyer, purchase trigger, current workaround, cost and evidence of willingness to pay.
+
+* External research
+Choose evidence that could change the decision.
+Apply the [[file:../bestPractices.org::*Evidence and interpretation][evidence principles]] when weighing conflicting accounts.
+
+- For customer behavior, use the [[file:../businessModel.org::*Customer Discovery guide][Customer Discovery guide]] to investigate recent events, alternatives tried and actual commitments.
+- For competition, timing and market estimates, follow [[file:engagement-playbook.org::*Research the market and alternatives][market and alternatives research]].
+  Include manual work, inaction and technology substitutes where relevant.
+  Use dated primary sources for changing claims and distinguish estimates from observed results.
+
+* Reconstruct and hand off
+For an analytical request, summarize the strongest supported relationship, credible alternatives and the uncertainty most likely to change the decision.
+Identify the smallest useful test and what result would change the recommendation.
+If several opportunities remain plausible, carry them into opportunity assessment separately.
+
+Give Product Management the user outcome and unresolved delivery questions.
+Give Marketing and Sales the supported customer language, buying circumstances and evidence limits.
+For a pitch, pass along defensible claims and their sources, keeping proposed tests separate from traction.

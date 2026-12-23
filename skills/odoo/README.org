@@ -1,0 +1,9 @@
+#+TITLE: Odoo skill files
+#+OPTIONS: toc:nil
+
+This directory contains reusable Odoo external API guidance and helper commands.
+
+- [[file:SKILL.md][Odoo API integration instructions]] explain when to use the skill and how to configure and use Odoo JSON-2.
+- [[file:Makefile][The Makefile]] provides credential setup and project integration targets.
+- [[file:scripts/odoo-config.mjs][The credential helper]] securely saves and checks local Odoo API configuration.
+- [[file:scripts/link-project.mjs][The project linker]] adds the Odoo Makefile include block to a project.

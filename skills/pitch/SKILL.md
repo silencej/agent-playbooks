@@ -42,6 +42,8 @@ Common call-to-action types include:
 - Join the team: candidate employees. Explain the opportunity and role; assess mutual fit rather than pitching customers.
 - Invest: investors. Present evidence, the business model, risks, milestones and a specific funding ask.
 
+If the proposed feature, solution, problem and user appear disconnected, use the [Business Development](../businessDevelopment/SKILL.md) research stage to identify the unsupported link before polishing that claim.
+For a pitch review, explain the gap and what evidence would resolve it without requiring a full discovery exercise.
 Use the relevant Business Development output as the primary source for the commercial case: customer, problem, offer, market and timing, business model, competition including LLM substitution risk, current acquisition evidence, team capability and economics.
 Use other approved company materials for content outside that output, such as a specific ask.
 Use traction or validation results only when the user supplies them or approved materials establish them as validated.

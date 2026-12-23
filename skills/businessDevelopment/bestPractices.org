@@ -15,15 +15,21 @@ One person may perform several roles in a small business, but each decision stil
 
 Keep Slazie's own corporate strategy under =clients/slazie/strategy/=.
 This skills workspace owns reusable Business Development guidance; client-specific analysis belongs in the client's workspace.
-Use [[file:businessModel.org::*Customer Discovery guide][Customer Development]] for detailed research and [[file:../../../slazie/products/maas/websites/bestPractices.org][MaaS website best practices]] for website implementation and improvement.
+Use [[file:references/business-research.org][Business Research]] to frame discovery and [[file:businessModel.org::*Customer Discovery guide][Customer Development]] for customer interviews and [[file:../../../slazie/products/maas/websites/bestPractices.org][MaaS website best practices]] for website implementation and improvement.
 Business Development supplies the commercial analysis; [[file:../../../slazie/products/maas/README.org][MaaS]] and the [[file:../../../slazie/products/sales/README.org][Sales service proposal]] define the related Slazie offers.
 
 See [[file:businessModel.org::*Applying the workflow][Business Development workflow guidance]] and the Marketing & Sales handoff.
 
+** Evidence and interpretation
+Distinguish observed behavior, attributed claims, interpretations, hypotheses, unknowns and demonstrated outcomes.
+Retain the source, date when available and circumstances so repeated descriptions of one event count only once.
+A coherent explanation can still be wrong about demand.
+When assessing willingness to pay, give greater weight to actual purchases than expressions of interest and check whether the buyer and terms match the proposed offer.
+Preserve contradictory cases and ask what evidence would change the conclusion.
+
 * Operating principles
 
 - Start from a consequential customer problem rather than a desired feature, technology or channel.
-- Distinguish observed behavior, customer-reported claims, interpretation, hypotheses and demonstrated outcomes.
 - Reuse existing evidence and scale research to uncertainty and the cost of being wrong.
 - Use one commercial brief with linked evidence rather than duplicating reports for every framework.
 - Seek contrary evidence, including a working existing solution or insufficient value to justify switching.
