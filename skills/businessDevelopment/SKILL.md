@@ -1,5 +1,5 @@
 ---
-name: business-development
+name: ap-business-development
 description: Use for founder discovery, business research, problem–solution alignment, opportunity assessment, customer learning, commercial experiments, and business model validation for products and client offers.
 ---
 

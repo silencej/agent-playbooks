@@ -1,5 +1,5 @@
 ---
-name: pitch-deck-design
+name: ap-pitch-deck-design
 description: Create or improve evidence-led pitches for a defined audience and decision. Use when drafting, reviewing, or restructuring a startup, executive, customer, partnership, or internal pitch.
 ---
 

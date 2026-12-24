@@ -1,5 +1,5 @@
 ---
-name: web-development
+name: ap-web-development
 description: Specialize software development for websites, web applications, SaaS, frontend, backend web APIs, and full-stack projects. Use for web design, development, redesign, web architecture, accessibility, SEO/GEO, browser testing, performance and web integrations. Extends the software-development skill.
 ---
 

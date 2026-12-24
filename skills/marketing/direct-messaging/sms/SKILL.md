@@ -1,5 +1,5 @@
 ---
-name: sms-marketing
+name: ap-sms-marketing
 description: Plan and review marketing SMS campaigns, including recipient permissions, concise message design, timing, opt-outs, provider requirements, and outcome tracking. Use for promotional text messages, not email or service-only notification design.
 ---
 

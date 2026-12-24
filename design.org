@@ -50,6 +50,7 @@ A single installation applies across repositories on that machine.
 - Codex and Gemini CLI share skills linked from =skills/= into =~/.agents/skills/=.
   Claude Code links the same skills into =~/.claude/skills/=.
   The installer discovers each =SKILL.md= recursively and names its destination link from the skill's frontmatter =name=.
+  When a skill's frontmatter name changes, the installer removes the old link only when it points to that skill directory in this checkout.
   Set =CLAUDE_CONFIG_DIR= to use a different Claude Code configuration directory.
 - Skill directories are symbolic links to the checkout, so pulling changes updates their contents immediately.
   New skills are linked by =make install-skills= or =make install=.
@@ -68,13 +69,15 @@ After installation, start a fresh session in each selected tool and verify that 
 Give each repeatable workflow a directory directly under =skills/=.
 The planned skill destinations are =~/.agents/skills/= for Codex and Gemini CLI and =~/.claude/skills/= for Claude Code.
 Use a =SKILL.md= with a =name= and a =description= that explains when to use the skill.
+Prefix each skill's frontmatter =name= with =ap-= to distinguish it from built-in and other installed skills.
+Keep the skill directory path stable when changing its installed name unless the repository layout also needs to change.
 Describe the required inputs, the workflow, the expected output, and what to do when information is missing.
 Store supporting templates, examples, and scripts next to the skill that uses them.
 Use relative paths for supporting files and document any tool-specific requirements in the skill.
 
-- Marketing's =campaign-brief= produces a brief covering audience, message, channels, and success metrics.
-- Sales's =sales-call-prep= produces a call plan with discovery questions and a proposed next step.
-- Business development's =partner-evaluation= assesses strategic fit, mutual value, and open questions.
+- Marketing's =ap-campaign-brief= produces a brief covering audience, message, channels, and success metrics.
+- Sales's =ap-sales-call-prep= produces a call plan with discovery questions and a proposed next step.
+- Business development's =ap-partner-evaluation= assesses strategic fit, mutual value, and open questions.
 
 * Synchronization
 

@@ -1,5 +1,5 @@
 ---
-name: odoo
+name: ap-odoo
 description: Set up, troubleshoot, and use Odoo external APIs, especially Odoo 19 JSON-2 integrations. Use for Odoo API authentication, CRM integration, or API configuration; do not use for general Odoo end-user workflows.
 ---
 
@@ -30,7 +30,7 @@ The Makefile resolves its helper script relative to the skill directory, so its 
 Generate or connect a project Makefile by running:
 
 ```sh
-make -C ~/.agents/skills/odoo link-project PROJECT_DIR=/path/to/project
+make -C ~/.agents/skills/ap-odoo link-project PROJECT_DIR=/path/to/project
 ```
 
 The command creates a project Makefile if none exists or appends a marked include block to an existing one.
@@ -38,7 +38,7 @@ It leaves existing project Makefile content intact and can be run again safely.
 Then run `make odoo-save-api`, `make odoo-check-api`, or `make odoo-rekey-api` from the project root.
 The project Makefile includes the shared Odoo Makefile, which calls the helper script in the skill directory, so the project needs no copies or symlinks of either file.
 Use the installed Odoo skill path after `-C` if the shared skills directory is customized.
-If the skill is installed outside `~/.agents/skills/odoo`, update `ODOO_SKILL_DIR` in the generated Makefile block to that path.
+If the skill is installed outside `~/.agents/skills/ap-odoo`, update `ODOO_SKILL_DIR` in the generated Makefile block to that path.
 
 Do not put API keys in command arguments, shell history, environment dumps, logs, examples, or Git-tracked files.
 When a credential is lost or exposed, revoke it in Odoo and create a replacement.

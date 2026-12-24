@@ -1,5 +1,5 @@
 ---
-name: product-management
+name: ap-product-management
 description: Use for product strategy, roadmap decisions, prioritization, performance reviews, resource allocation and portfolio lifecycle management across software and repeatable services.
 ---
 

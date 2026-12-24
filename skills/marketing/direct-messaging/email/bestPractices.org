@@ -3,9 +3,11 @@
 * Build and maintain an appropriate audience
 
 - Identify the message purpose and recipient relationship before choosing a list or sequence.
+- Define the campaign objective, recipient segment, sender identity, destination, and one primary call to action before drafting.
 - Keep the source, permission or other applicable basis, timestamp, and communication preferences associated with each audience record.
 - Use opt-in and suppression processes appropriate to each target market; do not buy or scrape lists for convenience.
 - Remove invalid addresses and honor unsubscribes and other contact preferences across connected systems.
+- Set a realistic cadence and use frequency limits where repeated messages could create fatigue.
 
 * Write for relevance and clarity
 
@@ -13,14 +15,24 @@
 - Put the principal customer benefit and intended action near the start.
 - Segment by meaningful customer need or relationship rather than adding superficial personalization.
 - Use a clear, accessible layout that works on mobile and does not depend on images to convey essential information.
-- Include working links, a clear destination, and a reply or support path suited to the message.
+- Use one primary call to action, working links, a clear destination, and a reply or support path suited to the message.
+- Keep claims, urgency, sender identity, and subject lines truthful and consistent with the destination page.
+
+* Use automation purposefully
+
+- Trigger a sequence from a meaningful event or relationship, such as subscription, onboarding, purchase, renewal, or an agreed re-engagement condition.
+- Match the message and timing to the recipient's stage and the promise made when their address was collected.
+- Review every branch, delay, exit condition, suppression rule, and frequency interaction before activating a sequence.
+- Test the complete journey with test contacts before launch and periodically after changes.
 
 * Protect deliverability
 
-- Authenticate sending domains and align configuration with the sending provider's current requirements.
-- Google recommends SPF, DKIM, and DMARC practices and requires easy unsubscribe handling for covered bulk marketing senders.
-  Check current thresholds and technical requirements before changing a sending system.
-  [[https://support.google.com/mail/answer/81126?hl=en-en][Gmail email sender guidelines]] and [[https://support.google.com/mail/answer/14229414?hl=en][sender guidelines FAQ]] (reviewed 2026-12-11).
+- Authenticate sending domains with SPF, DKIM, and DMARC, and align configuration with the sending provider's current requirements.
+- Use a recognizable sender domain and ramp new sending infrastructure gradually with engaged, permissioned recipients.
+- Make unsubscribing easy and ensure the suppression update reaches every connected sending system.
+- Gmail and Yahoo publish additional authentication, complaint, and unsubscribe requirements for bulk senders.
+  Check their current thresholds and technical requirements before changing a sending system.
+  [[https://support.google.com/mail/answer/81126?hl=en-en][Gmail email sender guidelines]], [[https://support.google.com/mail/answer/14229414?hl=en][Gmail sender guidelines FAQ]], and [[https://senders.yahooinc.com/best-practices/][Yahoo sender best practices]] (reviewed 2026-12-24).
 - Monitor bounces, spam complaints, provider postmaster signals, and sudden changes in delivery.
 - Pause list expansion or investigate when provider signals, complaints, or delivery failures worsen.
 
@@ -30,6 +42,16 @@
 - Use opens as a limited diagnostic because privacy features and mail clients can affect the measure.
 - Attribute outcomes to the message and audience without double-counting other campaign touches.
 - Test one meaningful change at a time when the audience size supports a useful comparison.
+- Choose success measures before sending and connect campaign reporting to the downstream outcome when possible.
+
+* Choose tools by job
+
+- Compare tools by audience size, sending volume, required integrations, automation depth, reporting, user access, data export, support, and total cost as the list grows.
+- Use a campaign platform for list management, templates, segmentation, and marketing automation.
+- Use CRM-connected marketing automation when email journeys depend on lead status, sales activity, or shared customer records.
+- Use commerce-focused lifecycle tools when purchase, product, and order events drive segmentation and automation.
+- Use mailbox-provider dashboards to monitor sending reputation and compliance signals.
+- Treat transactional or application-triggered email as a separate sending need when its reliability, templates, or reporting differ from marketing campaigns.
 
 * Legal and platform requirements
 
@@ -39,6 +61,45 @@
 - The FTC's CAN-SPAM guide describes U.S. requirements for commercial email; do not treat it as a global rulebook.
   [[https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business][FTC CAN-SPAM Act compliance guide]] (reviewed 2026-12-11).
 - Obtain qualified legal review where classification or obligations are unclear.
+
+* Tools for mainland China
+
+Choose tools based on whether the need is campaign creation, marketing automation, CRM coordination, or email delivery infrastructure.
+The products below are a practical shortlist from current vendor documentation, not a universal ranking or an endorsement of delivery results.
+Confirm current account eligibility, service scope, data handling, pricing, support, and mailbox-provider performance before adopting a platform.
+
+** Campaign creation and marketing automation
+
+- [[https://www.mailpanda.com/contact][MailPanda]] describes a campaign platform for small and medium-sized businesses with a drag-and-drop editor, templates, scheduling, A/B tests, personalization, subscription forms, list management, and reports.
+  Its feature and customer statements are vendor claims; validate them in a trial with your own audience and workflow.
+- [[https://www.focussend.com/][Focussend]] describes email marketing and broader marketing automation for lead nurturing, behavior-triggered journeys, segmentation, and sales coordination.
+  Evaluate it when the team needs multi-step B2B lead nurture or an implementation-supported automation program.
+
+** Email sending infrastructure and integrations
+
+- [[https://help.aliyun.com/zh/direct-mail/product-overview/][Alibaba Cloud DirectMail]] supports console, API, and SMTP sending for triggered and batch email.
+  Alibaba states that commercial email must go to recipients who have permitted it.
+  It is a delivery service with recipient lists, templates, and reporting, so confirm whether its campaign workflow is sufficient before adding a separate automation platform.
+- [[https://intl.cloud.tencent.com/zh/products/ses][Tencent Cloud SES]] supports console, API, and SMTP sending, batch scheduling, warm-up, and delivery, click, open, and unsubscribe tracking.
+  Its current product documentation describes marketing, notification, and transactional use cases.
+- [[https://www.sendcloud.net/home/][SendCloud]] provides email sending through API and SMTP with delivery tracking and related events.
+  Its documentation distinguishes domestic and international accounts, so select the appropriate service and confirm its current integrations and sending limits.
+- [[https://help.fxiaoke.com/93d5/9188/9d58/cf5c][Fenxiangxiaoke Marketing]] documents integration with SendCloud for campaign sending and tracking, including clicks, unsubscribes, and complaints.
+  Consider this pattern when CRM records and campaign activity need to remain connected.
+
+** Mainland China checks before selection
+
+- The MIIT's Internet Email Services Measures say commercial advertising email requires the recipient's explicit consent, the subject must begin with =广告= or =AD=, and senders must stop after the recipient refuses further mail.
+  The measures also require a valid contact method for refusal and a way to express that refusal.
+  Keep consent evidence and have local counsel review how current rules apply to the campaign.
+  [[https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_fcdb58d9dd4341be8bd8b829cf9a9159.html][MIIT Internet Email Services Measures]] and [[https://www.miit.gov.cn/zwgk/zcjd/art/2020/art_b3933cf7a7bc450f8ce211000e54c872.html][MIIT FAQ]] (reviewed 2026-12-24).
+- China's Personal Information Protection Law requires an option that is not targeted based on personal characteristics or a convenient refusal method for certain marketing delivered through automated decision-making.
+  Review the personal information processing purpose, notice, retention, vendor role, and any cross-border transfer before importing mainland recipient data into a platform.
+  [[https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm][Personal Information Protection Law]] (reviewed 2026-12-24).
+- Test a small permissioned campaign against the mailbox providers your recipients actually use, including QQ Mail, 163, 126, and corporate domains where relevant.
+  Compare inbox placement, bounces, complaints, unsubscribe processing, and event reporting rather than relying on a vendor's advertised delivery rate.
+- Confirm Chinese-language support, account verification requirements, data export, suppression-list portability, integrations, support response, and total cost in a trial or contract review.
+- For audiences outside mainland China, compare international sending services separately and verify where recipient data is processed and stored.
 
 * Related guidance
 

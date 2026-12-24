@@ -1,5 +1,5 @@
 ---
-name: cold-calling
+name: ap-cold-calling
 description: Plan and improve permission-based cold calling for a defined audience, offer, and business outcome. Use for prospect selection, call preparation, conversation design, follow-up, and performance review.
 ---
 

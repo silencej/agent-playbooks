@@ -1,5 +1,5 @@
 ---
-name: seo-geo
+name: ap-seo-geo
 description: Improve organic discoverability and qualified outcomes in search engines and AI-generated answers. Use for technical SEO, content visibility, local search, or measuring AI search citations and referrals.
 ---
 

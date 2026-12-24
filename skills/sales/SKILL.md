@@ -1,5 +1,5 @@
 ---
-name: sales
+name: ap-sales
 description: Qualify buyer interest, prepare sales conversations and proposals, and plan evidence-based follow-up. Use for sales process and opportunity progression; use cold-calling for outbound call design.
 ---
 

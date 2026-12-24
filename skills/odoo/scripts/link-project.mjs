@@ -14,7 +14,7 @@ const startMarker = '# BEGIN ODOO SKILL';
 const endMarker = '# END ODOO SKILL';
 const block = [
   startMarker,
-  'ODOO_SKILL_DIR ?= $(HOME)/.agents/skills/odoo',
+  'ODOO_SKILL_DIR ?= $(HOME)/.agents/skills/ap-odoo',
   'include $(ODOO_SKILL_DIR)/Makefile',
   endMarker,
 ].join('\n');

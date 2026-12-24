@@ -5,6 +5,7 @@
 
 Skills are reusable workflow instructions that help Codex, Gemini CLI, and Claude Code handle a particular kind of task consistently.
 Each skill lives in its own directory under =skills/= and has a =SKILL.md= entry point.
+Every repository skill uses an =ap-= prefix in its installed name to distinguish it from other available skills.
 Use this guide to find a skill, install it, and ask an agent to apply it.
 
 * Install and update skills
@@ -27,11 +28,11 @@ Install the skills first, then ask for the skill by name when starting a relevan
 You can also describe the task without naming a skill and let the agent choose a matching workflow.
 Naming the skill is the clearest way to request a particular workflow.
 
-- In Codex, use =$skill-name= or open =/skills= to browse available skills.
-- In Claude Code, invoke a skill with =/skill-name= or describe the task so Claude can select a relevant skill.
+- In Codex, use =$ap-skill-name= or open =/skills= to browse available skills.
+- In Claude Code, invoke a skill with =/ap-skill-name= or describe the task so Claude can select a relevant skill.
 - In Gemini CLI, describe the task and ask it to use the relevant skill; use =/skills list= to inspect discovered skills and =/skills reload= to refresh discovery.
 
-For example, ask Codex to =$seo-geo review this article for search visibility=, or ask Claude Code to =/cold-calling prepare an opening and discovery questions for this prospect=.
+For example, ask Codex to =$ap-seo-geo review this article for search visibility=, or ask Claude Code to =/ap-cold-calling prepare an opening and discovery questions for this prospect=.
 Use a broad skill when the task spans its area, and a specialist skill when you already know the specific workflow you need.
 
 * Choosing a skill
@@ -59,7 +60,7 @@ For work that crosses skill areas, name the relevant skills or ask the agent to 
 * Add or maintain a skill
 
 Keep each reusable workflow in its own directory under =skills/= with a =SKILL.md= file.
-Give the skill a clear name and a description that tells agents when to use it.
+Give the skill a clear name with the =ap-= prefix and a description that tells agents when to use it.
 Explain the required inputs, workflow, expected output, and what to do when information is missing.
 Keep the main instructions focused, and place reusable templates, examples, scripts, or deeper references beside the skill that uses them.
 Use relative links for supporting files so the skill remains portable.

@@ -1,5 +1,5 @@
 ---
-name: marketing
+name: ap-marketing
 description: Plan and improve marketing for a defined customer, offer, and business outcome. Use for marketing strategy or to route channel-specific work to SEO-GEO, SEM, or AI-platform ads.
 ---
 

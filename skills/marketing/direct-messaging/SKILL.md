@@ -1,5 +1,5 @@
 ---
-name: direct-messaging
+name: ap-direct-messaging
 description: Plan direct marketing messages to opted-in or otherwise eligible audiences using email or SMS. Use for channel choice, shared audience governance, consent records, cadence, and cross-channel measurement; route execution details to the email or SMS child skill.
 ---
 

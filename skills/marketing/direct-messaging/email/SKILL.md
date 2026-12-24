@@ -1,5 +1,5 @@
 ---
-name: email-marketing
+name: ap-email-marketing
 description: Create, review, and improve permission-aware marketing email campaigns, newsletters, and nurture sequences. Use for email messaging, segmentation, copy, deliverability, or email performance; use Direct Messaging for cross-channel choices.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: software-development
+name: ap-software-development
 description: Plan, design, implement, test, review, and maintain software using specification-driven development, architecture decisions, human approval, Agile feedback, ATDD, TDD, DevSecOps, and incremental delivery. Use for new projects, features, refactoring, bug fixes, AI-assisted coding, vibe coding, libraries, SDKs, CLIs, backend services, desktop, mobile, AI, and web software; scale the process to risk and complexity.
 ---
 

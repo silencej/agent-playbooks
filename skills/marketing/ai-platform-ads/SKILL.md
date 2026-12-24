@@ -1,5 +1,5 @@
 ---
-name: ai-platform-ads
+name: ap-ai-platform-ads
 description: Plan and evaluate paid ad placements offered within AI assistants or AI-native conversational experiences. Use for ChatGPT Ads and comparable direct AI-platform advertising products, not ordinary AI-assisted ad creation.
 ---
 

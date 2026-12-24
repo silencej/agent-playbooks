@@ -1,5 +1,5 @@
 ---
-name: sem
+name: ap-sem
 description: Plan, review, and optimize paid search campaigns against qualified customer and commercial outcomes. Use for search advertising, campaign structure, bidding, budgets, or conversion measurement.
 ---
 
