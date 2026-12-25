@@ -27,11 +27,12 @@ Before developing the argument or drafting pitch content, confirm that these req
 
 - Pitch time limit: use the time limit the user provides; ask only when it is missing.
   Examples include 7-minute, 3-minute, and 1-minute pitches, but accept other limits.
+  A time limit is not required when the user explicitly asks for an FI deck flow, unless they also request a spoken pitch or timing-specific speaker notes.
 - Audience: identify who will hear the pitch and, when relevant, who can make the decision.
 - Call-to-action type: identify the action sought from this audience.
 
 If any required field is missing, vague, or conflicting, pause and ask the user to clarify or confirm it before proceeding.
-Do not infer or silently choose a time limit, audience, decision-maker, or call to action, and do not continue drafting while awaiting confirmation.
+Do not infer or silently choose a required time limit, audience, decision-maker, or call to action, and do not continue drafting while awaiting confirmation.
 Information already stated explicitly by the user or established in approved source materials counts as provided; do not ask the user to repeat it.
 
 Common call-to-action types include:
@@ -57,8 +58,7 @@ If a nonessential claim remains unsupported, omit it rather than calling attenti
 First organize the source material into a persuasive argument for the audience's decision.
 Then translate that argument into slides and a spoken pitch.
 
-Draft the number of slides and the amount of spoken content to fit the selected time limit.
-Treat the sequence below as a source of topics, not a requirement to include every topic or 12 slides in every pitch.
+For ordinary pitches, fit the number of slides and amount of spoken content to the selected time limit.
 For a one-minute pitch, provide a compact spoken pitch and a small number of supporting slides only if slides are useful for the setting.
 
 ## Slide design
@@ -69,10 +69,12 @@ For a one-minute pitch, provide a compact spoken pitch and a small number of sup
 - Make the ask and the evidence behind the central claim easy to find.
 - Review the deck at presentation size for legibility and crowding.
 
-## Default deck flow
+## FI deck flow (Founder Institute)
 
-Use this sequence as a coverage guide.
-Select, combine or omit topics according to the pitch purpose and time limit, while preserving the core reasoning.
+When the user explicitly asks for an FI deck flow, create exactly 12 slides in this order, with one numbered topic per slide.
+Do not combine, omit, reorder, or add topics to this structure.
+Use the audience and call to action to shape each slide while keeping every topic in its assigned slide.
+This fixed slide structure does not require a pitch time limit unless the user also requests spoken content or timing-specific speaker notes.
 
 1. **Cover:** Name the offer or organization and the outcome relevant to this audience.
 2. **Audience and problem:** Define the relevant customer or stakeholder, their need, and the decision or problem at hand.
