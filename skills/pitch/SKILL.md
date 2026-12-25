@@ -61,6 +61,18 @@ Then translate that argument into slides and a spoken pitch.
 For ordinary pitches, fit the number of slides and amount of spoken content to the selected time limit.
 For a one-minute pitch, provide a compact spoken pitch and a small number of supporting slides only if slides are useful for the setting.
 
+## Choose the structure
+
+Follow the requested format first, including the FI flow below when specified.
+For an unconstrained investor deck, use a familiar sequence of company, initial customer and problem, solution, demo, why now, market, competition, business model, go-to-market, traction, team and ask.
+For a short customer pitch, select the topics needed to understand the pain, see the improvement, evaluate proof and act on the offer.
+Keep one topic per page and move secondary material to the appendix when time is limited.
+
+Show one specific instance of the existing process and how the offer improves it relative to the buyer’s actual alternative.
+Support timing with a dated change and explain why it matters to this buyer.
+Keep only credentials that explain how the team can deliver the promised result.
+Use a concrete example, demonstration or measured result to address the strongest objection and label illustrative examples clearly.
+
 ## Slide design
 
 - Give each slide one main point and a clear, claim-led headline.

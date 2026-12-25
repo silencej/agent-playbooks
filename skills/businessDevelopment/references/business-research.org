@@ -34,6 +34,17 @@ For example, setup abandonment could reflect missing technical help or uncertain
 Ask what happened immediately before abandonment and whether customers who received help went on to use the product.
 These observations could distinguish the explanations.
 
+* Choose a starting segment and study the workflow
+Define each candidate by buyer, situation, recurring task and a practical way to reach them.
+Compare pain severity and frequency, existing spend, buyer access, payment evidence, competitive pressure, delivery burden, founder fit and room to expand using the same criteria.
+Select a narrow group where deeper knowledge could change the offer and specify what evidence would reverse the choice.
+
+Ask someone to reconstruct the last occurrence before proposing a solution.
+Trace calls, email, paper, spreadsheets and software across handoffs.
+Locate repeated work, delays, errors or lost opportunities and estimate their cost from observed frequency and consequences.
+Ask why the gap persists, what the workaround protects and what would make switching worthwhile.
+Rebuild the simplest improved process and identify which steps benefit from digitization.
+
 * Test alignment with the Continuity Grid
 Use a separate list for each candidate relationship.
 Keep gaps visible and allow a feature to serve several distinct situations.
@@ -47,7 +58,12 @@ Keep gaps visible and allow a feature to serve several distinct situations.
 
 Work backward from the feature to the person and circumstance it serves.
 Check whether the person wants to solve the problem this way.
-For commercial decisions, also identify the buyer, purchase trigger, current workaround, cost and evidence of willingness to pay.
+For commercial decisions, extend each relationship with the following checks.
+
+- Buyer — Who pays, what triggers a purchase and what commitment have they made?
+- Alternative — What does the current process cost and what could prevent switching?
+- Timing — Which dated change makes the solution viable now and how does it affect this segment?
+- Advantage — What can the founder do to improve the outcome and what would be difficult for competitors to copy?
 
 * External research
 Choose evidence that could change the decision.

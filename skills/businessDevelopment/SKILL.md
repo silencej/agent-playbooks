@@ -26,7 +26,7 @@ Start with the stage that addresses the current decision and revisit earlier ass
 Use only the stages needed for the request.
 
 1. **Business research.** Frame the question, constraints and evidence needed.
-   Use the [business research guide](references/business-research.org) for founder discovery, transcript organization, alignment checks or external research.
+   Use the [business research guide](references/business-research.org) for founder discovery, transcript organization, segment selection, workflow analysis, alignment checks or external research.
    When asked to organize only, preserve competing claims and stop before interpretation.
 2. **Opportunity assessment.** Compare candidate segments and offers by urgency, current alternatives, buyer behavior, differentiation and delivery capability.
    Assess industry timing, competition and technology changes using dated sources and explicit assumptions.

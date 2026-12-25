@@ -29,6 +29,9 @@ Reuse existing evidence, hypotheses and experiment records across disciplines.
 - Use [Business Development](../businessDevelopment/SKILL.md) for customer discovery, offer validation, business models, market sizing, financial analysis and experiment design.
   Give it the decision, segment, current evidence and uncertainty that could change the priority.
   Bring the resulting evidence and limitations back to the same product record.
+- For workflow changes, map the last observed attempt and identify where progress stopped or work had to be repeated.
+  Connect each proposed feature to a problem, the change that resolves it and an outcome measured against the current baseline.
+  Defer features without a clear role and test the changed step manually first when that can resolve the uncertainty.
 - Define the desired behavior, scope, non-goals, acceptance criteria and outcome measure for the smallest worthwhile improvement.
   Use [Software Development](../software-development/SKILL.md) for technical feasibility, specification and implementation where applicable.
 - Coordinate audience and channel evidence with [Marketing](../marketing/SKILL.md) and buyer objections, commitments and follow-up with [Sales](../sales/SKILL.md).

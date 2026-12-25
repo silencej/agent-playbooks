@@ -30,6 +30,14 @@ Keeping sentences on separate lines makes Git diffs easier to review because edi
 Keep sentences about the same idea in one paragraph.
 Start a new paragraph when the text shifts to a different idea.
 Separate paragraphs with one empty line.
+Use blank lines between paragraphs, headings, and distinct list groups to give readers visual breathing room.
+Avoid dense blocks, but do not add empty lines after every sentence or between tightly related list items.
+
+## Preserve detail when saving
+
+When saving material to a document, preserve approximately the same useful level of detail as the source or conversation.
+Do not compress a detailed explanation, exchange, or plan into a short summary unless the user asks for a summary.
+Retain relevant reasoning, examples, caveats, and decisions while removing repetition and organizing the material for readability.
 
 ## Organization
 

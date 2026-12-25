@@ -10,6 +10,12 @@ Use this skill for cross-channel marketing work, audience and offer decisions, a
 Start with the customer's need, the offer, the intended business outcome, and the evidence available.
 Use [bestPractices.org](bestPractices.org) for shared marketing principles.
 
+Start with one reachable group, a purchase trigger and the alternative buyers use today.
+Use their own language to connect the gap to a specific offer, credible proof and one next action.
+For a new geography, check local search intent, alternatives, pricing and trust requirements with local buyers before transferring conclusions from another market.
+For each channel test, distinguish attention and free usage from qualified inquiries, purchases and repeat business.
+Choose a decision rule tied to the commercial outcome before spending.
+
 Route focused channel work to the relevant child skill:
 
 - Organic visibility in search engines and AI-generated answers: [SEO-GEO](seo-geo/SKILL.md).
