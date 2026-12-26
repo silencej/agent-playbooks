@@ -35,6 +35,11 @@ Define loading, empty, error, success, permissions and offline states where rele
 For substantial UI changes, prepare wireframes or a layout specification before implementation and include them in the core approval package.
 Use `assets/WEB-DESIGN.md` as a supplement to the core SPEC, not a competing specification.
 
+## Website analytics
+
+Use [analytics best practices](analytics/bestPractices.org) when choosing analytics tools, tracking acquisition or visitor paths, instrumenting interactions and conversions, or auditing analytics privacy and accuracy.
+Define the decision, event triggers and allowed data before installing tags, then verify actual payloads and reconcile outcomes with business records.
+
 ## Web architecture
 
 Evaluate the rendering approach (static, SSR, client-side, or hybrid), hosting/runtime, data fetching and caching, state management, API contracts, authentication/authorization, data storage, content management, background jobs, integrations, failure handling and observability as applicable.

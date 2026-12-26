@@ -1,0 +1,151 @@
+#+TITLE: Website analytics — Acquisition, visitor journeys and business outcomes
+
+* Start with a decision
+
+Choose the smallest measurement setup that can change a product or marketing decision.
+For each question, name the person who will act, what they can change, the population being measured and the evidence that would justify a change.
+Inventory existing tags, hosting analytics and server records before adding another collector.
+
+- Acquisition — Which sources bring qualified customers and what did those customers cost?
+- Navigation — Where do people enter, what do they visit next and where do they leave or return?
+- Interaction — Which actions succeed, fail or repeat inside a page?
+- Value — Do visitors reach a useful result, make a qualified inquiry, purchase and return?
+- Reliability — Could latency, errors, blocked scripts or missing events explain an apparent drop?
+
+A page view cannot distinguish steps in a single-page form.
+Use page views for navigation, named events for meaningful state changes and operational records for confirmed outcomes.
+
+* Select tools by the question
+
+Primary product documentation checked on 2026-12-26.
+Recheck current capabilities, limits, region availability, retention, export support and cost at expected volume before adoption.
+
+- For a public site on Cloudflare, start with [[https://developers.cloudflare.com/web-analytics/][Cloudflare Web Analytics]] for traffic and page performance.
+  Check its [[https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/][available dimensions]] before promising a breakdown.
+  Add [[https://developers.google.com/search/docs/monitor-debug/search-console-start][Google Search Console]] to understand Google organic search impressions, clicks, queries and landing pages.
+  Search Console cannot describe what someone did after arrival.
+- For an interactive site, prefer one event analytics tool such as PostHog.
+  Use [[https://posthog.com/docs/product-analytics/capture-events][explicit events]] for important actions, [[https://posthog.com/docs/product-analytics/funnels][funnels]] for an expected sequence and [[https://posthog.com/docs/product-analytics/paths][paths]] to discover unexpected routes, loops and exits.
+  Inspect the [[https://posthog.com/docs/libraries/js/config][JavaScript configuration]] for automatically captured properties and disable unnecessary collection before initialization.
+- For a marketing site with a few goals, consider Plausible as a simpler alternative with [[https://plausible.io/docs/funnel-analysis][funnels]] and [[https://plausible.io/docs/user-journeys][user journeys]].
+- When Google Ads attribution is the main requirement, consider GA4 with [[https://support.google.com/analytics/answer/9379420?hl=en][Google Ads linking]] and [[https://support.google.com/analytics/answer/9317498][path exploration]].
+  If the same purchase is imported and tracked directly, designate one primary conversion for bidding to prevent double counting.
+- For unexplained usability problems, start with observed tests using synthetic data.
+  Consider [[https://posthog.com/docs/session-replay/privacy][PostHog replay]] or [[https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-masking][Microsoft Clarity]] only for approved public surfaces after verifying exclusions and masking.
+  Leave replay off on authentication, private workspaces, free-text forms, reports and payment screens.
+  When these states share a route, exclude the whole route unless state-level controls have been verified.
+
+Choose one owner for each metric.
+Add a second analytics platform only when a specific decision requires information the first cannot provide.
+For constrained data flows, consider first-party aggregate counters with no visitor identifier and accept that they cannot reconstruct individual journeys.
+
+* Understand traffic origin
+
+Keep acquisition source, approximate visitor location, chosen service market and interface language separate.
+A visitor using Chinese in Canada may sell to the US.
+IP-derived country is approximate and can reflect a VPN, mobile carrier or corporate gateway.
+Avoid storing raw IP addresses or inferring nationality from language.
+
+- Record the entry page as a stable route name and the external referrer as an approved domain or channel.
+  Strip query strings, fragments, account identifiers and dynamic path segments before transmission.
+  Missing referrers can result from privacy controls, apps and untagged links.
+  Retain an unknown category and avoid treating all direct visits as typed URLs.
+- Use consistent lowercase [[https://support.google.com/analytics/answer/10917952][UTM campaign parameters]] on external links.
+  For example, use =utm_source=newsletter&utm_medium=email&utm_campaign=spring_offer&utm_content=hero=.
+  Allow only approved campaign values and avoid internal UTMs that overwrite attribution.
+  Track internal placements with a controlled property such as =cta_location=.
+- Define the attribution rule and lookback window before comparing channels.
+  Keep the original discovery source distinct from the current visit and the last eligible touch before conversion.
+  Explain gaps from cross-device use, consent, blockers and redirects.
+  Attribution describes observed associations and does not establish incremental impact.
+
+* Design the event contract
+
+Name events after observable actions in consistent lower snake case.
+Define the trigger, producer, unit, allowed properties, deduplication rule and expected frequency for each.
+Use stable names across languages, experiments and visual redesigns.
+Never derive event names from translated button text.
+
+** Example for a free advisor with a paid service
+
+Instrument only features that exist.
+Keep optional branches independent so an early offer view or a returning verified user can still count.
+
+- =page_viewed= — Record the normalized route once on initial load or a meaningful virtual navigation.
+  Check whether the SDK already captures it.
+- =advisor_started= — Record the first valid review request per attempt.
+  Do not send keystrokes, pasted text or draft content.
+- =verification_requested= and =email_verified= — Separate requesting a code from successful server verification.
+  Count resends separately and distinguish provider acceptance from actual email delivery.
+  Measure verification completion only among attempts requiring verification.
+- =review_generated= and =review_viewed= — Record backend success separately from the result becoming visible.
+  Distinguish preliminary feedback from a completed review using a fixed stage value.
+- =clarification_submitted= — Use a bounded field identifier and step number to find confusing questions.
+  Count repeated submissions separately from unique attempts.
+- =offer_viewed= — Define meaningful exposure, for example at least half the offer visible for one second once per visit.
+  A collapsed price panel loading in the DOM does not establish exposure.
+- =offer_cta_clicked= and =inquiry_received= — Separate intent from a confirmed submission.
+  For an external contact page, count only the outbound click until the destination confirms receipt.
+- =lead_qualified= and =purchase_confirmed= — Use agreed qualification criteria and a trusted CRM or payment record.
+  Deduplicate retries with an internal transaction key and account for refunds.
+  Keep order identifiers in the business system where possible.
+- =step_failed= — Capture an approved step and error category such as =rate_limited= or =provider_unavailable=.
+  Keep raw errors, stack traces and request bodies away from behavioral analytics.
+
+For common event properties, start with environment, route, interface language, device class and release.
+Add campaign, predefined industry or service region only when needed and appropriate.
+Map custom entries to =other= and missing choices to =unspecified=.
+Avoid combining low-volume dimensions that could single out a visitor.
+
+* Protect visitors and site performance
+
+Review the purposes, vendors, processing locations, retention and applicable consent requirements for the actual markets served.
+Document the data flow and give visitors an understandable notice and controls.
+Where permission is required, block optional collection until granted and test refusal and withdrawal.
+A cookieless configuration alone does not settle consent obligations.
+
+- Default to anonymous aggregate reporting and explicit events.
+  Use a short-lived random analytics identifier only when needed for a permitted journey analysis.
+  Never reuse authentication tokens, email addresses or hashed emails as anonymous identifiers.
+  Reset identity at sign-out and account changes to prevent shared-device leakage.
+- Enforce a property allowlist before transmission, including SDK defaults, automatic page URLs, referrers, titles, DOM attributes, network payloads and exception details.
+  Exclude names, verification codes, chat content, business descriptions, customer records, generated reports and free-text answers.
+  Review [[https://support.google.com/analytics/answer/6366371][Google's guidance on avoiding PII]] when using Analytics.
+- Limit access by role, select a minimum useful retention period and test deletion and export workflows.
+  Keep administrative secrets server-side and isolate production data from staging and developer activity.
+- Load optional tracking asynchronously and handle blocked or failed requests without interrupting registration, review or payment.
+  Check page speed and interaction latency before and after adding scripts.
+  Provide a quick disable switch and avoid sending the same event through both a tag manager and application code.
+
+* Verify before release
+
+- Exercise desktop and mobile flows in each language, including back navigation, refresh, retries, duplicate clicks, failed requests and returning users.
+  Assert expected event order and counts using intercepted browser requests and synthetic server events.
+- Enter unique synthetic markers in private fields and URLs.
+  Inspect actual outbound payloads, storage and vendor debug views for those markers, including encoded or batched data.
+  Verify approved values survive and prohibited values never leave the application for analytics.
+- Test permission granted, denied and withdrawn, blocked scripts and provider outages.
+  Confirm the core workflow remains usable and no disallowed event is queued for later transmission.
+- Reconcile a known test journey with backend records and exclude internal traffic, monitoring and bots from customer reporting.
+  Check for duplicate tags, missing routes and changes in event volume after each release.
+
+* Review and act
+
+Define the unit and time window on each chart.
+For example, measure same-session activation and purchases within 30 days of first inquiry separately.
+Compare cohorts with equal follow-up time and show raw counts beside percentages.
+Do not divide all backend purchases by a smaller consented browser population.
+
+- Acquisition — Compare landing sessions, qualified inquiries and paying customers by source and campaign.
+  Calculate acquisition cost from matching spend and new paying customers.
+  With zero purchases report spend and zero sales, leaving cost per acquisition undefined.
+- Paths — Explore forward from the entry page and backward from a successful outcome.
+  Check repeated steps and exits against errors and load time before changing copy.
+- Activation — Divide distinct eligible attempts reaching a completed review by distinct starts in the same cohort.
+  Compare verification, clarification and result visibility to isolate a loss.
+- Commercial performance — Compare qualified inquiries per exposed visit, paid customers per qualified lead and contribution after delivery and acquisition costs.
+  If users complete reviews but rarely see the offer, test placement.
+  If they see it but decline, investigate relevance, proof, price and trust with real buyers.
+- Review weekly during early testing and after material releases.
+  Pick one decision, test one change and monitor a guardrail such as failed submissions or page speed.
+  Use interviews to investigate motives and avoid declaring a winning channel from a handful of visits.
